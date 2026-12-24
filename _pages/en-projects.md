@@ -51,7 +51,7 @@ A list of course and competition projects. The project page for “Population St
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Good Neighbor Pharmacy Alliance PR Proposal</h4>
-      <p class="project-card__summary">Centered on “The first step in long-term care starts at the pharmacy,” the proposal plans communication that positions pharmacies as entry points for long-term-care information.</p>
+      <p class="project-card__summary">Collaborated as a team to complete an end-to-end public relations proposal, from the company brief and project framing through audience research based on in-depth interviews with family caregivers and pharmacists, OpView social-listening data, and EICP media-habit data, to a communication strategy positioning pharmacies as entry points for long-term-care information, centered on “The first step in long-term care starts at the pharmacy,” with three communication waves for awareness, trust, and actually asking for advice.</p>
       <p class="project-card__meta"><span>Campus public relations competition group proposal (proposal only; not implemented)</span><span>Role: EICP data organization; contributed to audience research and public relations strategy development</span></p>
     </div>
   </li>
@@ -65,14 +65,14 @@ A list of course and competition projects. The project page for “Population St
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">CAFE!N My Rhythm: Brand Awareness and Digital Marketing Plan</h4>
-      <p class="project-card__summary">Built around the message “However busy life gets, do not settle for less,” the plan links a personality quiz, co-creation of a brand song, and a pop-up event, with funnel assumptions used to estimate participation.</p>
+      <p class="project-card__summary">Collaborated as a team to complete an end-to-end brand awareness and digital marketing proposal, from interview insights that defined an awareness gap, in which consumers recognized the logo but could not describe the product’s features, through target audience definition, the main message “However busy life gets, do not settle for less,” and the SCAN / BREW / LIVE consumer journey linking a personality quiz, co-creation of a brand song, and a pop-up event, to advertising funnel estimates of participation and how awareness would be measured.</p>
       <p class="project-card__meta"><span>Course group plan (proposal only; not implemented)</span><span>Role: Course group plan member (detailed division of work to be added)</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Gogoro Luna Public Relations Plan</h4>
-      <p class="project-card__summary">Uses a perception gap, a main message, the Message House, and a two-wave communications plan to address the attribution problem around scooter fit and riding feeling like hard work.</p>
+      <p class="project-card__summary">Collaborated as a team to complete an end-to-end public relations proposal, from in-depth interviews with 7 university students and defining the target audience’s perception gap around riding feeling like hard work, through the main message and the three pillars of the Message House, to a two-wave communications plan addressing the attribution problem around scooter fit.</p>
       <p class="project-card__meta"><span>Marketing public relations course group plan (proposal only; not implemented)</span><span>Role: Presentation preparation and presenting</span></p>
     </div>
   </li>

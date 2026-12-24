@@ -39,15 +39,15 @@ Collaborated end-to-end on a brand advertising proposal from brand brief intake,
 
 ### Good Neighbor Pharmacy Alliance Public Relations Proposal | Campus public relations competition (company proposal brief; group proposal only; not implemented)
 
-The proposal addressed communication strategy for community pharmacies as entry points for long-term care information. Responsible for organizing EICP data and participated in audience research and public relations strategy development.
+Collaborated end-to-end on a public relations proposal, from the company brief, in-depth interviews with family caregivers and pharmacists, OpView social-listening data, and EICP media-habit data to a three-wave communication strategy positioning pharmacies as entry points for long-term care information; personally responsible for organizing EICP data and participated in audience research and public relations strategy development.
 
 ### CAFE!N Brand Awareness and Digital Marketing Proposal | Course group proposal (proposal only; not implemented)
 
-Built around the message "busy days, uncompromising quality," linking a consumer journey with advertising funnel estimates; detailed division of work to be added.
+Collaborated end-to-end on a brand awareness and digital marketing proposal, from interview insights and defining the awareness gap, through target audience definition, the main message, and consumer journey design, to advertising funnel estimates; a course group plan member, with the detailed division of work to be added.
 
 ### Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (proposal only; not implemented)
 
-Perception-gap definition, key message, and Message House; responsible for presentation preparation and delivery.
+Collaborated end-to-end on a public relations proposal, from in-depth interviews with 7 university students, perception-gap definition, the key message, and the Message House to a two-wave communications plan; personally responsible for presentation preparation and presenting.
 
 ### Social Listening Analysis for a Wildlife Conservation Association | Social big data analysis competition (competition team)
 
