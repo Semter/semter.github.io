@@ -1,0 +1,16 @@
+# 中文導覽（page.lang 為 zh-Hant 或未設定時使用）
+main:
+  - title: "首頁"
+    url: /
+
+  - title: "專案"
+    url: /projects/
+
+  - title: "關於"
+    url: /about/
+
+  - title: "CV"
+    url: /cv/
+
+  - title: "聯絡"
+    url: /contact/

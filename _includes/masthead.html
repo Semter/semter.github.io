@@ -1,0 +1,48 @@
+{% include base_path %}
+{% if page.lang == "en" %}
+  {% assign nav_links = site.data.navigation_en.main %}
+  {% assign site_name = site.title_en | default: "Si-Chen Lu" %}
+  {% assign home_url = "/en/" %}
+{% else %}
+  {% assign nav_links = site.data.navigation.main %}
+  {% assign site_name = site.title %}
+  {% assign home_url = "/" %}
+{% endif %}
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == home_url %}selected{% endif %}">
+            <a href="{{ home_url | relative_url }}">{{ site_name }}</a>
+          </li>
+          {% for link in nav_links %}
+            {% assign is_selected = false %}
+            {% if link.url == '/' or link.url == '/en/' %}
+              {% if page.url == link.url %}{% assign is_selected = true %}{% endif %}
+            {% elsif page.url contains link.url %}
+              {% assign is_selected = true %}
+            {% endif %}
+            <li class="masthead__menu-item {% if is_selected %}selected{% endif %}">
+              <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
+            </li>
+          {% endfor %}
+          {% if page.translation_url %}
+            <li class="masthead__menu-item persist">
+              {% if page.lang == "en" %}
+                <a href="{{ page.translation_url | relative_url }}" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換至中文版">中文</a>
+              {% else %}
+                <a href="{{ page.translation_url | relative_url }}" hreflang="en" lang="en" aria-label="Switch to English version">EN</a>
+              {% endif %}
+            </li>
+          {% endif %}
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
+          </li>
+        </ul>
+        <button class="greedy-nav__toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="{% if page.lang == 'en' %}Toggle menu{% else %}開啟／收合選單{% endif %}"><span class="navicon" aria-hidden="true"></span></button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>

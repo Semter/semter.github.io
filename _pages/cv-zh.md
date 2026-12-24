@@ -1,0 +1,104 @@
+---
+layout: single
+title: 履歷
+heading: 履歷
+subtitle: 呂思辰（Si-Chen Lu）
+description: 呂思辰的學歷、專案、活動、技能與語言檢定紀錄。
+excerpt: 呂思辰的學歷、專案、活動、技能與語言檢定紀錄。
+permalink: /cv/
+lang: zh-Hant
+translation_url: /en/cv/
+author_profile: true
+---
+
+<section class="cv-section" markdown="1">
+## 學歷
+
+<div class="cv-entry">
+  <h3>國立政治大學 廣告學系（策略與創意溝通組）</h3>
+  <p class="cv-date">四年級，預計 2027 年 6 月畢業</p>
+</div>
+</section>
+
+<section class="cv-section" markdown="1">
+## 相關修課
+
+- 統計：統計學、傳播統計、機率論、數理統計學、微積分、線性代數
+- 2027 年春季預計修習：迴歸分析、多變量分析、統計機器學習
+- 行銷傳播：廣告策略與企劃、公關策略與企劃、消費者行為、國際行銷傳播策略、數位行銷企劃實務、行銷公關
+</section>
+
+<section class="cv-section" markdown="1">
+## 近期研究與開發方向
+
+2027 年統計研究所入學考試後，預計進行的應用統計與資料工作涵蓋迴歸分析、SQL 資料管線與多變量／統計學習，並整理統計研究所考古題考點分析的公開版。以上皆尚未完成，完成後將附上可驗證的程式碼與報告連結；完成前不列為成果，也不列為已具備的技能。
+</section>
+
+<section class="cv-section" markdown="1">
+## 傳播與行銷分析專案
+
+<div class="cv-entry">
+  <h3>人口結構與社會福利支出研究｜傳播統計課堂專題（小組作品）</h3>
+  <p>負責報告統整，參與資料蒐集、整理、分析與撰寫；以 JASP 進行 t 檢定、單因子 ANOVA 與簡單線性迴歸；後續核對效果量、組別標籤與推論限制。</p>
+</div>
+<div class="cv-entry">
+  <h3>虎牌啤酒廣告企劃｜廣告策略與企劃課程（廠商到課堂提出需求；小組提案，採用／執行未確認）</h3>
+  <p>團隊深訪 18–22 歲學生並結合 EICP 資料；負責消費者調查整理與人物側寫，整理為廣告策略依據。</p>
+</div>
+<div class="cv-entry">
+  <h3>好鄰居藥業聯盟公關企劃｜校園公關競賽（廠商提出提案需求；小組提案，未實際執行）</h3>
+  <p>企劃主題為社區藥局作為長照資訊入口的溝通策略；負責 EICP 資料整理，參與受眾研究與公關策略發想。</p>
+</div>
+<div class="cv-entry">
+  <h3>CAFE!N 硬咖啡品牌認知與數位行銷企劃｜課程小組企劃（未實際執行）</h3>
+  <p>以「日常再忙，美好不將就」為主訊息，串連消費者旅程與廣告漏斗推估；詳細分工待補。</p>
+</div>
+<div class="cv-entry">
+  <h3>Gogoro Luna 公關企劃｜行銷公關課程小組企劃（未實際執行）</h3>
+  <p>認知落差定義、主訊息與 Message House；負責簡報整理與報告。</p>
+</div>
+<div class="cv-entry">
+  <h3>野灣野生動物保育協會輿情分析｜社群大數據分析競賽（競賽小組）</h3>
+  <p>僅負責媒體渠道分析一小部分；以 OpView 比較新聞與社群平台的聲量分布、文章占比及變化趨勢。</p>
+</div>
+</section>
+
+<section class="cv-section" markdown="1">
+## 經歷與活動
+
+<div class="cv-entry">
+  <h3>政大英語演講社 NCCU Toastmasters｜公關長</h3>
+  <p class="cv-date">大一至大二期間，任職一學期</p>
+  <p>負責社群後台管理與對外聯繫。</p>
+</div>
+<div class="cv-entry">
+  <h3>政大閱人｜主導與籌辦</h3>
+  <p class="cv-date">大二上學期</p>
+  <p>組建團隊並籌辦跨領域講座，完成一次活動。</p>
+</div>
+<div class="cv-entry">
+  <h3>傳播學院數位平台｜資管組長</h3>
+  <p class="cv-date">大二至大三期間，任職一學年</p>
+  <p>負責平台網站及器材系統管理，參與定期展覽的製作與發想。</p>
+</div>
+<div class="cv-entry">
+  <h3>新北市政府經濟發展局工商企劃科｜工讀</h3>
+  <p class="cv-date">2026 年暑假</p>
+</div>
+</section>
+
+<section class="cv-section" markdown="1">
+## 技能
+
+- **統計工具**：JASP（課程分析經驗）
+- **資料分析**：EICP、OpView（專案應用）；Power BI、Tableau、Google Analytics（課堂使用）
+- **設計工具**：Adobe Photoshop、Illustrator、InDesign、Blender
+</section>
+
+<section class="cv-section" markdown="1">
+## 語言
+
+- 中文：母語
+- 英文：TOEIC 855 分
+- 日文：JLPT N2 通過
+</section>

@@ -1,0 +1,448 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "vendor/breakpoint/breakpoint",
+
+    "themes",
+    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
+    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
+    "include/mixins",
+    "vendor/susy/susy",
+
+    "layout/reset",
+    "layout/base",
+
+    "include/utilities",
+    "layout/tables",
+    "layout/buttons",
+    "layout/notices",
+    "layout/masthead",
+    "layout/navigation",
+    "layout/footer",
+    "syntax",
+
+    "layout/forms",
+
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar"
+;
+/* --- Custom: project pages must not overflow on mobile --- */
+.page__content {
+  img,
+  svg,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  figure {
+    max-width: 100%;
+    margin: 1.5em auto;
+    text-align: center;
+
+    img {
+      display: block;
+      margin: 0 auto;
+    }
+
+    figcaption {
+      margin-top: 0.5em;
+      font-size: 0.85em;
+      line-height: 1.5;
+      text-align: center;
+      opacity: 0.8;
+    }
+  }
+
+  /* Wide tables scroll horizontally instead of stretching the page.
+     display:block on the table itself keeps plain Markdown tables usable
+     without requiring a wrapper element. */
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* ==========================================================================
+   UI/UX overrides (2026-12-25): Chinese typography, micro-interactions,
+   project meta & project card styles.
+   Loaded after all /_sass imports, so these rules win on equal specificity.
+   Uses theme CSS variables only, so light and dark (html[data-theme="dark"])
+   both work, and the default #2f7f93 accent is unchanged.
+   ========================================================================== */
+
+/* --- 1. Traditional Chinese system font stack (no webfont download) --- */
+$cjk-sans-serif: -apple-system, BlinkMacSystemFont, ".SFNSText-Regular", "San Francisco",
+  "Segoe UI", "Roboto", "Helvetica Neue", "PingFang TC", "Noto Sans TC",
+  "Microsoft JhengHei", "Heiti TC", "Lucida Grande", Arial, sans-serif;
+
+body,
+h1, h2, h3, h4, h5, h6,
+table,
+.page__content {
+  font-family: $cjk-sans-serif;
+}
+
+/* Chinese reading rhythm: looser line-height only on zh pages, English stays 1.5 */
+html[lang^="zh"] body {
+  line-height: 1.75;
+}
+
+html[lang^="zh"] .page__content {
+  li {
+    margin-bottom: 0.4em;
+  }
+}
+
+/* Clearer heading hierarchy: h2 1.25em > h3 1.12em > body 1em */
+h3 {
+  font-size: 1.12em;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 1.75em 0 0.5em;
+}
+
+/* --- 2a. Heading permalink icon: hidden until hover / keyboard focus ---
+   kramdown header_links renders <h2 id="..."><a href="#..."></a>Title</h2>.
+   Upstream already hides it on hover-capable devices; this extends the same
+   behaviour to touch devices. Space is reserved, so nothing shifts. */
+.page__content,
+.archive {
+  :is(h1, h2, h3, h4, h5, h6)[id] {
+    > a[href^="#"]:empty {
+      opacity: 0;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    &:hover > a[href^="#"]:empty,
+    &:focus-within > a[href^="#"]:empty,
+    > a[href^="#"]:empty:focus,
+    > a[href^="#"]:empty:focus-visible {
+      opacity: 1;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page__content,
+  .archive {
+    :is(h1, h2, h3, h4, h5, h6)[id] > a[href^="#"]:empty {
+      transition: none;
+    }
+  }
+}
+
+/* --- 2b. Mobile tables: larger text, keep horizontal scroll --- */
+@media (max-width: $medium) {
+  table {
+    font-size: 0.875rem; /* was 0.75em = 12px */
+  }
+
+  .page__content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* --- 2c. Mobile content images: cap tall portrait images ---
+   Scoped to .page__content, so the sidebar avatar and masthead icons are untouched. */
+@media (max-width: $medium) {
+  .page__content img {
+    width: auto;
+    max-width: 100%;
+    max-height: min(65vh, 520px);
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin-inline: auto;
+  }
+
+  .page__content figure img {
+    margin-inline: auto;
+  }
+
+  /* figure is a wrapping flex row: keep the caption under a narrowed portrait image */
+  .page__content figure figcaption {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}
+
+/* --- 3a. Project metadata (dl.project-meta from _layouts/single.html) ---
+   Two-column grid: label chip | value, one pair per row. Label and value always
+   stay on the same row, and long values (e.g. 負責範圍) wrap inside their own
+   column instead of pushing the next label around. Compact: ~4 short rows. */
+.project-meta {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.45em 0.75em;
+  margin: 0 0 1.5em;
+  padding: 0.75em 0;
+  border-top: 1px solid var(--global-border-color);
+  border-bottom: 1px solid var(--global-border-color);
+  font-size: 0.92em;
+  line-height: 1.55;
+
+  dt,
+  dd {
+    margin: 0;
+  }
+
+  dt {
+    justify-self: start;
+    padding: 0.05em 0.55em;
+    border-radius: $border-radius;
+    background-color: var(--global-footer-bg-color);
+    color: var(--global-text-color);
+    font-weight: 600;
+    font-size: 0.88em;
+    white-space: nowrap;
+  }
+
+  dd {
+    min-width: 0;
+    color: var(--global-text-color);
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Dark theme: --global-dark-border-color is near-white, so use an outline label instead */
+html[data-theme="dark"] .project-meta dt {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--global-border-color);
+}
+
+/* --- 3b. Project cards / summary list (prepared, opt-in via class names) ---
+   .project-grid  : responsive card grid (1 col mobile, 2 cols >= 768px)
+   .project-list  : stacked summary list with dividers
+   .project-card  : one project (works in grid or list)
+   .project-card__thumb : optional image area; omit it entirely when there is no image
+   .project-card__body / __title / __summary / __meta / __tags
+   No image => no empty box or grey placeholder. */
+.project-grid,
+.project-list {
+  margin: 1.25em 0 2em;
+  padding: 0;
+  list-style: none;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+
+  @media (min-width: $medium) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  > li {
+    margin: 0;
+  }
+}
+
+.project-list {
+  > li,
+  > .project-card {
+    margin: 0;
+    padding: 1em 0;
+    border-bottom: 1px solid var(--global-border-color);
+
+    &:first-child {
+      padding-top: 0.25em;
+    }
+  }
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: var(--global-text-color);
+  background-color: var(--global-bg-color);
+  border: 1px solid var(--global-border-color);
+  border-radius: $border-radius;
+  overflow: hidden;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+
+  &:hover,
+  &:focus-within {
+    border-color: var(--global-base-color);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+}
+
+/* List variant: no card frame, divider lines come from .project-list */
+.project-list .project-card,
+.project-card--plain {
+  flex-direction: row;
+  gap: 1rem;
+  align-items: flex-start;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+
+  &:hover,
+  &:focus-within {
+    box-shadow: none;
+  }
+}
+
+.project-card__thumb {
+  display: block;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: transparent;
+  border-bottom: 1px solid var(--global-border-color);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: top center;
+  }
+
+  /* Safety net: an empty thumb never shows as a blank/grey box */
+  &:empty {
+    display: none;
+  }
+}
+
+.project-list .project-card__thumb,
+.project-card--plain .project-card__thumb {
+  flex: 0 0 32%;
+  max-width: 220px;
+  border: 1px solid var(--global-border-color);
+  border-radius: $border-radius;
+}
+
+.project-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0.9em 1em 1em;
+}
+
+.project-list .project-card__body,
+.project-card--plain .project-card__body {
+  padding: 0;
+}
+
+.project-card__title {
+  margin: 0;
+  font-size: 1.08em;
+  font-weight: 700;
+  line-height: 1.4;
+
+  a {
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: var(--global-link-color);
+      text-decoration: underline;
+    }
+  }
+}
+
+.project-card__summary {
+  margin: 0;
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.project-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 0.9em;
+  margin: 0;
+  font-size: 0.85em;
+  line-height: 1.5;
+  color: var(--global-text-color);
+  opacity: 0.85;
+}
+
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  margin: 0.2em 0 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0;
+    padding: 0.05em 0.55em;
+    border: 1px solid var(--global-border-color);
+    border-radius: 999px;
+    font-size: 0.78em;
+    line-height: 1.6;
+    color: var(--global-text-color);
+  }
+}
+
+@media (max-width: $small) {
+  .project-list .project-card,
+  .project-card--plain {
+    flex-direction: column;
+  }
+
+  .project-list .project-card__thumb,
+  .project-card--plain .project-card__thumb {
+    flex-basis: auto;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* --- Custom: WCAG AA color contrast fixes --- */
+/* Light mode: darker teal links (>= 5.5:1 on #fff) and darker footer text (>= 5.5:1 on #f2f3f3). */
+html:not([data-theme="dark"]) {
+  --global-link-color: #1e6b7f;
+  --global-link-color-hover: #154d5c;
+  --global-link-color-visited: #1e6b7f;
+}
+
+html:not([data-theme="dark"]) .page__footer,
+html:not([data-theme="dark"]) .page__footer a,
+html:not([data-theme="dark"]) .page__footer .fas,
+html:not([data-theme="dark"]) .page__footer .fab,
+html:not([data-theme="dark"]) .page__footer .far,
+html:not([data-theme="dark"]) .page__footer .fal {
+  color: #575f66;
+}
+
+/* Dark mode: brighter links (>= 4.5:1 on #474747) and readable table headers. */
+html[data-theme="dark"] {
+  --global-link-color: #5cc8e0;
+  --global-link-color-hover: #8ad9ea;
+  --global-link-color-visited: #5cc8e0;
+}
+
+html[data-theme="dark"] thead,
+html[data-theme="dark"] th {
+  background-color: #333;
+  color: #f3f3f3;
+}
+

@@ -1,0 +1,79 @@
+---
+layout: archive
+title: 專案
+heading: 專案
+subtitle: 技術專案與傳播行銷分析專案
+description: 呂思辰的課程與競賽專案列表，涵蓋統計研究、消費者研究、廣告企劃、公關企劃與社群輿情分析。
+excerpt: 呂思辰的課程與競賽專案列表，涵蓋統計研究、消費者研究、廣告企劃、公關企劃與社群輿情分析。
+permalink: /projects/
+lang: zh-Hant
+translation_url: /en/projects/
+author_profile: true
+---
+
+## 近期研究與開發方向
+
+2027 年統計研究所入學考試後，預計進行的應用統計與資料工作涵蓋迴歸分析、SQL 資料管線與多變量／統計學習，並整理統計研究所考古題考點分析的公開版。以上皆尚未完成，完成後將附上可驗證的程式碼與報告連結；完成前不列為成果，也不列為已具備的技能。
+
+## 傳播與行銷分析專案
+
+課程與競賽專案列表。「人口結構與社會福利支出研究」已公開專案頁，列出關鍵成果、負責範圍、方法與限制；其餘專案目前以摘要列出，並標示個人負責範圍，以及企劃是否實際執行或採用。
+
+{% assign listed_projects = site.projects | sort: "order" %}
+{% if listed_projects.size > 0 %}
+<ul class="project-list">
+  {% for project in listed_projects %}
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+      {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}
+      <p class="project-card__meta">
+        {% if project.category %}<span>{{ project.category }}</span>{% endif %}
+        {% if project.role %}<span>負責範圍：{{ project.role }}</span>{% endif %}
+        {% if project.status %}<span>狀態：{{ project.status }}</span>{% endif %}
+      </p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h3>其他課程與競賽專案（摘要）</h3>
+
+<ul class="project-list">
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">虎牌啤酒廣告企劃</h4>
+      <p class="project-card__summary">廠商代表到課堂說明需求；深訪 13 位 18–22 歲學生，歸納兩項受眾洞察，核心訊息為「集結成團，無處不街頭」。</p>
+      <p class="project-card__meta"><span>廣告策略與企劃課程小組提案（課程提案，採用／執行未確認）</span><span>負責範圍：消費者調查整理、人物側寫建構</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">好鄰居藥業聯盟公關企劃</h4>
+      <p class="project-card__summary">以「長照的第一步，從藥局開始」為核心主張，規劃藥局作為長照資訊入口的溝通策略。</p>
+      <p class="project-card__meta"><span>校園公關競賽小組提案（競賽提案，未實際執行）</span><span>負責範圍：EICP 資料整理；參與受眾研究與公關策略發想</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">野灣野生動物保育協會輿情分析</h4>
+      <p class="project-card__summary">小組專案整體比較新聞與社群平台的聲量分布、文章占比與變化趨勢。</p>
+      <p class="project-card__meta"><span>社群大數據分析競賽（競賽小組分析）</span><span>負責範圍：僅媒體渠道分析一小部分</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">CAFE!N My Rhythm 品牌認知與數位行銷企劃</h4>
+      <p class="project-card__summary">以「日常再忙，美好不將就」為主訊息，串連人格測驗、品牌歌曲共創與快閃活動，並以漏斗假設推估參與量。</p>
+      <p class="project-card__meta"><span>課程小組企劃（未實際執行）</span><span>負責範圍：小組企劃成員（詳細分工待補）</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">Gogoro Luna 公關企劃</h4>
+      <p class="project-card__summary">以認知落差、主訊息、Message House 與兩波傳播規劃，處理車款適配與騎乘費力的歸因問題。</p>
+      <p class="project-card__meta"><span>行銷公關課程小組企劃（未實際執行）</span><span>負責範圍：簡報整理與報告</span></p>
+    </div>
+  </li>
+</ul>

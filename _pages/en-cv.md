@@ -1,0 +1,90 @@
+---
+layout: single
+title: "CV"
+heading: CV
+subtitle: Si-Chen Lu
+description: Education, projects, activities, skills, and language test records of Si-Chen Lu.
+permalink: /en/cv/
+lang: en
+translation_url: /cv/
+author_profile: true
+excerpt: "Education, projects, activities, skills, and language test records of Si-Chen Lu."
+---
+
+## Education
+
+### National Chengchi University (NCCU), Department of Advertising (Strategy and Creative Communication track)
+
+*Senior; expected to graduate in June 2027*
+
+## Relevant Coursework
+
+- Statistics: Statistics, communication statistics, probability theory, mathematical statistics, calculus, linear algebra
+- Planned for spring 2027: Regression analysis, multivariate analysis, statistical machine learning
+- Marketing and communication: Advertising strategy and planning, public relations strategy and planning, consumer behavior, international marketing communication strategy, digital marketing planning practice, marketing public relations
+
+## Current Focus & Upcoming Technical Work
+
+After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning, together with a public edition of the statistics graduate entrance exam topic analysis. None of this work is complete yet; code and report links will be added once it is, and nothing is listed as a result or as an acquired skill before then.
+
+## Communication and Marketing Analysis Projects
+
+### Population Structure and Social Welfare Expenditure Research | Communication statistics course project (group work)
+
+Responsible for compiling the report and participated in data collection, organization, analysis, and writing. Used JASP for t-tests, one-way ANOVA, and simple linear regression, with follow-up checks on effect sizes, group labels, and the limits of inference.
+
+### Tiger Beer Advertising Proposal | Advertising strategy and planning course (company brief presented in class; group proposal; adoption/execution unconfirmed)
+
+The team conducted in-depth interviews with students aged 18-22 and combined the findings with EICP data. Responsible for organizing consumer research and developing personas as a basis for the advertising strategy.
+
+### Good Neighbor Pharmacy Alliance Public Relations Proposal | Campus public relations competition (company proposal brief; group proposal, not implemented)
+
+The proposal addressed communication strategy for community pharmacies as entry points for long-term care information. Responsible for organizing EICP data and participated in audience research and public relations strategy development.
+
+### CAFE!N Brand Awareness and Digital Marketing Proposal | Course group proposal (not implemented)
+
+Built around the message "busy days, uncompromising quality," linking a consumer journey with advertising funnel estimates; detailed division of work to be added.
+
+### Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (not implemented)
+
+Perception-gap definition, key message, and Message House; responsible for presentation preparation and delivery.
+
+### Social Listening Analysis for a Wildlife Conservation Association | Social big data analysis competition (competition team)
+
+Responsible only for a small part of the media channel analysis. Used OpView to compare volume distribution, article share, and trends over time across news and social media platforms.
+
+## Experience & Activities
+
+### NCCU Toastmasters | Public Relations Officer
+
+*First to second year; served for one semester*
+
+Responsible for social media account management and external liaison.
+
+### NCCU Yue-Ren | Lead Organizer
+
+*First semester of the second year*
+
+Formed a team and organized an interdisciplinary lecture; completed one event.
+
+### College of Communication Digital Platform | Information Management Team Lead
+
+*Second to third year; served for one academic year*
+
+Responsible for managing the platform website and equipment systems, and participated in producing and developing regular exhibitions.
+
+### Business Planning Section, Economic Development Department, New Taipei City Government | Part-Time Work
+
+*Summer 2026*
+
+## Skills
+
+- **Statistical tools**: JASP (course analysis experience)
+- **Data analysis**: EICP and OpView (project use); Power BI, Tableau, and Google Analytics (course use)
+- **Design tools**: Adobe Photoshop, Illustrator, InDesign, and Blender
+
+## Languages
+
+- Chinese: Native
+- English: TOEIC 855
+- Japanese: JLPT N2 passed

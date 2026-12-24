@@ -1,0 +1,349 @@
+# 呂思辰 / Si-Chen Lu — personal website (AcademicPages theme, parallel version)
+# NOTE: Jekyll does not reload this file automatically under `jekyll serve -l`;
+# restart the server process after editing it.
+
+# Basic Site Settings
+locale                   : "zh-TW"
+site_theme               : "default" # "default", "air", "sunrise", "mint", "dirt", "contrast"
+title                    : "呂思辰"
+title_en                 : "Si-Chen Lu"
+title_separator          : "-"
+name                     : &name "呂思辰"
+description              : &description "呂思辰，國立政治大學廣告學系四年級；研究興趣為數據分析、統計方法與應用。"
+description_en           : "Si-Chen Lu, a senior in the Department of Advertising at National Chengchi University (NCCU); research interests in data analysis, statistical methods, and their applications."
+url                      : "https://semter.github.io"
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
+repository               : "Semter/semter.github.io"
+
+# Site Author (Chinese pages) - blank fields are not shown in the sidebar.
+author:
+  avatar           : # 無頭像（空值時不輸出圖片）
+  name             : "呂思辰"
+  pronouns         :
+  bio              : "國立政治大學廣告學系四年級；研究興趣為數據分析、統計方法與應用。"
+  location         :
+  employer         : "國立政治大學"
+  uri              :
+  email            : "eoeo74042226@gmail.com"
+
+  # Academic websites
+  academia         :
+  arxiv            :
+  googlescholar    :
+  inspire-hep      :
+  impactstory      :
+  orcid            :
+  semantic         :
+  ssrn             :
+  pubmed           :
+  researchgate     :
+  scopus           :
+  zotero           :
+
+  # Repositories and software development
+  bitbucket        :
+  codepen          :
+  dribbble         :
+  github           : "Semter"
+  kaggle           :
+  stackoverflow    :
+
+  # Social media
+  artstation       :
+  bluesky          :
+  facebook         :
+  flickr           :
+  foursquare       :
+  goodreads        :
+  google_plus      :
+  keybase          :
+  instagram        :
+  lastfm           :
+  linkedin         :
+  mastodon         :
+  medium           :
+  pinterest        :
+  soundcloud       :
+  steam            :
+  telegram         :
+  tumblr           :
+  twitter          :
+  vine             :
+  weibo            :
+  wikipedia        :
+  xing             :
+  youtube          :
+  zhihu            :
+
+# Site Author (English pages, page.lang == "en")
+author_en:
+  avatar           : # no avatar (no image is rendered while empty)
+  name             : "Si-Chen Lu"
+  pronouns         :
+  bio              : "Senior in the Department of Advertising at National Chengchi University (NCCU); research interests in data analysis, statistical methods, and their applications."
+  location         :
+  employer         : "National Chengchi University"
+  uri              :
+  email            : "eoeo74042226@gmail.com"
+
+  academia         :
+  arxiv            :
+  googlescholar    :
+  inspire-hep      :
+  impactstory      :
+  orcid            :
+  semantic         :
+  ssrn             :
+  pubmed           :
+  researchgate     :
+  scopus           :
+  zotero           :
+
+  bitbucket        :
+  codepen          :
+  dribbble         :
+  github           : "Semter"
+  kaggle           :
+  stackoverflow    :
+
+  artstation       :
+  bluesky          :
+  facebook         :
+  flickr           :
+  foursquare       :
+  goodreads        :
+  google_plus      :
+  keybase          :
+  instagram        :
+  lastfm           :
+  linkedin         :
+  mastodon         :
+  medium           :
+  pinterest        :
+  soundcloud       :
+  steam            :
+  telegram         :
+  tumblr           :
+  twitter          :
+  vine             :
+  weibo            :
+  wikipedia        :
+  xing             :
+  youtube          :
+  zhihu            :
+
+# Publication Category - headings for publication categories (future use)
+publication_category:
+  books:
+    title: 'Books'
+  manuscripts:
+    title: 'Journal Articles'
+  conferences:
+    title: 'Conference Papers'
+
+# Site Settings
+teaser                   : # filename of teaser fallback image placed in /images/
+breadcrumbs              : false
+words_per_minute         : 160
+future                   : true
+read_more                : "disabled"
+talkmap_link             : false
+comments:
+  provider               : # disabled (blank)
+  disqus:
+    shortname            :
+  discourse:
+    server               :
+  facebook:
+    appid                :
+    num_posts            :
+    colorscheme          :
+atom_feed:
+  hide                   : true # no blog posts; hide the RSS feed link
+  path                   : # blank (default) uses feed.xml
+
+# SEO Related
+google_site_verification :
+bing_site_verification   :
+alexa_site_verification  :
+yandex_site_verification :
+
+# Social Sharing
+twitter:
+  username               :
+facebook:
+  username               :
+  app_id                 :
+  publisher              :
+og_image                 : # 清空（無預設分享圖）
+og_description           :
+social:
+  type                   : # Person or Organization (defaults to Person)
+  name                   :
+  links: # An array of links to social media profiles
+
+# Analytics
+analytics:
+  provider               : "false"
+  google:
+    tracking_id          :
+
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+  - files
+exclude:
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - .asset-cache
+  - .bundle
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - CHANGELOG
+  - Capfile
+  - config
+  - Dockerfile
+  - Gemfile
+  - Gruntfile.js
+  - gulpfile.js
+  - LICENSE
+  - local
+  - log
+  - node_modules
+  - package.json*
+  - package-lock.json
+  - .pages.yml
+  - Rakefile
+  - README
+  - README.md
+  - docker-compose.yaml
+  - _config_docker.yml
+  - .devcontainer
+  - tmp
+  - vendor
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
+# Conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
+
+# Markdown Processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  header_links: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+  projects_en:
+    output: true
+    permalink: /en/projects/:name/
+  publications:
+    output: true
+    permalink: /publications/:path/
+
+# Defaults for pages and collections
+defaults:
+  # _pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      share: false
+      comments: false
+      related: false
+  # _projects
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: single
+      show_date: false # collection docs without "date" get the file mtime; only show a date when show_date: true and date are set explicitly
+      author_profile: true
+      share: false
+      comments: false
+      related: false
+  # _projects_en
+  - scope:
+      path: ""
+      type: projects_en
+    values:
+      layout: single
+      show_date: false # collection docs without "date" get the file mtime; only show a date when show_date: true and date are set explicitly
+      author_profile: true
+      share: false
+      comments: false
+      related: false
+  # _publications (reserved for future use; currently no documents)
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: single
+      author_profile: true
+      share: false
+      comments: false
+      related: false
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed
+
+# Outputting
+permalink: /:categories/:title/
+timezone: Asia/Taipei
+
+# Plugins (GitHub Pages compatible)
+plugins:
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+# Mimic GitHub Pages with --safe
+whitelist:
+  - jekyll-gist
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jemoji
+
+# Archives (liquid method; no archive pages are currently published)
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+# HTML Compression
+compress_html:
+  clippings: all
+  comments: ["<!-- ", " -->"]
+  ignore:
+    envs: development

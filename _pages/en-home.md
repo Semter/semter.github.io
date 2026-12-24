@@ -1,0 +1,109 @@
+---
+layout: single
+title: "Si-Chen Lu"
+heading: Si-Chen Lu
+subtitle: Senior, Department of Advertising, National Chengchi University (NCCU)
+description: Personal website of Si-Chen Lu, with course and competition projects, activities, skills, and language test records.
+permalink: /en/
+lang: en
+translation_url: /
+author_profile: true
+excerpt: "Personal website of Si-Chen Lu, with course and competition projects, activities, skills, and language test records."
+---
+
+Senior in the Department of Advertising (Strategy and Creative Communication track) at National Chengchi University (NCCU); expected to graduate in June 2027. Research interests include data analysis, statistical methods, and their applications; currently preparing for the 2027 entrance examinations for statistics graduate programs.
+
+## Profile
+
+- **Education**: Senior, Department of Advertising, NCCU.
+- **Language tests**: TOEIC 855; JLPT N2 passed.
+- **Relevant coursework (statistics)**: Statistics, communication statistics, probability theory, mathematical statistics, calculus, and linear algebra; regression analysis, multivariate analysis, and statistical machine learning planned for spring 2027.
+- **Relevant coursework (marketing and communication)**: Advertising strategy and planning, public relations strategy and planning, consumer behavior, international marketing communication strategy, digital marketing planning practice, and marketing public relations.
+- **Project areas**: Statistics course research, consumer research, advertising planning, public relations planning, and social listening analysis.
+
+## Project Areas
+
+- **Statistical research**: t-tests, one-way ANOVA, simple linear regression, effect sizes, and checks on the limits of inference.
+- **Consumer research**: Organizing in-depth interview data and EICP data, and building audience profiles.
+- **Social listening analysis**: OpView volume distribution, article share, main posts and replies, response ratios, and trend comparisons.
+- **Planning and strategy**: Advertising strategy, public relations strategy, Message House, and communication planning.
+
+## Research Interests and Future Plans
+
+- **Research interests**: Data analysis, statistical methods, and their applications. The specific research area is still being explored; biostatistics is one candidate direction.
+- **Background**: Advertising strategy and consumer research proposals (Tiger Beer, Good Neighbor Pharmacy Alliance, CAFE!N, and Gogoro Luna) provided experience in audience research, data organization, and strategy planning; the proposals were course or competition proposals, and no implemented outcomes are listed. Project work used EICP and OpView, coursework used Google Analytics and Tableau, and statistics courses included practice with JASP. Coursework covers statistics, probability theory, mathematical statistics, calculus, and linear algebra. The population structure and social welfare expenditure project involved statistical analysis and a methodological re-examination. Current preparation is for the 2027 entrance examinations for statistics graduate programs. In the WildOne social listening project, the role was responsible only for a small part of the media channel analysis.
+- **Future plans**: Planned coursework for spring 2027 includes regression analysis, multivariate analysis, and statistical machine learning. After the entrance examinations, planned self-study covers SQL (PostgreSQL), SAS, and R, together with building a data analysis portfolio. If admitted to a graduate program, the research direction will be narrowed based on coursework and research experience; candidate areas include data analysis, statistical methods, and biostatistics.
+
+## Current Focus & Upcoming Technical Work
+
+After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning, together with a public edition of the statistics graduate entrance exam topic analysis. None of this work is complete yet; code and report links will be added once it is, and nothing is listed as a result or as an acquired skill before then.
+
+## Communication and Marketing Analysis Projects
+
+{% assign listed_projects = site.projects_en | sort: "order" %}
+{% if listed_projects.size > 0 %}
+<ul class="project-list">
+  {% for project in listed_projects %}
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+      {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}
+      <p class="project-card__meta">
+        {% if project.category %}<span>{{ project.category }}</span>{% endif %}
+        {% if project.role %}<span>Role: {{ project.role }}</span>{% endif %}
+        {% if project.status %}<span>Status: {{ project.status }}</span>{% endif %}
+      </p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h3>Other Course and Competition Projects (summaries)</h3>
+
+<ul class="project-list">
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">Tiger Beer Advertising Proposal</h4>
+      <p class="project-card__summary">A brand representative presented the brief in class; in-depth interviews with 13 students aged 18–22 informed two audience insights, leading to the core message “Form a crew, and the street is everywhere.”</p>
+      <p class="project-card__meta"><span>Advertising strategy and planning course group proposal (course proposal; adoption/execution unconfirmed)</span><span>Role: Consumer research organization and persona development</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">Good Neighbor Pharmacy Alliance PR Proposal</h4>
+      <p class="project-card__summary">Centered on “The first step in long-term care starts at the pharmacy,” the proposal plans communication that positions pharmacies as entry points for long-term-care information.</p>
+      <p class="project-card__meta"><span>Campus public relations competition group proposal (competition proposal; not implemented)</span><span>Role: EICP data organization; contributed to audience research and public relations strategy development</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">Social Listening Analysis for the WildOne Wildlife Conservation Association</h4>
+      <p class="project-card__summary">The group project as a whole compared volume distribution, article share, and trends across news and social platforms.</p>
+      <p class="project-card__meta"><span>Social big data analysis competition (competition group analysis)</span><span>Role: Responsible only for a small part of the media channel analysis</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">CAFE!N My Rhythm: Brand Awareness and Digital Marketing Plan</h4>
+      <p class="project-card__summary">Built around the message “However busy life gets, do not settle for less,” the plan links a personality quiz, co-creation of a brand song, and a pop-up event, with funnel assumptions used to estimate participation.</p>
+      <p class="project-card__meta"><span>Course group plan (not implemented)</span><span>Role: Course group plan member (detailed division of work to be added)</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">Gogoro Luna Public Relations Plan</h4>
+      <p class="project-card__summary">Uses a perception gap, a main message, the Message House, and a two-wave communications plan to address the attribution problem around scooter fit and riding feeling like hard work.</p>
+      <p class="project-card__meta"><span>Marketing public relations course group plan (not implemented)</span><span>Role: Presentation preparation and presenting</span></p>
+    </div>
+  </li>
+</ul>
+
+## Experience and Activities
+
+- NCCU Toastmasters ｜ Public Relations Officer (first to second year; one semester)
+- NCCU Yue-Ren ｜ Lead Organizer (first semester of the second year)
+- College of Communication Digital Platform ｜ Information Management Team Lead (second to third year; one academic year)
+- Business Planning Section, Economic Development Department, New Taipei City Government ｜ Part-Time Work (summer 2026)
+
+[About]({{ '/en/about/' | relative_url }}) · [Projects]({{ '/en/projects/' | relative_url }}) · [CV]({{ '/en/cv/' | relative_url }}) · [Contact]({{ '/en/contact/' | relative_url }})

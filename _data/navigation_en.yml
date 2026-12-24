@@ -1,0 +1,16 @@
+# English navigation (used when page.lang == "en")
+main:
+  - title: "Home"
+    url: /en/
+
+  - title: "Projects"
+    url: /en/projects/
+
+  - title: "About"
+    url: /en/about/
+
+  - title: "CV"
+    url: /en/cv/
+
+  - title: "Contact"
+    url: /en/contact/

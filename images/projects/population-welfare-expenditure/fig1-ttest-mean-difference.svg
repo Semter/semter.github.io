@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="432pt" viewBox="0 0 460.8 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T09:34:58.992447</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.6.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 460.8 432 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 67.82976 275.2704 
+L 420.06528 275.2704 
+" clip-path="url(#p976450ab69)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 67.82976 225.8784 
+L 420.06528 225.8784 
+" clip-path="url(#p976450ab69)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 67.82976 176.4864 
+L 420.06528 176.4864 
+" clip-path="url(#p976450ab69)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 67.82976 127.0944 
+L 420.06528 127.0944 
+" clip-path="url(#p976450ab69)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 94.9248 275.2704 
+L 167.17824 275.2704 
+L 167.17824 115.141536 
+L 94.9248 115.141536 
+z
+" clip-path="url(#p976450ab69)" style="fill: #3b4a6b"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 92.215296 323.9568 
+L 169.887744 323.9568 
+Q 180.72576 323.9568 180.72576 313.79616 
+L 180.72576 312.10272 
+Q 180.72576 301.94208 169.887744 301.94208 
+L 92.215296 301.94208 
+Q 81.37728 301.94208 81.37728 312.10272 
+L 81.37728 313.79616 
+Q 81.37728 323.9568 92.215296 323.9568 
+z
+" clip-path="url(#p976450ab69)" style="fill: #fafafa; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 216.85248 275.2704 
+L 289.10592 275.2704 
+L 289.10592 195.650496 
+L 216.85248 195.650496 
+z
+" clip-path="url(#p976450ab69)" style="fill: #3b4a6b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 214.142976 323.9568 
+L 291.815424 323.9568 
+Q 302.65344 323.9568 302.65344 313.79616 
+L 302.65344 312.10272 
+Q 302.65344 301.94208 291.815424 301.94208 
+L 214.142976 301.94208 
+Q 203.30496 301.94208 203.30496 312.10272 
+L 203.30496 313.79616 
+Q 203.30496 323.9568 214.142976 323.9568 
+z
+" clip-path="url(#p976450ab69)" style="fill: #fafafa; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 338.78016 275.2704 
+L 411.0336 275.2704 
+L 411.0336 165.323808 
+L 338.78016 165.323808 
+z
+" clip-path="url(#p976450ab69)" style="fill: #3b4a6b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 336.070656 323.9568 
+L 413.743104 323.9568 
+Q 424.58112 323.9568 424.58112 313.79616 
+L 424.58112 312.10272 
+Q 424.58112 301.94208 413.743104 301.94208 
+L 336.070656 301.94208 
+Q 325.23264 301.94208 325.23264 312.10272 
+L 325.23264 313.79616 
+Q 325.23264 323.9568 336.070656 323.9568 
+z
+" clip-path="url(#p976450ab69)" style="fill: #fafafa; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 19.058688 395.928 
+L 441.741312 395.928 
+Q 447.16032 395.928 447.16032 390.84768 
+L 447.16032 354.43872 
+Q 447.16032 349.3584 441.741312 349.3584 
+L 19.058688 349.3584 
+Q 13.63968 349.3584 13.63968 354.43872 
+L 13.63968 390.84768 
+Q 13.63968 395.928 19.058688 395.928 
+z
+" clip-path="url(#p976450ab69)" style="fill: #fff7f6; stroke: #d9d9d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 13.63968 41.57568 
+L 447.16032 41.57568 
+" clip-path="url(#p976450ab69)" style="fill: none; stroke: #b42318; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 13.63968 395.928 
+L 13.63968 349.3584 
+" clip-path="url(#p976450ab69)" style="fill: none; stroke: #b42318; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #222222; font: 700 17.5px 'Noto Sans TC'; text-anchor: start" x="13.63968" y="34.204006" transform="rotate(-0 13.63968 34.204006)">直轄市與非直轄市：平均差與 p 值</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #595959; font: 11.5px 'Noto Sans TC'; text-anchor: start" x="13.63968" y="59.196161" transform="rotate(-0 13.63968 59.196161)">原課堂獨立樣本 t 檢定｜平均差＝非直轄市 − 直轄市</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #595959; font: 11px 'Noto Sans TC'; text-anchor: end" x="58.79808" y="278.388213" transform="rotate(-0 58.79808 278.388213)">0.0</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #595959; font: 11px 'Noto Sans TC'; text-anchor: end" x="58.79808" y="228.996213" transform="rotate(-0 58.79808 228.996213)">0.5</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #595959; font: 11px 'Noto Sans TC'; text-anchor: end" x="58.79808" y="179.604213" transform="rotate(-0 58.79808 179.604213)">1.0</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #595959; font: 11px 'Noto Sans TC'; text-anchor: end" x="58.79808" y="130.212213" transform="rotate(-0 58.79808 130.212213)">1.5</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #595959; font: 11.5px 'Noto Sans TC'; text-anchor: start" x="67.82976" y="82.970901" transform="rotate(-0 67.82976 82.970901)">平均差（原指標尺度，單位待核對）</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #222222; font: 700 15px 'Noto Sans TC'; text-anchor: middle" x="131.05152" y="106.836216" transform="rotate(-0 131.05152 106.836216)">1.621</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #222222; font: 13px 'Noto Sans TC'; text-anchor: middle" x="131.05152" y="296.201587" transform="rotate(-0 131.05152 296.201587)">民國 100 年</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #222222; font: 12.5px 'Noto Sans TC'; text-anchor: middle" x="131.05152" y="316.492409" transform="rotate(-0 131.05152 316.492409)">p = .222</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #222222; font: 700 15px 'Noto Sans TC'; text-anchor: middle" x="252.9792" y="187.345176" transform="rotate(-0 252.9792 187.345176)">0.806</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #222222; font: 13px 'Noto Sans TC'; text-anchor: middle" x="252.9792" y="296.201587" transform="rotate(-0 252.9792 296.201587)">民國 105 年</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #222222; font: 12.5px 'Noto Sans TC'; text-anchor: middle" x="252.9792" y="316.492409" transform="rotate(-0 252.9792 316.492409)">p = .088</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #222222; font: 700 15px 'Noto Sans TC'; text-anchor: middle" x="374.90688" y="157.018488" transform="rotate(-0 374.90688 157.018488)">1.113</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #222222; font: 13px 'Noto Sans TC'; text-anchor: middle" x="374.90688" y="296.201587" transform="rotate(-0 374.90688 296.201587)">民國 110 年</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #222222; font: 12.5px 'Noto Sans TC'; text-anchor: middle" x="374.90688" y="316.492409" transform="rotate(-0 374.90688 316.492409)">p = .055</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #b42318; font: 700 12px 'Noto Sans TC'; text-anchor: middle" x="243.94752" y="343.269705" transform="rotate(-0 243.94752 343.269705)">三次均未達 .05</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #222222; font: 11.5px 'Noto Sans TC'" transform="translate(27.1872 365.285441)">2026 年重新檢視：尚無足夠證據拒絕兩組平均數</text>
+    <text style="fill: #222222; font: 11.5px 'Noto Sans TC'" transform="translate(27.1872 382.107246)">相等的假設，不等於證明沒有差異；平均差未逐年增加。</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #595959; font: 10px 'Noto Sans TC'" transform="translate(13.63968 406.477336)">來源：原課堂報告 JASP 輸出彙總，2026 年 10 月核對；非重新估計。</text>
+    <text style="fill: #595959; font: 10px 'Noto Sans TC'" transform="translate(13.63968 420.309055)">兩組 n：100 年 6 與 16，105、110 年 5 與 16。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p976450ab69">
+   <rect x="4.608" y="4.32" width="451.584" height="423.36"/>
+  </clipPath>
+ </defs>
+</svg>

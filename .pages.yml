@@ -1,0 +1,412 @@
+# Pages CMS 設定檔 — 呂思辰個人網站
+# https://app.pagescms.org 會讀取此檔決定後台可編輯的內容。
+# 此檔已列入 _config.yml 的 exclude，不會輸出到網站。
+
+media:
+  input: images
+  output: "/images"
+settings:
+  content:
+    merge: true
+content:
+- name: pages_zh
+  label: 中文頁面
+  type: group
+  items:
+  - name: home_zh
+    label: 首頁（中文）
+    type: file
+    path: _pages/home.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: projects_page_zh
+    label: 專案頁（中文）
+    type: file
+    path: _pages/projects.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: about_zh
+    label: 關於（中文）
+    type: file
+    path: _pages/about-zh.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: cv_zh
+    label: CV（中文）
+    type: file
+    path: _pages/cv-zh.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: contact_zh
+    label: 聯絡（中文）
+    type: file
+    path: _pages/contact-zh.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+- name: pages_en
+  label: 英文頁面
+  type: group
+  items:
+  - name: home_en
+    label: 首頁（英文）
+    type: file
+    path: _pages/en-home.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: projects_page_en
+    label: 專案頁（英文）
+    type: file
+    path: _pages/en-projects.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: about_en
+    label: 關於（英文）
+    type: file
+    path: _pages/en-about.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: cv_en
+    label: CV（英文）
+    type: file
+    path: _pages/en-cv.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+  - name: contact_en
+    label: 聯絡（英文）
+    type: file
+    path: _pages/en-contact.md
+    operations: false
+    fields:
+    - name: heading
+      label: 頁面大標題
+      type: string
+    - name: subtitle
+      label: 副標題
+      type: string
+    - name: description
+      label: 頁面描述（SEO）
+      type: text
+    - name: body
+      label: 內文（Markdown；含 {% %} 或 {{ }} 的段落請勿刪改）
+      type: code
+      options:
+        format: markdown
+- name: projects
+  label: 專案條目（中文）
+  type: collection
+  path: _projects
+  filename:
+    template: "{primary}.md"
+    field: create
+  view:
+    fields:
+    - title
+    - category
+    - status
+    - published
+    - order
+    primary: title
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: title
+    label: 標題
+    type: string
+    required: true
+  - name: heading
+    label: 頁面大標題
+    type: string
+  - name: subtitle
+    label: 副標題
+    type: string
+  - name: description
+    label: 頁面描述（SEO）
+    type: text
+  - name: summary
+    label: 摘要（顯示於專案列表）
+    type: text
+  - name: category
+    label: 類型
+    type: string
+  - name: semester
+    label: 學期／時間
+    type: string
+  - name: role
+    label: 負責範圍
+    type: text
+  - name: tools
+    label: 工具
+    type: string
+    list: true
+  - name: status
+    label: 狀態
+    type: string
+  - name: featured
+    label: 在首頁精選顯示
+    type: boolean
+    default: false
+  - name: order
+    label: 排序（數字小的在前）
+    type: number
+  - name: published
+    label: 公開此專案
+    type: boolean
+    default: false
+    description: 關閉時網站不會輸出此專案頁。公開前請確認組員同意。
+  - name: translation_url
+    label: 對應另一語言版本的網址
+    type: string
+    description: 例如 /en/projects/example/ 或 /projects/example/
+  - name: body
+    label: 內文（Markdown）
+    type: code
+    options:
+      format: markdown
+- name: projects_en
+  label: 專案條目（英文）
+  type: collection
+  path: _projects_en
+  filename:
+    template: "{primary}.md"
+    field: create
+  view:
+    fields:
+    - title
+    - category
+    - status
+    - published
+    - order
+    primary: title
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: title
+    label: 標題
+    type: string
+    required: true
+  - name: heading
+    label: 頁面大標題
+    type: string
+  - name: subtitle
+    label: 副標題
+    type: string
+  - name: description
+    label: 頁面描述（SEO）
+    type: text
+  - name: summary
+    label: 摘要（顯示於專案列表）
+    type: text
+  - name: category
+    label: 類型
+    type: string
+  - name: semester
+    label: 學期／時間
+    type: string
+  - name: role
+    label: 負責範圍
+    type: text
+  - name: tools
+    label: 工具
+    type: string
+    list: true
+  - name: status
+    label: 狀態
+    type: string
+  - name: featured
+    label: 在首頁精選顯示
+    type: boolean
+    default: false
+  - name: order
+    label: 排序（數字小的在前）
+    type: number
+  - name: published
+    label: 公開此專案
+    type: boolean
+    default: false
+    description: 關閉時網站不會輸出此專案頁。公開前請確認組員同意。
+  - name: translation_url
+    label: 對應另一語言版本的網址
+    type: string
+    description: 例如 /en/projects/example/ 或 /projects/example/
+  - name: body
+    label: 內文（Markdown）
+    type: code
+    options:
+      format: markdown
+- name: site_config
+  label: 網站設定（側欄作者資料）
+  type: file
+  path: _config.yml
+  fields:
+  - name: author
+    label: 中文頁側欄
+    type: object
+    fields:
+    - name: name
+      label: 姓名
+      type: string
+    - name: bio
+      label: 簡介
+      type: text
+    - name: employer
+      label: 學校／單位
+      type: string
+    - name: email
+      label: Email
+      type: string
+    - name: github
+      label: GitHub 帳號
+      type: string
+    - name: avatar
+      label: 頭像（images 內的檔名，留空則不顯示）
+      type: image
+  - name: author_en
+    label: 英文頁側欄
+    type: object
+    fields:
+    - name: name
+      label: 姓名
+      type: string
+    - name: bio
+      label: 簡介
+      type: text
+    - name: employer
+      label: 學校／單位
+      type: string
+    - name: email
+      label: Email
+      type: string
+    - name: github
+      label: GitHub 帳號
+      type: string
+    - name: avatar
+      label: 頭像（images 內的檔名，留空則不顯示）
+      type: image
