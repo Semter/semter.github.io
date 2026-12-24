@@ -23,7 +23,7 @@ A list of course and competition projects. The project page for “Population St
 {% if listed_projects.size > 0 %}
 <ul class="project-list">
   {% for project in listed_projects %}
-  <li class="project-card project-card--plain">
+  <li class="project-card project-card--plain{% if project.featured %} project-card--featured{% endif %}">
     <div class="project-card__body">
       <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
       {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}

@@ -446,3 +446,382 @@ html[data-theme="dark"] th {
   color: #f3f3f3;
 }
 
+
+/* ==========================================================================
+   Academic UI/UX upgrade (overnight 2026-12-25): CV two-column + print,
+   project pills & featured card, home scannability, reading width,
+   active nav, micro-interactions. Theme variables keep light/dark in sync.
+   ========================================================================== */
+
+/* --- A. Section rhythm & reading width --- */
+.page__content h2,
+.archive h2 {
+  margin-top: 2.1em;
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.page__content > h2:first-child,
+.archive > h2:first-child {
+  margin-top: 1.2em;
+}
+
+.page__content > p,
+.page__content > ul:not(.project-list):not(.interest-list),
+.page__content > ol,
+.archive > p,
+.archive > ul:not(.project-list):not(.interest-list),
+.archive > ol,
+.cv-section > ul,
+.cv-section > ol,
+.cv-section > p {
+  max-width: 68ch;
+}
+
+/* --- B. Sidebar balance (no photo, no placeholder) --- */
+.sidebar .author__content {
+  line-height: 1.5;
+}
+
+.sidebar .author__content:first-child {
+  padding-left: 0;
+}
+
+@media screen and (min-width: 1024px) {
+  .sidebar .author__name {
+    margin-top: 0;
+    margin-bottom: 0.35em;
+  }
+
+  .sidebar .author__bio {
+    margin-top: 0.25em;
+    margin-bottom: 1em;
+  }
+}
+
+/* --- C. Active navigation --- */
+.masthead__menu-item.selected:not(.masthead__menu-item--lg) a,
+.masthead__menu-item[aria-current="page"]:not(.masthead__menu-item--lg) a,
+.masthead .hidden-links li.selected a {
+  color: #1e6b7f;
+  font-weight: 700;
+  border-bottom: 2px solid #2f7f93;
+}
+
+html[data-theme="dark"] .masthead__menu-item.selected:not(.masthead__menu-item--lg) a,
+html[data-theme="dark"] .masthead .hidden-links li.selected a {
+  color: #5cc8e0;
+  border-bottom-color: #5cc8e0;
+}
+
+/* --- D. Home: lead, profile facts, interest grid --- */
+.page__content .lead {
+  max-width: 68ch;
+  margin: 0 0 1.25em;
+  font-size: 1.12em;
+  line-height: 1.75;
+  color: #3d454c;
+}
+
+html[data-theme="dark"] .page__content .lead {
+  color: #dcdfe2;
+}
+
+.profile-facts,
+.cv-facts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0.75em 0 1.5em;
+  border-top: 1px solid var(--global-border-color);
+}
+
+.profile-facts__row,
+.cv-facts__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.1em 1.25rem;
+  padding: 0.55em 0;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.profile-facts dt,
+.cv-facts dt {
+  margin: 0;
+  font-weight: 700;
+  color: var(--global-text-color);
+}
+
+.profile-facts dd,
+.cv-facts dd {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: $medium) {
+  .profile-facts__row,
+  .cv-facts__row {
+    grid-template-columns: minmax(9.5rem, 12rem) minmax(0, 1fr);
+    align-items: baseline;
+  }
+}
+
+.interest-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.9rem;
+  margin: 1em 0 1.75em;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+    padding: 0.85em 1em;
+    border: 1px solid var(--global-dark-border-color);
+    border-radius: $border-radius;
+    background: transparent;
+    line-height: 1.6;
+  }
+
+  strong {
+    display: block;
+    margin-bottom: 0.15em;
+    font-weight: 700;
+  }
+
+  @media (min-width: $medium) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+html[data-theme="dark"] .interest-list > li {
+  border-color: #8a8f93;
+}
+
+/* --- E. Project cards: outlined pills & featured study --- */
+.project-card__meta {
+  gap: 0.35em 0.6em;
+  align-items: baseline;
+  opacity: 1;
+}
+
+.project-card__meta > span {
+  color: #3d454c;
+}
+
+html[data-theme="dark"] .project-card__meta > span {
+  color: #e3e6e8;
+}
+
+.project-pill,
+.project-card__tags li,
+.project-card__meta > span:first-child {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.05em 0.65em;
+  border: 1px solid #9aa3a9;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.9em;
+  line-height: 1.6;
+  color: #1e6b7f;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+html[data-theme="dark"] .project-pill,
+html[data-theme="dark"] .project-card__tags li,
+html[data-theme="dark"] .project-card__meta > span:first-child {
+  background: transparent;
+  border-color: #9aa3a9;
+  color: #eef1f3;
+}
+
+.project-list > li.project-card--featured,
+.project-card.project-card--featured {
+  padding: 0.85em 0 0.95em 1em;
+  border-left: 3px solid #2f7f93;
+
+  .project-card__title {
+    font-size: 1.16em;
+  }
+}
+
+html[data-theme="dark"] .project-list > li.project-card--featured,
+html[data-theme="dark"] .project-card.project-card--featured {
+  border-left-color: #5cc8e0;
+}
+
+/* --- F. CV: two-column entries, sections, facts --- */
+.cv-section {
+  margin-top: 2rem;
+}
+
+.cv-section:first-of-type {
+  margin-top: 0.5rem;
+}
+
+.cv-section > h2 {
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--global-dark-border-color);
+}
+
+.cv-entry {
+  padding: 0.7em 0;
+  border-bottom: 1px solid var(--global-border-color);
+  border-radius: 2px;
+  transition: background-color 0.18s ease-in-out;
+
+  > h3 {
+    margin: 0 0 0.3em;
+    font-size: 1.05em;
+    line-height: 1.45;
+  }
+
+  > p,
+  > ul {
+    margin: 0.2em 0 0;
+  }
+
+  > .cv-date {
+    margin: 0 0 0.25em;
+    font-size: 0.9em;
+    font-style: normal;
+    font-variant-numeric: tabular-nums;
+    color: #4f585f;
+  }
+}
+
+html[data-theme="dark"] .cv-entry > .cv-date {
+  color: #cfd3d6;
+}
+
+@media (min-width: $medium) {
+  .cv-entry:has(> .cv-date) {
+    display: grid;
+    grid-template-columns: minmax(9.5rem, 11rem) minmax(0, 1fr);
+    column-gap: 1.5rem;
+    align-items: start;
+
+    > .cv-date {
+      grid-column: 1;
+      grid-row: 1 / span 20;
+      margin: 0.15em 0 0;
+      line-height: 1.5;
+    }
+
+    > :not(.cv-date) {
+      grid-column: 2;
+    }
+
+    > h3 {
+      margin-top: 0;
+    }
+  }
+}
+
+/* --- G. Micro-interactions --- */
+.project-card,
+.cv-entry {
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.18s ease-in-out;
+}
+
+.project-list .project-card--plain:hover,
+.project-list .project-card--plain:focus-within {
+  background-color: rgba(47, 127, 147, 0.05);
+}
+
+.cv-entry:hover {
+  background-color: rgba(47, 127, 147, 0.04);
+}
+
+html[data-theme="dark"] .project-list .project-card--plain:hover,
+html[data-theme="dark"] .project-list .project-card--plain:focus-within,
+html[data-theme="dark"] .cv-entry:hover {
+  background-color: rgba(92, 200, 224, 0.07);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .cv-entry,
+  .project-list .project-card--plain {
+    transition: none;
+  }
+}
+
+/* --- H. Print --- */
+@media print {
+  html,
+  body,
+  #main,
+  .page,
+  .archive,
+  .page__content {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  body,
+  .page__content,
+  .archive,
+  a,
+  .cv-date,
+  .project-card__meta > span,
+  .lead {
+    color: #111111 !important;
+  }
+
+  .masthead,
+  .sidebar,
+  .page__footer,
+  #theme-toggle,
+  .greedy-nav__toggle,
+  .breadcrumbs {
+    display: none !important;
+  }
+
+  #main {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    animation: none !important;
+  }
+
+  .page,
+  .archive,
+  .page__inner-wrap,
+  .page__content {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .page__content > p,
+  .page__content > ul,
+  .archive > p,
+  .archive > ul,
+  .cv-section > ul,
+  .page__content .lead {
+    max-width: 100%;
+  }
+
+  .cv-entry,
+  .cv-section,
+  .project-card,
+  .profile-facts__row,
+  .cv-facts__row,
+  figure {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cv-entry:hover,
+  .project-card:hover {
+    background: transparent !important;
+  }
+}

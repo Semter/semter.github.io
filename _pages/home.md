@@ -15,11 +15,13 @@ author_profile: true
 
 ## 基本資料
 
-- **學歷**：國立政治大學廣告學系四年級。
-- **語言檢定**：TOEIC 855 分；JLPT N2 通過。
-- **相關修課（統計）**：統計學、傳播統計、機率論、數理統計學、微積分、線性代數；2027 年春季預計修習迴歸分析、多變量分析、統計機器學習。
-- **相關修課（行銷傳播）**：廣告策略與企劃、公關策略與企劃、消費者行為、國際行銷傳播策略、數位行銷企劃實務、行銷公關。
-- **專案範圍**：統計課堂研究、消費者研究、廣告企劃、公關企劃、社群輿情分析。
+<dl class="profile-facts">
+  <div class="profile-facts__row"><dt>學歷</dt><dd>國立政治大學廣告學系四年級。</dd></div>
+  <div class="profile-facts__row"><dt>語言檢定</dt><dd>TOEIC 855 分；JLPT N2 通過。</dd></div>
+  <div class="profile-facts__row"><dt>相關修課（統計）</dt><dd>統計學、傳播統計、機率論、數理統計學、微積分、線性代數；2027 年春季預計修習迴歸分析、多變量分析、統計機器學習。</dd></div>
+  <div class="profile-facts__row"><dt>相關修課（行銷傳播）</dt><dd>廣告策略與企劃、公關策略與企劃、消費者行為、國際行銷傳播策略、數位行銷企劃實務、行銷公關。</dd></div>
+  <div class="profile-facts__row"><dt>專案範圍</dt><dd>統計課堂研究、消費者研究、廣告企劃、公關企劃、社群輿情分析。</dd></div>
+</dl>
 
 ## 專案類型
 
@@ -46,7 +48,7 @@ author_profile: true
 {% if listed_projects.size > 0 %}
 <ul class="project-list">
   {% for project in listed_projects %}
-  <li class="project-card project-card--plain">
+  <li class="project-card project-card--plain{% if project.featured %} project-card--featured{% endif %}">
     <div class="project-card__body">
       <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
       {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}

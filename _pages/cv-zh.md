@@ -94,15 +94,19 @@ author_profile: true
 <section class="cv-section" markdown="1">
 ## 技能
 
-- **統計工具**：JASP、R（課程分析經驗）
-- **資料分析**：EICP、OpView（專案應用）；Power BI、Tableau、Google Analytics（課堂使用）
-- **設計工具**：Adobe Photoshop、Illustrator、InDesign、Blender
+<dl class="cv-facts" markdown="0">
+  <div class="cv-facts__row"><dt>統計工具</dt><dd>JASP、R（課程分析經驗）</dd></div>
+  <div class="cv-facts__row"><dt>資料分析</dt><dd>EICP、OpView（專案應用）；Power BI、Tableau、Google Analytics（課堂使用）</dd></div>
+  <div class="cv-facts__row"><dt>設計工具</dt><dd>Adobe Photoshop、Illustrator、InDesign、Blender</dd></div>
+</dl>
 </section>
 
 <section class="cv-section" markdown="1">
 ## 語言
 
-- 中文：母語
-- 英文：TOEIC 855 分
-- 日文：JLPT N2 通過
+<dl class="cv-facts" markdown="0">
+  <div class="cv-facts__row"><dt>中文</dt><dd>母語</dd></div>
+  <div class="cv-facts__row"><dt>英文</dt><dd>TOEIC 855 分</dd></div>
+  <div class="cv-facts__row"><dt>日文</dt><dd>JLPT N2 通過</dd></div>
+</dl>
 </section>

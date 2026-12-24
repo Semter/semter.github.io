@@ -11,22 +11,26 @@ author_profile: true
 excerpt: "Personal website of Si-Chen Lu, with course and competition projects, activities, skills, and language test records."
 ---
 
-Senior in the Department of Advertising (Strategy and Creative Communication track) at National Chengchi University (NCCU); expected to graduate in June 2027. Research interests include data analysis, statistical methods, and their applications; currently preparing for the 2027 entrance examinations for statistics graduate programs.
+<p class="lead">Senior in the Department of Advertising (Strategy and Creative Communication track) at National Chengchi University (NCCU); expected to graduate in June 2027. Research interests include data analysis, statistical methods, and their applications; currently preparing for the 2027 entrance examinations for statistics graduate programs.</p>
 
 ## Profile
 
-- **Education**: Senior, Department of Advertising, NCCU.
-- **Language tests**: TOEIC 855; JLPT N2 passed.
-- **Relevant coursework (statistics)**: Statistics, communication statistics, probability theory, mathematical statistics, calculus, and linear algebra; regression analysis, multivariate analysis, and statistical machine learning planned for spring 2027.
-- **Relevant coursework (marketing and communication)**: Advertising strategy and planning, public relations strategy and planning, consumer behavior, international marketing communication strategy, digital marketing planning practice, and marketing public relations.
-- **Project areas**: Statistics course research, consumer research, advertising planning, public relations planning, and social listening analysis.
+<dl class="profile-facts">
+  <div class="profile-facts__row"><dt>Education</dt><dd>Senior, Department of Advertising, NCCU.</dd></div>
+  <div class="profile-facts__row"><dt>Language tests</dt><dd>TOEIC 855; JLPT N2 passed.</dd></div>
+  <div class="profile-facts__row"><dt>Relevant coursework (statistics)</dt><dd>Statistics, communication statistics, probability theory, mathematical statistics, calculus, and linear algebra; regression analysis, multivariate analysis, and statistical machine learning planned for spring 2027.</dd></div>
+  <div class="profile-facts__row"><dt>Relevant coursework (marketing and communication)</dt><dd>Advertising strategy and planning, public relations strategy and planning, consumer behavior, international marketing communication strategy, digital marketing planning practice, and marketing public relations.</dd></div>
+  <div class="profile-facts__row"><dt>Project areas</dt><dd>Statistics course research, consumer research, advertising planning, public relations planning, and social listening analysis.</dd></div>
+</dl>
 
 ## Project Areas
 
-- **Statistical research**: t-tests, one-way ANOVA, simple linear regression, effect sizes, and checks on the limits of inference.
-- **Consumer research**: Organizing in-depth interview data and EICP data, and building audience profiles.
-- **Social listening analysis**: OpView volume distribution, article share, main posts and replies, response ratios, and trend comparisons.
-- **Planning and strategy**: Advertising strategy, public relations strategy, Message House, and communication planning.
+<ul class="interest-list">
+  <li><strong>Statistical research</strong>: t-tests, one-way ANOVA, simple linear regression, effect sizes, and checks on the limits of inference.</li>
+  <li><strong>Consumer research</strong>: Organizing in-depth interview data and EICP data, and building audience profiles.</li>
+  <li><strong>Social listening analysis</strong>: OpView volume distribution, article share, main posts and replies, response ratios, and trend comparisons.</li>
+  <li><strong>Planning and strategy</strong>: Advertising strategy, public relations strategy, Message House, and communication planning.</li>
+</ul>
 
 ## Research Interests and Future Plans
 
@@ -44,7 +48,7 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 {% if listed_projects.size > 0 %}
 <ul class="project-list">
   {% for project in listed_projects %}
-  <li class="project-card project-card--plain">
+  <li class="project-card project-card--plain{% if project.featured %} project-card--featured{% endif %}">
     <div class="project-card__body">
       <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
       {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}

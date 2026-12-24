@@ -23,8 +23,8 @@
             {% elsif page.url contains link.url %}
               {% assign is_selected = true %}
             {% endif %}
-            <li class="masthead__menu-item {% if is_selected %}selected{% endif %}">
-              <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
+            <li class="masthead__menu-item {% if is_selected %}selected{% endif %}"{% if is_selected %} aria-current="page"{% endif %}>
+              <a href="{{ link.url | relative_url }}"{% if is_selected %} aria-current="page"{% endif %}>{{ link.title }}</a>
             </li>
           {% endfor %}
           {% if page.translation_url %}
