@@ -45,14 +45,14 @@ A list of course and competition projects. The project page for “Population St
     <div class="project-card__body">
       <h4 class="project-card__title">Tiger Beer Advertising Proposal</h4>
       <p class="project-card__summary">A brand representative presented the brief in class; in-depth interviews with 13 students aged 18–22 informed two audience insights, leading to the core message “Form a crew, and the street is everywhere.”</p>
-      <p class="project-card__meta"><span>Advertising strategy and planning course group proposal (course proposal; adoption/execution unconfirmed)</span><span>Role: Consumer research organization and persona development</span></p>
+      <p class="project-card__meta"><span>Advertising strategy and planning course group proposal (proposal only; not implemented)</span><span>Role: Consumer research organization and persona development</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Good Neighbor Pharmacy Alliance PR Proposal</h4>
       <p class="project-card__summary">Centered on “The first step in long-term care starts at the pharmacy,” the proposal plans communication that positions pharmacies as entry points for long-term-care information.</p>
-      <p class="project-card__meta"><span>Campus public relations competition group proposal (competition proposal; not implemented)</span><span>Role: EICP data organization; contributed to audience research and public relations strategy development</span></p>
+      <p class="project-card__meta"><span>Campus public relations competition group proposal (proposal only; not implemented)</span><span>Role: EICP data organization; contributed to audience research and public relations strategy development</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
@@ -66,14 +66,14 @@ A list of course and competition projects. The project page for “Population St
     <div class="project-card__body">
       <h4 class="project-card__title">CAFE!N My Rhythm: Brand Awareness and Digital Marketing Plan</h4>
       <p class="project-card__summary">Built around the message “However busy life gets, do not settle for less,” the plan links a personality quiz, co-creation of a brand song, and a pop-up event, with funnel assumptions used to estimate participation.</p>
-      <p class="project-card__meta"><span>Course group plan (not implemented)</span><span>Role: Course group plan member (detailed division of work to be added)</span></p>
+      <p class="project-card__meta"><span>Course group plan (proposal only; not implemented)</span><span>Role: Course group plan member (detailed division of work to be added)</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Gogoro Luna Public Relations Plan</h4>
       <p class="project-card__summary">Uses a perception gap, a main message, the Message House, and a two-wave communications plan to address the attribution problem around scooter fit and riding feeling like hard work.</p>
-      <p class="project-card__meta"><span>Marketing public relations course group plan (not implemented)</span><span>Role: Presentation preparation and presenting</span></p>
+      <p class="project-card__meta"><span>Marketing public relations course group plan (proposal only; not implemented)</span><span>Role: Presentation preparation and presenting</span></p>
     </div>
   </li>
 </ul>

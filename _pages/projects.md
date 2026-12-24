@@ -45,14 +45,14 @@ author_profile: true
     <div class="project-card__body">
       <h4 class="project-card__title">虎牌啤酒廣告企劃</h4>
       <p class="project-card__summary">廠商代表到課堂說明需求；深訪 13 位 18–22 歲學生，歸納兩項受眾洞察，核心訊息為「集結成團，無處不街頭」。</p>
-      <p class="project-card__meta"><span>廣告策略與企劃課程小組提案（課程提案，採用／執行未確認）</span><span>負責範圍：消費者調查整理、人物側寫建構</span></p>
+      <p class="project-card__meta"><span>廣告策略與企劃課程小組提案企劃（未實際執行）</span><span>負責範圍：消費者調查整理、人物側寫建構</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">好鄰居藥業聯盟公關企劃</h4>
       <p class="project-card__summary">以「長照的第一步，從藥局開始」為核心主張，規劃藥局作為長照資訊入口的溝通策略。</p>
-      <p class="project-card__meta"><span>校園公關競賽小組提案（競賽提案，未實際執行）</span><span>負責範圍：EICP 資料整理；參與受眾研究與公關策略發想</span></p>
+      <p class="project-card__meta"><span>校園公關競賽小組提案企劃（未實際執行）</span><span>負責範圍：EICP 資料整理；參與受眾研究與公關策略發想</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
@@ -66,14 +66,14 @@ author_profile: true
     <div class="project-card__body">
       <h4 class="project-card__title">CAFE!N My Rhythm 品牌認知與數位行銷企劃</h4>
       <p class="project-card__summary">以「日常再忙，美好不將就」為主訊息，串連人格測驗、品牌歌曲共創與快閃活動，並以漏斗假設推估參與量。</p>
-      <p class="project-card__meta"><span>課程小組企劃（未實際執行）</span><span>負責範圍：小組企劃成員（詳細分工待補）</span></p>
+      <p class="project-card__meta"><span>課程小組提案企劃（未實際執行）</span><span>負責範圍：小組企劃成員（詳細分工待補）</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Gogoro Luna 公關企劃</h4>
       <p class="project-card__summary">以認知落差、主訊息、Message House 與兩波傳播規劃，處理車款適配與騎乘費力的歸因問題。</p>
-      <p class="project-card__meta"><span>行銷公關課程小組企劃（未實際執行）</span><span>負責範圍：簡報整理與報告</span></p>
+      <p class="project-card__meta"><span>行銷公關課程小組提案企劃（未實際執行）</span><span>負責範圍：簡報整理與報告</span></p>
     </div>
   </li>
 </ul>

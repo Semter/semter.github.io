@@ -42,19 +42,19 @@ author_profile: true
   <p>負責報告統整，參與資料蒐集、整理、分析與撰寫；以 JASP 進行 t 檢定、單因子 ANOVA 與簡單線性迴歸；後續核對效果量、組別標籤與推論限制。</p>
 </div>
 <div class="cv-entry">
-  <h3>虎牌啤酒廣告企劃｜廣告策略與企劃課程（廠商到課堂提出需求；小組提案，採用／執行未確認）</h3>
+  <h3>虎牌啤酒廣告企劃｜廣告策略與企劃課程（廠商到課堂提出需求）｜小組提案企劃（未實際執行）</h3>
   <p>團隊深訪 18–22 歲學生並結合 EICP 資料；負責消費者調查整理與人物側寫，整理為廣告策略依據。</p>
 </div>
 <div class="cv-entry">
-  <h3>好鄰居藥業聯盟公關企劃｜校園公關競賽（廠商提出提案需求；小組提案，未實際執行）</h3>
+  <h3>好鄰居藥業聯盟公關企劃｜校園公關競賽（廠商提出提案需求）｜小組提案企劃（未實際執行）</h3>
   <p>企劃主題為社區藥局作為長照資訊入口的溝通策略；負責 EICP 資料整理，參與受眾研究與公關策略發想。</p>
 </div>
 <div class="cv-entry">
-  <h3>CAFE!N 硬咖啡品牌認知與數位行銷企劃｜課程小組企劃（未實際執行）</h3>
+  <h3>CAFE!N 硬咖啡品牌認知與數位行銷企劃｜課程小組提案企劃（未實際執行）</h3>
   <p>以「日常再忙，美好不將就」為主訊息，串連消費者旅程與廣告漏斗推估；詳細分工待補。</p>
 </div>
 <div class="cv-entry">
-  <h3>Gogoro Luna 公關企劃｜行銷公關課程小組企劃（未實際執行）</h3>
+  <h3>Gogoro Luna 公關企劃｜行銷公關課程小組提案企劃（未實際執行）</h3>
   <p>認知落差定義、主訊息與 Message House；負責簡報整理與報告。</p>
 </div>
 <div class="cv-entry">
@@ -90,7 +90,7 @@ author_profile: true
 <section class="cv-section" markdown="1">
 ## 技能
 
-- **統計工具**：JASP（課程分析經驗）
+- **統計工具**：JASP、R（課程分析經驗）
 - **資料分析**：EICP、OpView（專案應用）；Power BI、Tableau、Google Analytics（課堂使用）
 - **設計工具**：Adobe Photoshop、Illustrator、InDesign、Blender
 </section>

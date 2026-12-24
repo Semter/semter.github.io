@@ -33,19 +33,19 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 
 Responsible for compiling the report and participated in data collection, organization, analysis, and writing. Used JASP for t-tests, one-way ANOVA, and simple linear regression, with follow-up checks on effect sizes, group labels, and the limits of inference.
 
-### Tiger Beer Advertising Proposal | Advertising strategy and planning course (company brief presented in class; group proposal; adoption/execution unconfirmed)
+### Tiger Beer Advertising Proposal | Advertising strategy and planning course (company brief presented in class; group proposal only; not implemented)
 
 The team conducted in-depth interviews with students aged 18-22 and combined the findings with EICP data. Responsible for organizing consumer research and developing personas as a basis for the advertising strategy.
 
-### Good Neighbor Pharmacy Alliance Public Relations Proposal | Campus public relations competition (company proposal brief; group proposal, not implemented)
+### Good Neighbor Pharmacy Alliance Public Relations Proposal | Campus public relations competition (company proposal brief; group proposal only; not implemented)
 
 The proposal addressed communication strategy for community pharmacies as entry points for long-term care information. Responsible for organizing EICP data and participated in audience research and public relations strategy development.
 
-### CAFE!N Brand Awareness and Digital Marketing Proposal | Course group proposal (not implemented)
+### CAFE!N Brand Awareness and Digital Marketing Proposal | Course group proposal (proposal only; not implemented)
 
 Built around the message "busy days, uncompromising quality," linking a consumer journey with advertising funnel estimates; detailed division of work to be added.
 
-### Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (not implemented)
+### Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (proposal only; not implemented)
 
 Perception-gap definition, key message, and Message House; responsible for presentation preparation and delivery.
 
@@ -79,7 +79,7 @@ Responsible for managing the platform website and equipment systems, and partici
 
 ## Skills
 
-- **Statistical tools**: JASP (course analysis experience)
+- **Statistical tools**: JASP, R (course analysis experience)
 - **Data analysis**: EICP and OpView (project use); Power BI, Tableau, and Google Analytics (course use)
 - **Design tools**: Adobe Photoshop, Illustrator, InDesign, and Blender
 
