@@ -36,7 +36,7 @@ Senior in the Department of Advertising (Strategy and Creative Communication tra
 
 ## Current Focus & Upcoming Technical Work
 
-After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning, together with a public edition of the statistics graduate entrance exam topic analysis. None of this work is complete yet; code and report links will be added once it is, and nothing is listed as a result or as an acquired skill before then.
+After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning.
 
 ## Communication and Marketing Analysis Projects
 
@@ -86,8 +86,8 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">CAFE!N My Rhythm: Brand Awareness and Digital Marketing Plan</h4>
-      <p class="project-card__summary">Collaborated as a team to complete an end-to-end brand awareness and digital marketing proposal, from interview insights that defined an awareness gap, in which consumers recognized the logo but could not describe the product’s features, through target audience definition, the main message “However busy life gets, do not settle for less,” and the SCAN / BREW / LIVE consumer journey linking a personality quiz, co-creation of a brand song, and a pop-up event, to advertising funnel estimates of participation and how awareness would be measured.</p>
-      <p class="project-card__meta"><span>Course group plan (proposal only; not implemented)</span><span>Role: Course group plan member (detailed division of work to be added)</span></p>
+      <p class="project-card__summary">Collaborated as a team to complete an end-to-end brand awareness and digital marketing proposal, from interview insights that defined an awareness gap, in which consumers recognized the logo but could not describe the product’s features, through target audience definition, to designing a consumer journey linking a personality quiz, co-creation of a brand song, and a pop-up event, together with advertising funnel estimates of participation and how awareness would be measured.</p>
+      <p class="project-card__meta"><span>Course group plan (proposal only; not implemented)</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
@@ -95,6 +95,13 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
       <h4 class="project-card__title">Gogoro Luna Public Relations Plan</h4>
       <p class="project-card__summary">Collaborated as a team to complete an end-to-end public relations proposal, from in-depth interviews with 7 university students and defining the target audience’s perception gap around riding feeling like hard work, through the main message and the three pillars of the Message House, to a two-wave communications plan addressing the attribution problem around scooter fit.</p>
       <p class="project-card__meta"><span>Marketing public relations course group plan (proposal only; not implemented)</span><span>Role: Presentation preparation and presenting</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">“Live in the Remains”: Integrated Marketing Communication Plan for Miaoli</h4>
+      <p class="project-card__summary">Collaborated as a team to complete an end-to-end integrated marketing communication plan for Miaoli aimed at Korean Gen Z, from situation analysis to focus group research using an 18-question in-depth interview with 6 respondents, including international students, to define problems around awareness, Korean-language travel information, and destination motivation, then to the core message “Live in the Remains” and a strategy built around “8 Hours in Miaoli” with KOL and KOC content, positioning Miaoli as an add-on destination within Taiwan trips.</p>
+      <p class="project-card__meta"><span>International marketing communication strategy course group plan (proposal only; not implemented)</span></p>
     </div>
   </li>
 </ul>

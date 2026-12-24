@@ -13,7 +13,7 @@ author_profile: true
 
 ## 近期研究與開發方向
 
-2027 年統計研究所入學考試後，預計進行的應用統計與資料工作涵蓋迴歸分析、SQL 資料管線與多變量／統計學習，並整理統計研究所考古題考點分析的公開版。以上皆尚未完成，完成後將附上可驗證的程式碼與報告連結；完成前不列為成果，也不列為已具備的技能。
+2027 年統計研究所入學考試後，預計進行的應用統計與資料工作涵蓋迴歸分析、SQL 資料管線與多變量／統計學習。
 
 ## 傳播與行銷分析專案
 
@@ -65,8 +65,8 @@ author_profile: true
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">CAFE!N My Rhythm 品牌認知與數位行銷企劃</h4>
-      <p class="project-card__summary">與小組完整協作完成一份品牌認知與數位行銷企劃：從訪談洞察界定消費者認得標誌卻說不出產品特色的認知斷層，設定目標族群，以「日常再忙，美好不將就」為主訊息，設計 SCAN／BREW／LIVE 消費者旅程，串連人格測驗、品牌歌曲共創與快閃活動，並以廣告漏斗假設推估參與量與認知量測方式。</p>
-      <p class="project-card__meta"><span>課程小組提案企劃（未實際執行）</span><span>負責範圍：小組企劃成員（詳細分工待補）</span></p>
+      <p class="project-card__summary">與小組完整協作完成一份品牌認知與數位行銷企劃：從訪談洞察界定消費者認得標誌卻說不出產品特色的認知斷層，設定目標族群，設計串連人格測驗、品牌歌曲共創與快閃活動的消費者旅程，並以廣告漏斗假設推估參與量與認知量測方式。</p>
+      <p class="project-card__meta"><span>課程小組提案企劃（未實際執行）</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
@@ -74,6 +74,13 @@ author_profile: true
       <h4 class="project-card__title">Gogoro Luna 公關企劃</h4>
       <p class="project-card__summary">與小組完整協作完成一份公關企劃：以 7 位大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略，處理車款適配與騎乘費力的歸因問題。</p>
       <p class="project-card__meta"><span>行銷公關課程小組提案企劃（未實際執行）</span><span>負責範圍：簡報整理與報告</span></p>
+    </div>
+  </li>
+  <li class="project-card project-card--plain">
+    <div class="project-card__body">
+      <h4 class="project-card__title">苗栗國際整合行銷傳播企劃「Live in the Remains」</h4>
+      <p class="project-card__summary">與小組完整協作完成一份國際整合行銷傳播企劃：以苗栗為提案城市、韓國 Z 世代為目標族群，從情境分析，到以 6 位受訪者（含國際學生）進行 18 題深度訪談的焦點團體研究，界定知名度、韓文旅遊資訊與目的地動機等問題，提出核心訊息「Live in the Remains」，並規劃以「8 Hours in Miaoli」為主軸、結合 KOL 與 KOC 內容的策略，將苗栗定位為台灣旅程中的加點目的地。</p>
+      <p class="project-card__meta"><span>國際行銷傳播策略課程小組企劃（未實際執行）</span></p>
     </div>
   </li>
 </ul>

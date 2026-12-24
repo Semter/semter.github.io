@@ -24,7 +24,7 @@ excerpt: "Education, coursework, activities, skills, and language test records o
 
 ## Current Focus & Upcoming Technical Work
 
-After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning, together with a public edition of the statistics graduate entrance exam topic analysis. None of this work is complete yet; code and report links will be added once it is, and nothing is listed as a result or as an acquired skill before then.
+After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning.
 
 ## Projects (Communication and Marketing Analysis)
 
@@ -32,8 +32,9 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 - Tiger Beer advertising proposal: Group proposal for an advertising strategy and planning course. The company presented its brief in class; proposal only; not implemented. Responsible for organizing consumer research and developing personas, using in-depth interviews and EICP data.
 - Good Neighbor Pharmacy Alliance public relations proposal: Group proposal for a campus public relations competition. The company presented the proposal brief; proposal only; not implemented. Responsible for organizing EICP data and participated in audience research and public relations strategy development. The team used in-depth interviews, EICP, and OpView.
 - WildOne social listening analysis (wildlife conservation association): Social big data analysis competition. Responsible only for a small part of the media channel analysis. Used OpView to compare volume distribution, article share, and trends over time.
-- CAFE!N brand awareness and digital marketing plan: Course group plan; proposal only; not implemented. Course group plan member (detailed division of work to be added).
+- CAFE!N brand awareness and digital marketing plan: Course group plan; proposal only; not implemented.
 - Gogoro Luna public relations plan: Marketing public relations course group plan; proposal only; not implemented. Responsible for presentation preparation and presenting.
+- “Live in the Remains” integrated marketing communication plan for Miaoli: International marketing communication strategy course group plan; proposal only; not implemented. Aimed at Korean Gen Z; based on situation analysis and focus group research using an 18-question in-depth interview with 6 respondents, including international students, the team planned an integrated marketing communication strategy built around “8 Hours in Miaoli.”
 
 ## Research Interests and Future Plans
 

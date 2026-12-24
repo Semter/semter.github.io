@@ -25,7 +25,7 @@ excerpt: "Education, projects, activities, skills, and language test records of 
 
 ## Current Focus & Upcoming Technical Work
 
-After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning, together with a public edition of the statistics graduate entrance exam topic analysis. None of this work is complete yet; code and report links will be added once it is, and nothing is listed as a result or as an acquired skill before then.
+After the 2027 statistics graduate entrance examinations, upcoming applied statistics and data work is planned to cover regression analysis, SQL data pipelines, and multivariate / statistical learning.
 
 ## Communication and Marketing Analysis Projects
 
@@ -43,11 +43,15 @@ Collaborated end-to-end on a public relations proposal, from the company brief, 
 
 ### CAFE!N Brand Awareness and Digital Marketing Proposal | Course group proposal (proposal only; not implemented)
 
-Collaborated end-to-end on a brand awareness and digital marketing proposal, from interview insights and defining the awareness gap, through target audience definition, the main message, and consumer journey design, to advertising funnel estimates; a course group plan member, with the detailed division of work to be added.
+Collaborated end-to-end on a brand awareness and digital marketing proposal, from interview insights and defining the awareness gap, through target audience definition and consumer journey design, to advertising funnel estimates.
 
 ### Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (proposal only; not implemented)
 
 Collaborated end-to-end on a public relations proposal, from in-depth interviews with 7 university students, perception-gap definition, the key message, and the Message House to a two-wave communications plan; personally responsible for presentation preparation and presenting.
+
+### “Live in the Remains” Integrated Marketing Communication Plan for Miaoli | International marketing communication strategy course group plan (proposal only; not implemented)
+
+Collaborated end-to-end on an integrated marketing communication plan for Miaoli aimed at Korean Gen Z, from situation analysis and focus group research using an 18-question in-depth interview with 6 respondents, including international students, through defining awareness and information problems, to the core message “Live in the Remains” and the “8 Hours in Miaoli” strategy.
 
 ### Social Listening Analysis for a Wildlife Conservation Association | Social big data analysis competition (competition team)
 
