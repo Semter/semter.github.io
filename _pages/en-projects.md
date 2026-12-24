@@ -44,7 +44,7 @@ A list of course and competition projects. The project page for “Population St
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Tiger Beer Advertising Proposal</h4>
-      <p class="project-card__summary">A brand representative presented the brief in class; in-depth interviews with 13 students aged 18–22 informed two audience insights, leading to the core message “Form a crew, and the street is everywhere.”</p>
+      <p class="project-card__summary">Collaborated as a team to complete an end-to-end brand advertising proposal, from brand brief intake and research design (EICP analysis and in-depth interviews with 13 students aged 18–22) to persona development, audience insights, core messaging, and two-phase campaign strategy.</p>
       <p class="project-card__meta"><span>Advertising strategy and planning course group proposal (proposal only; not implemented)</span><span>Role: Consumer research organization and persona development</span></p>
     </div>
   </li>

@@ -67,7 +67,7 @@ author_profile: true
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">虎牌啤酒廣告企劃</h4>
-      <p class="project-card__summary">廠商代表到課堂說明需求；深訪 13 位 18–22 歲學生，歸納兩項受眾洞察，核心訊息為「集結成團，無處不街頭」。</p>
+      <p class="project-card__summary">與小組完整協作完成一份品牌廣告企劃：從品牌需求聽取、受眾調查設計與 13 位 18–22 歲學生深訪，結合 EICP 資料建立人物側寫與受眾洞察，進一步發展核心訊息與兩波段行銷策略。</p>
       <p class="project-card__meta"><span>廣告策略與企劃課程小組提案企劃（未實際執行）</span><span>負責範圍：消費者調查整理、人物側寫建構</span></p>
     </div>
   </li>

@@ -35,7 +35,7 @@ Responsible for compiling the report and participated in data collection, organi
 
 ### Tiger Beer Advertising Proposal | Advertising strategy and planning course (company brief presented in class; group proposal only; not implemented)
 
-The team conducted in-depth interviews with students aged 18-22 and combined the findings with EICP data. Responsible for organizing consumer research and developing personas as a basis for the advertising strategy.
+Collaborated end-to-end on a brand advertising proposal from brand brief intake, research design, in-depth interviews, and EICP analysis to two-phase campaign strategy; personally responsible for consumer research organization and persona development.
 
 ### Good Neighbor Pharmacy Alliance Public Relations Proposal | Campus public relations competition (company proposal brief; group proposal only; not implemented)
 
