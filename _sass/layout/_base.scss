@@ -16,7 +16,15 @@ body {
 
   margin: 0;
   padding: $masthead-height 0 0;
-  padding-bottom: 9em;
+  padding-bottom: 0;
+  /* assets/js/_main.js sets an inline body margin-bottom equal to the footer height
+     to reserve space for the old fixed footer; not needed once the footer is in flow */
+  margin-bottom: 0 !important;
+
+  /* short pages: push the in-flow footer to the bottom of the viewport */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   font-family: $global-font-family;
   line-height: 1.5;
 
@@ -365,3 +373,8 @@ b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a,
       display: none;
     }
   }
+
+#main {
+  flex: 1 0 auto;
+  width: 100%;
+}
