@@ -24,7 +24,7 @@ excerpt: "Website of Si-Chen Lu: a senior in the Department of Advertising with 
 
 ## Featured Projects
 
-{% assign listed_projects = site.projects_en | sort: "order" %}
+{% assign listed_projects = site.projects_en | where: "featured", true | sort: "order" %}
 {% if listed_projects.size > 0 %}
 <ul class="project-list">
   {% for project in listed_projects %}

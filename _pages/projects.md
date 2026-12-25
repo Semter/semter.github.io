@@ -17,7 +17,7 @@ author_profile: true
 
 ## 傳播與行銷分析專案
 
-課程與競賽專案列表。「人口結構與社會福利支出研究｜可重現 R 延伸版」、「人口結構與社會福利支出研究」與「虎牌啤酒廣告企劃」已公開專案頁，列出關鍵成果、方法與限制；其餘專案目前以摘要列出，並標示個人負責範圍，以及企劃是否實際執行或採用。
+課程與競賽專案列表。每個專案都有獨立的專案頁，點選標題即可查看企劃脈絡、關鍵內容與專案界線；未實際執行的企劃均標示為「提案企劃（未實際執行）」。
 
 {% assign listed_projects = site.projects | sort: "order" %}
 {% if listed_projects.size > 0 %}
@@ -42,43 +42,3 @@ author_profile: true
   {% endfor %}
 </ul>
 {% endif %}
-
-<h3>其他課程與競賽專案（摘要）</h3>
-
-<ul class="project-list">
-  <li class="project-card project-card--plain">
-    <div class="project-card__body">
-      <h4 class="project-card__title">好鄰居藥業聯盟公關企劃</h4>
-      <p class="project-card__summary">好鄰居藥業聯盟的公關企劃，從廠商提案需求與主題界定出發，以家庭照護者與藥師深度訪談、OpView 輿情整理及 EICP 媒體習慣資料進行受眾研究，規劃藥局作為長照資訊入口的溝通策略，並以「長照的第一步，從藥局開始」為核心主張，規劃認知、信任與實際詢問三個溝通波段。</p>
-      <p class="project-card__meta"><span>校園公關競賽小組提案企劃（未實際執行）</span><span>負責範圍：EICP 資料整理；參與受眾研究與公關策略發想</span></p>
-    </div>
-  </li>
-  <li class="project-card project-card--plain">
-    <div class="project-card__body">
-      <h4 class="project-card__title">野灣野生動物保育協會輿情分析</h4>
-      <p class="project-card__summary">小組專案整體比較新聞與社群平台的聲量分布、文章占比與變化趨勢。</p>
-      <p class="project-card__meta"><span>社群大數據分析競賽（競賽小組分析）</span><span>負責範圍：僅媒體渠道分析一小部分</span></p>
-    </div>
-  </li>
-  <li class="project-card project-card--plain">
-    <div class="project-card__body">
-      <h4 class="project-card__title">CAFE!N My Rhythm 品牌認知與數位行銷企劃</h4>
-      <p class="project-card__summary">CAFE!N 的品牌認知與數位行銷企劃，從訪談洞察界定消費者認得標誌卻說不出產品特色的認知斷層，設定目標族群，設計串連人格測驗、品牌歌曲共創與快閃活動的消費者旅程，並以廣告漏斗假設推估參與量與認知量測方式。</p>
-      <p class="project-card__meta"><span>課程小組提案企劃（未實際執行）</span></p>
-    </div>
-  </li>
-  <li class="project-card project-card--plain">
-    <div class="project-card__body">
-      <h4 class="project-card__title">Gogoro Luna 公關企劃</h4>
-      <p class="project-card__summary">Gogoro Luna 的公關企劃，以大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略，處理車款適配與騎乘費力的歸因問題。</p>
-      <p class="project-card__meta"><span>行銷公關課程小組提案企劃（未實際執行）</span></p>
-    </div>
-  </li>
-  <li class="project-card project-card--plain">
-    <div class="project-card__body">
-      <h4 class="project-card__title">苗栗國際整合行銷傳播企劃</h4>
-      <p class="project-card__summary">針對韓國 Z 世代、以苗栗為行銷標的，設計國際整合行銷傳播企劃。企劃在國際、以英語進行的情境中完成，從英語深度訪談與焦點團體研究出發，經過情境分析與發想，界定知名度、韓文旅遊資訊與目的地動機等問題，再進行策略設計，規劃以「8 Hours in Miaoli」為主軸、結合 KOL 與 KOC 內容的策略，將苗栗定位為台灣旅程中的加點目的地，最後完善提案。</p>
-      <p class="project-card__meta"><span>國際行銷傳播策略課程小組企劃（未實際執行）</span></p>
-    </div>
-  </li>
-</ul>

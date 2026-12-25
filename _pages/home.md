@@ -24,7 +24,7 @@ author_profile: true
 
 ## 精選專案
 
-{% assign listed_projects = site.projects | sort: "order" %}
+{% assign listed_projects = site.projects | where: "featured", true | sort: "order" %}
 {% if listed_projects.size > 0 %}
 <ul class="project-list">
   {% for project in listed_projects %}

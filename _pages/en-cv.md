@@ -44,23 +44,23 @@ excerpt: "Education, relevant coursework, projects, experience and activities, s
   <p>Moved from the brand brief, market research, and target audience definition to the core message and a two-wave funnel design; responsible for organizing consumer research.</p>
 </div>
 <div class="cv-entry">
-  <h3>Good Neighbor Pharmacy Alliance Public Relations Proposal | Campus public relations competition group proposal (proposal only; not implemented)</h3>
+  <h3><a href="{{ '/en/projects/good-neighbor-pharmacy-pr/' | relative_url }}">Good Neighbor Pharmacy Alliance Public Relations Proposal</a> | Campus public relations competition group proposal (proposal only; not implemented)</h3>
   <p>Used in-depth interviews, OpView, and EICP data for audience research and planned a communication strategy positioning pharmacies as entry points for long-term care information; responsible for organizing EICP data.</p>
 </div>
 <div class="cv-entry">
-  <h3>CAFE!N Brand Awareness and Digital Marketing Proposal | Course group proposal (proposal only; not implemented)</h3>
+  <h3><a href="{{ '/en/projects/cafein-peso-analysis/' | relative_url }}">CAFE!N Brand Awareness and Digital Marketing Proposal</a> | Course group proposal (proposal only; not implemented)</h3>
   <p>Defined the brand awareness gap from interview insights, set the target audience, and designed the consumer journey and digital marketing proposal.</p>
 </div>
 <div class="cv-entry">
-  <h3>Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (proposal only; not implemented)</h3>
+  <h3><a href="{{ '/en/projects/gogoro-luna-pr/' | relative_url }}">Gogoro Luna Public Relations Proposal</a> | Marketing public relations course group proposal (proposal only; not implemented)</h3>
   <p>Based on in-depth interviews with university students, defined the riding perception gap, proposed the key message and Message House, and planned a two-wave communications strategy.</p>
 </div>
 <div class="cv-entry">
-  <h3>International Integrated Marketing Communication Plan for Miaoli | International marketing communication strategy course group plan (proposal only; not implemented)</h3>
+  <h3><a href="{{ '/en/projects/miaoli-international-marketing/' | relative_url }}">International Integrated Marketing Communication Plan for Miaoli</a> | International marketing communication strategy course group plan (proposal only; not implemented)</h3>
   <p>Designed for South Korean Gen Z, with Miaoli as the marketing destination, completing English-language interviews, ideation, strategy design, and final proposal refinement.</p>
 </div>
 <div class="cv-entry">
-  <h3>WildOne Social Listening Analysis (Wildlife Conservation Association) | Social big data analysis competition (competition team)</h3>
+  <h3><a href="{{ '/en/projects/wildone-social-listening/' | relative_url }}">WildOne Social Listening Analysis (Wildlife Conservation Association)</a> | Social big data analysis competition (competition team)</h3>
   <p>Responsible only for a small part of the media channel analysis; used OpView to compare volume distribution and trends across news and social media platforms.</p>
 </div>
 </section>

@@ -44,23 +44,23 @@ author_profile: true
   <p>從品牌需求、市場調研與 TA 定調出發，提出核心訊息與兩波導流設計；負責消費者調查整理。</p>
 </div>
 <div class="cv-entry">
-  <h3>好鄰居藥業聯盟公關企劃｜校園公關競賽小組提案企劃（未實際執行）</h3>
+  <h3><a href="{{ '/projects/good-neighbor-pharmacy-pr/' | relative_url }}">好鄰居藥業聯盟公關企劃</a>｜校園公關競賽小組提案企劃（未實際執行）</h3>
   <p>以深訪、OpView 與 EICP 資料進行受眾研究，規劃藥局作為長照資訊入口的溝通策略；負責 EICP 資料整理。</p>
 </div>
 <div class="cv-entry">
-  <h3>CAFE!N 品牌認知與數位行銷企劃｜課程小組提案企劃（未實際執行）</h3>
+  <h3><a href="{{ '/projects/cafein-peso-analysis/' | relative_url }}">CAFE!N 品牌認知與數位行銷企劃</a>｜課程小組提案企劃（未實際執行）</h3>
   <p>從訪談洞察界定品牌認知斷層，設定目標族群並設計消費者旅程與數位行銷企劃。</p>
 </div>
 <div class="cv-entry">
-  <h3>Gogoro Luna 公關企劃｜行銷公關課程小組提案企劃（未實際執行）</h3>
+  <h3><a href="{{ '/projects/gogoro-luna-pr/' | relative_url }}">Gogoro Luna 公關企劃</a>｜行銷公關課程小組提案企劃（未實際執行）</h3>
   <p>以大學生深度訪談為基礎，定義騎乘認知落差，提出主訊息與 Message House，並規劃兩波傳播策略。</p>
 </div>
 <div class="cv-entry">
-  <h3>苗栗國際整合行銷傳播企劃｜國際行銷傳播策略課程小組企劃（未實際執行）</h3>
+  <h3><a href="{{ '/projects/miaoli-international-marketing/' | relative_url }}">苗栗國際整合行銷傳播企劃</a>｜國際行銷傳播策略課程小組企劃（未實際執行）</h3>
   <p>針對韓國 Z 世代、以苗栗為行銷標的，在英語環境中完成訪談、發想、策略設計與最終提案完善。</p>
 </div>
 <div class="cv-entry">
-  <h3>野灣野生動物保育協會輿情分析｜社群大數據分析競賽（競賽小組）</h3>
+  <h3><a href="{{ '/projects/wildone-social-listening/' | relative_url }}">野灣野生動物保育協會輿情分析</a>｜社群大數據分析競賽（競賽小組）</h3>
   <p>僅負責媒體渠道分析一小部分；以 OpView 比較新聞與社群平台的聲量分布與變化趨勢。</p>
 </div>
 </section>
