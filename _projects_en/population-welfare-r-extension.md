@@ -45,7 +45,6 @@ This is an **independent, reproducible R extension** built from official DGBAS p
 Key cleaning steps:
 
 - The full data table `table#dataTable` in the raw HTML is parsed directly. An unverified parse file is used only for cross-checking; all 2,530 keys and values match.
-- County and city names are standardized (a leading 「台」 becomes 「臺」). The raw HTML already uses 「臺」, so 0 names were changed.
 - Municipality status follows the historical definition: 5 municipalities in 2011–2014, and 6 after Taoyuan's upgrade in 2015. A sensitivity check treats Taoyuan as a municipality in 2011.
 - Checks cover the sum of the three age shares, the female population share, and the national total against the sum of the 22 counties and cities.
 
