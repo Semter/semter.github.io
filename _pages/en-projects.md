@@ -17,7 +17,7 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 
 ## Communication and Marketing Analysis Projects
 
-A list of course and competition projects. Project pages for “Population Structure and Social Welfare Expenditure: Reproducible R Extension” and “Population Structure and Social Welfare Expenditure” are published and list key results, methods, and limitations. The other projects are listed here as summaries, with each personal role and whether the proposal was implemented or adopted.
+A list of course and competition projects. Project pages for “Population Structure and Social Welfare Expenditure: Reproducible R Extension,” “Population Structure and Social Welfare Expenditure,” and “Tiger Beer Advertising Proposal” are published and list key results, methods, and limitations. The other projects are listed here as summaries, with each personal role and whether the proposal was implemented or adopted.
 
 {% assign listed_projects = site.projects_en | sort: "order" %}
 {% if listed_projects.size > 0 %}
@@ -46,13 +46,6 @@ A list of course and competition projects. Project pages for “Population Struc
 <h3>Other Course and Competition Projects (summaries)</h3>
 
 <ul class="project-list">
-  <li class="project-card project-card--plain">
-    <div class="project-card__body">
-      <h4 class="project-card__title">Tiger Beer Advertising Proposal</h4>
-      <p class="project-card__summary">A brand advertising proposal for Tiger Beer, developed from brand brief intake and research design (EICP analysis and in-depth interviews with students aged 18–22) through persona development, audience insights, core messaging, and two-phase campaign strategy.</p>
-      <p class="project-card__meta"><span>Advertising strategy and planning course group proposal (proposal only; not implemented)</span><span>Role: Consumer research organization and persona development</span></p>
-    </div>
-  </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Good Neighbor Pharmacy Alliance PR Proposal</h4>

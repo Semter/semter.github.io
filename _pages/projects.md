@@ -17,7 +17,7 @@ author_profile: true
 
 ## 傳播與行銷分析專案
 
-課程與競賽專案列表。「人口結構與社會福利支出研究｜可重現 R 延伸版」與「人口結構與社會福利支出研究」已公開專案頁，列出關鍵成果、方法與限制；其餘專案目前以摘要列出，並標示個人負責範圍，以及企劃是否實際執行或採用。
+課程與競賽專案列表。「人口結構與社會福利支出研究｜可重現 R 延伸版」、「人口結構與社會福利支出研究」與「虎牌啤酒廣告企劃」已公開專案頁，列出關鍵成果、方法與限制；其餘專案目前以摘要列出，並標示個人負責範圍，以及企劃是否實際執行或採用。
 
 {% assign listed_projects = site.projects | sort: "order" %}
 {% if listed_projects.size > 0 %}
@@ -46,13 +46,6 @@ author_profile: true
 <h3>其他課程與競賽專案（摘要）</h3>
 
 <ul class="project-list">
-  <li class="project-card project-card--plain">
-    <div class="project-card__body">
-      <h4 class="project-card__title">虎牌啤酒廣告企劃</h4>
-      <p class="project-card__summary">虎牌啤酒的品牌廣告企劃，從品牌需求聽取、受眾調查設計與 18–22 歲學生深訪出發，結合 EICP 資料建立人物側寫與受眾洞察，進一步發展核心訊息與兩波段行銷策略。</p>
-      <p class="project-card__meta"><span>廣告策略與企劃課程小組提案企劃（未實際執行）</span><span>負責範圍：消費者調查整理、人物側寫建構</span></p>
-    </div>
-  </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">好鄰居藥業聯盟公關企劃</h4>
