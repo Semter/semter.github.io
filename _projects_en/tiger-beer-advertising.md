@@ -43,7 +43,7 @@ Young people aged 18–22 who love basketball play mainly to socialize and for a
 - **Wave 2: Offline experience and registration**: The traffic and willingness to participate built in Wave 1 lead to offline experiences such as the "Tiger Tank Raid" and the "Tiger Territory Battle," and then to registration for "Be Like Tiger 3X3."
 
 <figure>
-  <img src="{{ '/images/projects/tiger-beer-advertising/campaign-recap.svg' | relative_url }}" alt="Core message and two-wave funnel: the core message is 'Form a crew, and the street is everywhere'; Wave 1 uses the Uncage Your Tiger short videos, the Fearless Teammates AR filter, and the City Signal clue-based treasure hunt for online reach and interaction, leading to Wave 2 offline experiences, the Tiger Tank Raid and the Tiger Territory Battle, and finally to registration for Be Like Tiger 3X3." width="1000" height="1320" loading="lazy">
+  <img src="{{ '/images/projects/tiger-beer-advertising/core-message-funnel.svg' | relative_url }}" alt="Core message and two-wave funnel: the core message is 'Form a crew, and the street is everywhere'; Wave 1 uses the Uncage Your Tiger short videos, the Fearless Teammates AR filter, and the City Signal clue-based treasure hunt for online reach and interaction, leading to Wave 2 offline experiences, the Tiger Tank Raid and the Tiger Territory Battle, and finally to registration for Be Like Tiger 3X3." width="1000" height="1320" loading="lazy">
   <figcaption class="meta">Core message and two-wave funnel design (figure labels are in Chinese).</figcaption>
 </figure>
 
