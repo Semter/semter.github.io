@@ -26,7 +26,7 @@ excerpt: "Using public DGBAS data for 22 counties and cities, 2011–2021, this 
 
 ## Motivation and Data Scope
 
-The original course report did not define its "welfare expenditure share." This project returns to public data from the DGBAS county and city indicator query system for 2011–2021 and independently reconstructs and extends that study in R. The emphasis is on stating the measurement clearly, then checking model diagnostics and the limits of inference. The data cover 10 indicators × 11 years × 23 areas (the national total + 22 counties and cities), or 2,530 observations, with 0 missing values and 0 duplicate keys. The two outcomes are:
+The original course report did not define its "welfare expenditure share." This project returns to public data from the DGBAS county and city indicator query system for 2011–2021 and independently reconstructs and extends that study in R. The emphasis is on stating the measurement clearly, then checking model diagnostics and the limits of inference. The data cover Taiwan's 22 counties and cities and the national total across 2011–2021, for 10 indicators. The two outcomes are:
 
 - **Y1289**: social-welfare expenditure as a share of total expenditure (%), the budget share devoted to social welfare.
 - **Y843**: net social-welfare expenditure per capita (NTD per person), **nominal, not CPI-deflated**.
@@ -48,7 +48,7 @@ This is an **independent, reproducible R extension** built from official DGBAS p
   <figcaption class="meta">Figure 1 | Distribution of county social-welfare expenditure indicators: municipalities and non-municipalities (2011, 2016, 2021). Y843 is in nominal NTD, not CPI-deflated. Figure labels are in Chinese.</figcaption>
 </figure>
 
-### 2. Cross-Sectional Regression and High-Leverage Diagnosis (n = 22)
+### 2. Cross-Sectional Regression and High-Leverage Diagnosis
 
 **Question:** Can county population structure explain differences in social-welfare expenditure across counties?
 
@@ -65,11 +65,11 @@ This is an **independent, reproducible R extension** built from official DGBAS p
 
 **Question:** After controlling both for differences between counties that do not change over time and for shocks common to all counties in a given year, is population structure still associated with social-welfare expenditure?
 
-**Method and diagnostics:** Two-way fixed-effects models on the panel of 22 counties × 11 years, with county-clustered robust standard errors (Arellano HC1). Because there are only 22 clusters, p-values and 95% confidence intervals use t(G − 1), that is, t(21). Municipality status changed during the study period only through Taoyuan's upgrade in 2015, so it is not included in this model.
+**Method and diagnostics:** Two-way fixed-effects models on the panel of 22 counties × 11 years, with county-clustered robust standard errors (Arellano HC1). For inference clustered by county, p-values and 95% confidence intervals use t(G − 1), that is, t(21). Municipality status changed during the study period only through Taoyuan's upgrade in 2015, so it is not included in this model.
 
 ```r
 vc_cl <- plm::vcovHC(fe, type = "HC1", cluster = "group")
-G <- length(unique(panel$place)); dfree <- G - 1   # few clusters: p-values and 95% CIs use t(G - 1)
+G <- length(unique(panel$place)); dfree <- G - 1   # p-values and 95% CIs use t(G - 1)
 ```
 
 **Finding:** Only Y1289 shows a significant negative association with the share aged 65 and over: coefficient −1.57 (−1.566), county-clustered SE 0.544, t(21), p = .009, 95% CI [−2.70, −0.43]. No coefficient in the Y843 main model reached .05 with county-clustered standard errors.
@@ -96,11 +96,11 @@ m_e <- lm(dy ~ dx + t, data = dfd)
 
 <figure>
   <img src="{{ '/images/projects/population-welfare-r-extension/fig04_national_ts_spurious_check.png' | relative_url }}" alt="National 11-year series check: in levels, the share aged 65 and over rises steadily while both welfare indicators fall and then rise in a U shape; after first differencing, the series still rise over time; lag-1 residual autocorrelation from simple OLS on the share aged 65 and over is near 0.6, with DW = 0.48 (p &lt; .001) for Y1289 and DW = 0.43 (p &lt; .001) for Y843." width="3300" height="2460" loading="lazy">
-  <figcaption class="meta">Figure 4 | National 11-year series: shared trends and residual autocorrelation (n = 11). Figure labels are in Chinese.</figcaption>
+  <figcaption class="meta">Figure 4 | National 11-year series: shared trends and residual autocorrelation. Figure labels are in Chinese.</figcaption>
 </figure>
 
 ## Scope and Limitations
 
-All findings are exploratory ecological (county-level) associations. They cannot be generalized to individuals or interpreted as causal or policy effects, and this project does not reproduce the original JASP course report. Y843 is in nominal NTD and is not CPI-deflated. The cross-sectional sample has only 22 counties and is sensitive to a few high-leverage counties. The panel has only 22 clusters, and cross-sectional dependence cannot be ruled out. The national series covers only 11 years, leaving 10 observations after first-differencing.
+All findings are exploratory ecological (county-level) associations. They cannot be generalized to individuals or interpreted as causal or policy effects, and this project does not reproduce the original JASP course report. Y843 is in nominal NTD and is not CPI-deflated. The cross-sectional analysis covers Taiwan's 22 counties and cities and is sensitive to a few high-leverage counties. The panel uses county-level clusters, and cross-sectional dependence cannot be ruled out. The national series covers 2011–2021.
 
 <p><a href="https://github.com/Semter/taiwan-welfare-r-analysis">Full reproducible code and report on GitHub</a> · <a href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">Original course study: Population Structure and Social Welfare Expenditure</a></p>
