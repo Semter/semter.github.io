@@ -22,10 +22,10 @@ excerpt: "Using county/city data for 2011, 2016, and 2021 (ROC years 100, 105, a
 
 ## Key Conclusions
 
-- **Special-municipality differences**: With Welch's t-test and Holm correction, the difference between special and non-special municipalities was significant in 2016 and 2021 (p = .016); the mean difference did not increase year by year, so the results do not support a widening gap.
-- **Population-share groupings**: After Holm correction across 18 Welch ANOVAs, only the 2021 disability-population grouping remained significant (corrected p = .041).
-- **National regressions**: The associations in the three national simple linear regressions reflect complementary age shares and a shared time trend, not three independent effects, and are not interpreted causally.
-- **Methods review**: The 2026 methods review found that labels in the 2021 older-adult grouping were rotated and misassigned, and the related statements about changes over time were withdrawn.
+- **The gap between special and non-special municipalities did not widen year by year**: Some years do show a difference between the two groups, but the average gap did not grow over time, so the data do not support the idea that the gap kept widening.
+- **Most population groupings show no stable difference**: Across several ways of grouping counties by population structure, only the later grouping by disability population still shows a difference. Most other groupings show no stable difference.
+- **Associations in the national long-term data cannot be read as cause and effect**: The age-group shares complement one another and moved together over time, so a national-level association cannot tell whether it reflects population structure or a shared trend over time.
+- **A later data review ruled out a misreading**: When the original report was rechecked, some grouping labels were found to be misplaced, and the year-to-year comparisons affected by that mistake were withdrawn.
 
 ## Motivation & Data Scope
 

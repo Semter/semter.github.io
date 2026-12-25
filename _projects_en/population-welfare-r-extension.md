@@ -26,10 +26,10 @@ excerpt: "Using public DGBAS data for 22 counties and cities, 2011–2021, this 
 
 ## Key Conclusions
 
-- **The municipality gap did not keep widening**: in 2011, municipalities' social-welfare expenditure share (Y1289) was 9.43 percentage points above non-municipalities (Holm p < .001), but the gap narrowed in 2016 and 2021 and was not significant after adjustment; per-capita spending (Y843) showed no significant difference in any of the three years.
-- **The cross-sectional regression is highly sensitive to extreme counties**: the 2021 Y843 cross-sectional model has an adjusted R² of 0.623, but Lienchiang County's leverage reaches 0.83–0.87; excluding Taipei City and Lienchiang County drops the adjusted R² to 0.085.
-- **Most associations disappear after county and year fixed effects**: with two-way fixed effects and county-clustered standard errors, only Y1289 is significantly and negatively associated with the share aged 65 and over (coefficient −1.57, p = .009); no Y843 variable is significant.
-- **Apparent significance in the 11-year national series comes from shared time trends**: level-regression residuals show strong positive autocorrelation (DW = 0.41–0.50); after first differencing and controlling for a linear time trend, all 6 specifications are non-significant (p = .585–.963).
+- **Special and non-special municipalities did not differ consistently**: The data do not support the idea that special municipalities consistently spent more on social welfare than non-special municipalities. The earlier gap in the share of spending devoted to social welfare had clearly narrowed in later years, and per-person social-welfare spending showed no clear difference in any year.
+- **A single-year comparison across counties is easily pulled by extreme counties**: A single-year result that looks strongly related actually depends heavily on a few extreme counties, such as Lienchiang County and Taipei City. Once they are removed, the explanatory power drops sharply.
+- **After accounting for county and year differences, most associations no longer hold**: Once each county's own lasting differences and the year-to-year shifts shared nationwide are set aside, the only remaining link is a negative association between the social-welfare share of spending and the share of older residents. Per-person social-welfare spending shows no clear association.
+- **The apparent link in the national long-term data comes from a shared movement over time**: The 11-year national data look related mainly because population aging and social-welfare spending both changed as time passed. After accounting for that shared time trend, there is no evidence that the two are genuinely linked.
 
 ## Motivation & Data Scope
 
