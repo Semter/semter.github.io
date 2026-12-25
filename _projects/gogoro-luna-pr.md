@@ -36,7 +36,6 @@ excerpt: 以大學生深度訪談為基礎，定義目標族群對騎乘費力�
 ### 核心訊息
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">核心訊息</p>
 
 主訊息為「騎起來費力，代表這台車根本不適合妳。選對車，自己就能輕鬆騎——那份輕鬆，值得。」屋頂主張為「選適合的車，讓每天的輕鬆都值得」。
 </div>

@@ -30,7 +30,6 @@ excerpt: 從高單價寵物器材買回後可能閒置的痛點出發，以網�
 ### 消費者行為洞察
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">核心洞察</p>
 
 「我沒有錢，但是我想要給寵物最好的」
 </div>

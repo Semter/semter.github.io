@@ -35,7 +35,6 @@ excerpt: Based on in-depth interviews with university students, the proposal def
 ### Core Message
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">Core message</p>
 
 The main message is "If it feels like hard work to ride, that scooter simply is not right for you. Choose the right scooter, and you can ride with ease on your own — that ease is worth it." The roof claim is "Choose a scooter that fits, and let everyday ease be worth it."
 </div>

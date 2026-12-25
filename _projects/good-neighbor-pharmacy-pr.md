@@ -40,7 +40,6 @@ excerpt: 依好鄰居藥業聯盟提出的提案需求，以深度訪談、OpVie
 ### 核心訊息
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">核心訊息</p>
 
 「長照的第一步，從藥局開始」，以「以藥局專業重塑長照體系的信任」為主張，讓民眾在需要長照資訊時，先想到社區藥局。
 </div>

@@ -42,7 +42,6 @@ excerpt: 針對韓國 Z 世代、以苗栗為行銷標的，在國際、以英�
 ### 策略主軸
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">策略主軸</p>
 
 以「8 Hours in Miaoli」作為 KOL 與 KOC 生成內容的主軸，不要求苗栗成為獨立目的地，而是把它定位為台灣旅程中的加點目的地，例如從台北前往台南途中的一站。
 </div>

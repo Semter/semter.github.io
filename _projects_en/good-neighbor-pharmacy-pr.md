@@ -37,7 +37,6 @@ excerpt: "Based on the brief from the Good Neighbor Pharmacy Alliance, audience 
 ### Core Message
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">Core message</p>
 
 "The first step in long-term care starts at the pharmacy," under the claim "Rebuilding trust in the long-term care system through pharmacy expertise," so that people think of their community pharmacy first when they need long-term-care information.
 </div>

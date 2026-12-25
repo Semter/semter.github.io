@@ -30,7 +30,6 @@ excerpt: "Starting from the problem that high-priced pet equipment may sit unuse
 ### Consumer Behavior Insights
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">Core insight</p>
 
 "I don't have much money, but I want the best for my pet."
 </div>

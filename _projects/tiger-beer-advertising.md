@@ -38,7 +38,6 @@ excerpt: 針對虎牌啤酒 Be Like Tiger 3X3 街頭籃球賽事，從品牌需�
 ### 核心訊息
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">核心訊息</p>
 
 「集結成團，無處不街頭」，搭配「燥熱、熱血、一起」的溝通調性，把「街頭」重新定義為一種態度而非特定場地，縮短品牌與 TA 的心理距離。
 </div>

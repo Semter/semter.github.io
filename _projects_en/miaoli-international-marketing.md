@@ -40,7 +40,6 @@ The focus group research also found that South Korean Gen Z trusts peer content 
 ### Strategy
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">Strategy</p>
 
 "8 Hours in Miaoli" serves as the theme for content created by KOLs and KOCs. Rather than asking Miaoli to become a destination on its own, the strategy positions it as an add-on within Taiwan journeys, such as a stop on the way from Taipei to Tainan.
 </div>

@@ -36,7 +36,6 @@ Young people aged 18–22 who love basketball play mainly to socialize and for a
 ### Core Message
 
 <div class="project-callout" markdown="1">
-<p class="project-callout__label">Core message</p>
 
 "Form a crew, and the street is everywhere," delivered in a tone of fiery energy, passion, and togetherness. It redefines "the street" as an attitude rather than a specific place, narrowing the psychological distance between the brand and the target audience.
 </div>
