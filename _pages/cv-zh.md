@@ -106,10 +106,28 @@ author_profile: true
 <section class="cv-section" markdown="1">
 ## 技能
 
-<dl class="cv-facts" markdown="0">
-  <div class="cv-facts__row"><dt>統計工具</dt><dd>JASP、R（課程分析經驗）</dd></div>
-  <div class="cv-facts__row"><dt>資料分析</dt><dd>EICP、OpView（專案應用）；Power BI、Tableau、Google Analytics（課堂使用）</dd></div>
-  <div class="cv-facts__row"><dt>設計工具</dt><dd>Adobe Photoshop、Illustrator、InDesign、Blender</dd></div>
+<dl class="cv-facts cv-skills" markdown="0">
+  <div class="cv-facts__row"><dt>統計與數據工具</dt><dd><ul class="cv-skill-list">
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">R</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/projects/population-welfare-expenditure/' | relative_url }}">JASP</a></li>
+    <li><span class="cv-skill">SAS OnDemand</span></li>
+    <li><span class="cv-skill">Microsoft Power BI</span></li>
+    <li><span class="cv-skill">Tableau</span></li>
+    <li><span class="cv-skill">Google Analytics</span></li>
+  </ul></dd></div>
+  <div class="cv-facts__row"><dt>統計與研究方法</dt><dd><ul class="cv-skill-list">
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">統計資料分析</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">迴歸分析</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">資料視覺化</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/projects/pet-equipment-rental-research/' | relative_url }}">質性研究</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/projects/wildone-social-listening/' | relative_url }}">受眾與輿情分析（EICP、OpView）</a></li>
+  </ul></dd></div>
+  <div class="cv-facts__row"><dt>設計工具</dt><dd><ul class="cv-skill-list">
+    <li><span class="cv-skill">Adobe Photoshop</span></li>
+    <li><span class="cv-skill">Adobe Illustrator</span></li>
+    <li><span class="cv-skill">InDesign</span></li>
+    <li><span class="cv-skill">Blender</span></li>
+  </ul></dd></div>
 </dl>
 </section>
 

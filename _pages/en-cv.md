@@ -106,10 +106,28 @@ excerpt: "Education, relevant coursework, projects, experience and activities, s
 <section class="cv-section" markdown="1">
 ## Skills
 
-<dl class="cv-facts" markdown="0">
-  <div class="cv-facts__row"><dt>Statistical tools</dt><dd>JASP, R (course analysis experience)</dd></div>
-  <div class="cv-facts__row"><dt>Data analysis</dt><dd>EICP and OpView (project use); Power BI, Tableau, and Google Analytics (course use)</dd></div>
-  <div class="cv-facts__row"><dt>Design tools</dt><dd>Adobe Photoshop, Illustrator, InDesign, and Blender</dd></div>
+<dl class="cv-facts cv-skills" markdown="0">
+  <div class="cv-facts__row"><dt>Statistical &amp; Data Tools</dt><dd><ul class="cv-skill-list">
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">R</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">JASP</a></li>
+    <li><span class="cv-skill">SAS OnDemand</span></li>
+    <li><span class="cv-skill">Microsoft Power BI</span></li>
+    <li><span class="cv-skill">Tableau</span></li>
+    <li><span class="cv-skill">Google Analytics</span></li>
+  </ul></dd></div>
+  <div class="cv-facts__row"><dt>Statistical &amp; Research Methods</dt><dd><ul class="cv-skill-list">
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Statistical Data Analysis</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Regression Analysis</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Data Visualization</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/en/projects/pet-equipment-rental-research/' | relative_url }}">Qualitative Research</a></li>
+    <li><a class="cv-skill cv-skill--linked" href="{{ '/en/projects/wildone-social-listening/' | relative_url }}">Audience &amp; Social Listening Analysis (EICP, OpView)</a></li>
+  </ul></dd></div>
+  <div class="cv-facts__row"><dt>Design Tools</dt><dd><ul class="cv-skill-list">
+    <li><span class="cv-skill">Adobe Photoshop</span></li>
+    <li><span class="cv-skill">Adobe Illustrator</span></li>
+    <li><span class="cv-skill">InDesign</span></li>
+    <li><span class="cv-skill">Blender</span></li>
+  </ul></dd></div>
 </dl>
 </section>
 
