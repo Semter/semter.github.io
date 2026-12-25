@@ -23,7 +23,7 @@ Later, I took statistics, probability theory, mathematical statistics, calculus,
 
 ## Beyond the Classroom
 
-Outside class, I joined an English speech club, managed the website and equipment systems of the College of Communication's digital platform, and organized an interdisciplinary talk. These experiences taught me that taking the initiative also means taking responsibility for seeing my part of the work through.
+Outside class, I joined an English speech club, managed the website and equipment systems of NCCU ITLab, College of Communication, and organized an interdisciplinary talk. These experiences taught me that taking the initiative also means taking responsibility for seeing my part of the work through.
 
 ## Research Interests & Near-Term Direction
 

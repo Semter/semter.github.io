@@ -87,9 +87,9 @@ excerpt: "Education, relevant coursework, projects, experience and activities, s
   <p class="cv-date">Summer 2026</p>
 </div>
 <div class="cv-entry">
-  <h3>College of Communication Digital Platform | Information Management Team Lead</h3>
+  <h3>NCCU ITLab, College of Communication | IT &amp; Systems Lead</h3>
   <p class="cv-date">Second to third year; served for one academic year</p>
-  <p>Managed the platform website and equipment systems, and contributed to producing and developing regular exhibitions.</p>
+  <p>Managed the lab website and equipment management system, and collaborated on planning and producing annual digital exhibitions.</p>
 </div>
 <div class="cv-entry">
   <h3>NCCU Yue-Ren | Lead Organizer</h3>
