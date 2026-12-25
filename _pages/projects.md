@@ -49,14 +49,14 @@ author_profile: true
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">虎牌啤酒廣告企劃</h4>
-      <p class="project-card__summary">與小組完整協作完成一份品牌廣告企劃：從品牌需求聽取、受眾調查設計與 13 位 18–22 歲學生深訪，結合 EICP 資料建立人物側寫與受眾洞察，進一步發展核心訊息與兩波段行銷策略。</p>
+      <p class="project-card__summary">虎牌啤酒的品牌廣告企劃，從品牌需求聽取、受眾調查設計與 18–22 歲學生深訪出發，結合 EICP 資料建立人物側寫與受眾洞察，進一步發展核心訊息與兩波段行銷策略。</p>
       <p class="project-card__meta"><span>廣告策略與企劃課程小組提案企劃（未實際執行）</span><span>負責範圍：消費者調查整理、人物側寫建構</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">好鄰居藥業聯盟公關企劃</h4>
-      <p class="project-card__summary">與小組完整協作完成一份公關企劃：從廠商提案需求與主題界定出發，以家庭照護者與藥師深度訪談、OpView 輿情整理及 EICP 媒體習慣資料進行受眾研究，規劃藥局作為長照資訊入口的溝通策略，並以「長照的第一步，從藥局開始」為核心主張，規劃認知、信任與實際詢問三個溝通波段。</p>
+      <p class="project-card__summary">好鄰居藥業聯盟的公關企劃，從廠商提案需求與主題界定出發，以家庭照護者與藥師深度訪談、OpView 輿情整理及 EICP 媒體習慣資料進行受眾研究，規劃藥局作為長照資訊入口的溝通策略，並以「長照的第一步，從藥局開始」為核心主張，規劃認知、信任與實際詢問三個溝通波段。</p>
       <p class="project-card__meta"><span>校園公關競賽小組提案企劃（未實際執行）</span><span>負責範圍：EICP 資料整理；參與受眾研究與公關策略發想</span></p>
     </div>
   </li>
@@ -70,21 +70,21 @@ author_profile: true
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">CAFE!N My Rhythm 品牌認知與數位行銷企劃</h4>
-      <p class="project-card__summary">與小組完整協作完成一份品牌認知與數位行銷企劃：從訪談洞察界定消費者認得標誌卻說不出產品特色的認知斷層，設定目標族群，設計串連人格測驗、品牌歌曲共創與快閃活動的消費者旅程，並以廣告漏斗假設推估參與量與認知量測方式。</p>
+      <p class="project-card__summary">CAFE!N 的品牌認知與數位行銷企劃，從訪談洞察界定消費者認得標誌卻說不出產品特色的認知斷層，設定目標族群，設計串連人格測驗、品牌歌曲共創與快閃活動的消費者旅程，並以廣告漏斗假設推估參與量與認知量測方式。</p>
       <p class="project-card__meta"><span>課程小組提案企劃（未實際執行）</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
       <h4 class="project-card__title">Gogoro Luna 公關企劃</h4>
-      <p class="project-card__summary">與小組完整協作完成一份公關企劃：以 7 位大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略，處理車款適配與騎乘費力的歸因問題。</p>
+      <p class="project-card__summary">Gogoro Luna 的公關企劃，以大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略，處理車款適配與騎乘費力的歸因問題。</p>
       <p class="project-card__meta"><span>行銷公關課程小組提案企劃（未實際執行）</span><span>負責範圍：簡報整理與報告</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
     <div class="project-card__body">
-      <h4 class="project-card__title">苗栗國際整合行銷傳播企劃「Live in the Remains」</h4>
-      <p class="project-card__summary">與小組完整協作完成一份國際整合行銷傳播企劃：以苗栗為提案城市、韓國 Z 世代為目標族群，從情境分析，到以 6 位受訪者（含國際學生）進行 18 題深度訪談的焦點團體研究，界定知名度、韓文旅遊資訊與目的地動機等問題，提出核心訊息「Live in the Remains」，並規劃以「8 Hours in Miaoli」為主軸、結合 KOL 與 KOC 內容的策略，將苗栗定位為台灣旅程中的加點目的地。</p>
+      <h4 class="project-card__title">苗栗國際整合行銷傳播企劃</h4>
+      <p class="project-card__summary">針對韓國 Z 世代、以苗栗為行銷標的，設計國際整合行銷傳播企劃。企劃在國際、以英語進行的情境中完成，從英語深度訪談與焦點團體研究出發，經過情境分析與發想，界定知名度、韓文旅遊資訊與目的地動機等問題，再進行策略設計，規劃以「8 Hours in Miaoli」為主軸、結合 KOL 與 KOC 內容的策略，將苗栗定位為台灣旅程中的加點目的地，最後完善提案。</p>
       <p class="project-card__meta"><span>國際行銷傳播策略課程小組企劃（未實際執行）</span></p>
     </div>
   </li>

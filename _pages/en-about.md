@@ -35,7 +35,7 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 - WildOne social listening analysis (wildlife conservation association): Social big data analysis competition. Responsible only for a small part of the media channel analysis. Used OpView to compare volume distribution, article share, and trends over time.
 - CAFE!N brand awareness and digital marketing plan: Course group plan; proposal only; not implemented.
 - Gogoro Luna public relations plan: Marketing public relations course group plan; proposal only; not implemented. Responsible for presentation preparation and presenting.
-- “Live in the Remains” integrated marketing communication plan for Miaoli: International marketing communication strategy course group plan; proposal only; not implemented. Aimed at Korean Gen Z; based on situation analysis and focus group research using an 18-question in-depth interview with 6 respondents, including international students, the team planned an integrated marketing communication strategy built around “8 Hours in Miaoli.”
+- International integrated marketing communication plan for Miaoli: International marketing communication strategy course group plan; proposal only; not implemented. An international marketing plan designed for South Korean Gen Z, with Miaoli as the marketing destination. The work was carried out in an international, English-language setting, from English-language in-depth interviews and focus group research, through situation analysis and ideation, to strategy design and final proposal refinement, resulting in an integrated marketing communication strategy built around “8 Hours in Miaoli.”
 
 ## Research Interests and Future Plans
 

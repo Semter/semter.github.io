@@ -48,23 +48,23 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 </div>
 <div class="cv-entry">
   <h3>Tiger Beer Advertising Proposal | Advertising strategy and planning course (company brief presented in class; group proposal only; not implemented)</h3>
-  <p>Collaborated end-to-end on a brand advertising proposal from brand brief intake, research design, in-depth interviews, and EICP analysis to two-phase campaign strategy; personally responsible for consumer research organization and persona development.</p>
+  <p>A brand advertising proposal for Tiger Beer, covering brand brief intake, research design, in-depth interviews, and EICP analysis, through to two-phase campaign strategy; personally responsible for consumer research organization and persona development.</p>
 </div>
 <div class="cv-entry">
   <h3>Good Neighbor Pharmacy Alliance Public Relations Proposal | Campus public relations competition (company proposal brief; group proposal only; not implemented)</h3>
-  <p>Collaborated end-to-end on a public relations proposal, from the company brief, in-depth interviews with family caregivers and pharmacists, OpView social-listening data, and EICP media-habit data to a three-wave communication strategy positioning pharmacies as entry points for long-term care information; personally responsible for organizing EICP data and participated in audience research and public relations strategy development.</p>
+  <p>A public relations proposal for the Good Neighbor Pharmacy Alliance, developed from the company brief, in-depth interviews with family caregivers and pharmacists, OpView social-listening data, and EICP media-habit data to a three-wave communication strategy positioning pharmacies as entry points for long-term care information; personally responsible for organizing EICP data and participated in audience research and public relations strategy development.</p>
 </div>
 <div class="cv-entry">
   <h3>CAFE!N Brand Awareness and Digital Marketing Proposal | Course group proposal (proposal only; not implemented)</h3>
-  <p>Collaborated end-to-end on a brand awareness and digital marketing proposal, from interview insights and defining the awareness gap, through target audience definition and consumer journey design, to advertising funnel estimates.</p>
+  <p>A brand awareness and digital marketing proposal for CAFE!N, developed from interview insights and defining the awareness gap, through target audience definition and consumer journey design, to advertising funnel estimates.</p>
 </div>
 <div class="cv-entry">
   <h3>Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (proposal only; not implemented)</h3>
-  <p>Collaborated end-to-end on a public relations proposal, from in-depth interviews with 7 university students, perception-gap definition, the key message, and the Message House to a two-wave communications plan; personally responsible for presentation preparation and presenting.</p>
+  <p>A public relations proposal for Gogoro Luna, developed from in-depth interviews with university students, perception-gap definition, the key message, and the Message House to a two-wave communications plan; personally responsible for presentation preparation and presenting.</p>
 </div>
 <div class="cv-entry">
-  <h3>“Live in the Remains” Integrated Marketing Communication Plan for Miaoli | International marketing communication strategy course group plan (proposal only; not implemented)</h3>
-  <p>Collaborated end-to-end on an integrated marketing communication plan for Miaoli aimed at Korean Gen Z, from situation analysis and focus group research using an 18-question in-depth interview with 6 respondents, including international students, through defining awareness and information problems, to the core message “Live in the Remains” and the “8 Hours in Miaoli” strategy.</p>
+  <h3>International Integrated Marketing Communication Plan for Miaoli | International marketing communication strategy course group plan (proposal only; not implemented)</h3>
+  <p>An international integrated marketing communication plan designed for South Korean Gen Z, with Miaoli as the marketing destination. The work was carried out in an international, English-language setting, from English-language in-depth interviews and focus group research, through situation analysis, ideation, and defining awareness and information problems, to designing the “8 Hours in Miaoli” strategy and final proposal refinement.</p>
 </div>
 <div class="cv-entry">
   <h3>Social Listening Analysis for a Wildlife Conservation Association | Social big data analysis competition (competition team)</h3>
