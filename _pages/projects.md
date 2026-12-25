@@ -78,7 +78,7 @@ author_profile: true
     <div class="project-card__body">
       <h4 class="project-card__title">Gogoro Luna 公關企劃</h4>
       <p class="project-card__summary">Gogoro Luna 的公關企劃，以大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略，處理車款適配與騎乘費力的歸因問題。</p>
-      <p class="project-card__meta"><span>行銷公關課程小組提案企劃（未實際執行）</span><span>負責範圍：簡報整理與報告</span></p>
+      <p class="project-card__meta"><span>行銷公關課程小組提案企劃（未實際執行）</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">

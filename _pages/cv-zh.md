@@ -59,7 +59,7 @@ author_profile: true
 </div>
 <div class="cv-entry">
   <h3>Gogoro Luna 公關企劃｜行銷公關課程小組提案企劃（未實際執行）</h3>
-  <p>Gogoro Luna 的公關企劃，以大學生深度訪談為基礎，涵蓋認知落差定義、主訊息與 Message House，以及兩波傳播策略規劃；個人負責簡報整理與報告。</p>
+  <p>Gogoro Luna 的公關企劃，以大學生深度訪談為基礎，涵蓋認知落差定義、主訊息與 Message House，以及兩波傳播策略規劃。</p>
 </div>
 <div class="cv-entry">
   <h3>苗栗國際整合行銷傳播企劃｜國際行銷傳播策略課程小組企劃（未實際執行）</h3>

@@ -60,7 +60,7 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 </div>
 <div class="cv-entry">
   <h3>Gogoro Luna Public Relations Proposal | Marketing public relations course group proposal (proposal only; not implemented)</h3>
-  <p>A public relations proposal for Gogoro Luna, developed from in-depth interviews with university students, perception-gap definition, the key message, and the Message House to a two-wave communications plan; personally responsible for presentation preparation and presenting.</p>
+  <p>A public relations proposal for Gogoro Luna, developed from in-depth interviews with university students, perception-gap definition, the key message, and the Message House to a two-wave communications plan.</p>
 </div>
 <div class="cv-entry">
   <h3>International Integrated Marketing Communication Plan for Miaoli | International marketing communication strategy course group plan (proposal only; not implemented)</h3>

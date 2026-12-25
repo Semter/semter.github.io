@@ -103,7 +103,7 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
     <div class="project-card__body">
       <h4 class="project-card__title">Gogoro Luna Public Relations Plan</h4>
       <p class="project-card__summary">A public relations proposal for Gogoro Luna, developed from in-depth interviews with university students and defining the target audience’s perception gap around riding feeling like hard work, through the main message and the three pillars of the Message House, to a two-wave communications plan addressing the attribution problem around scooter fit.</p>
-      <p class="project-card__meta"><span>Marketing public relations course group plan (proposal only; not implemented)</span><span>Role: Presentation preparation and presenting</span></p>
+      <p class="project-card__meta"><span>Marketing public relations course group plan (proposal only; not implemented)</span></p>
     </div>
   </li>
   <li class="project-card project-card--plain">
