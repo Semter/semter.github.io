@@ -51,8 +51,8 @@ This is an **independent, reproducible R extension**, **not** a reproduction of 
 **Finding:** The 2011 Y1289 group difference has a 95% CI of [6.13, 12.72]; by 2016 and 2021 the gap had shrunk to +2.01 and +2.49 percentage points (Holm p = .107 in both years). For Y843, the difference's confidence interval included 0 in all three years (p = .185, .778, .418).
 
 <figure>
-  <img src="{{ '/images/projects/population-welfare-r-extension/fig01_county_distribution_outliers.png' | relative_url }}" alt="Box plots: distributions of Y1289, social-welfare expenditure as a share of total expenditure, and Y843, net social-welfare expenditure per capita, for municipalities and non-municipalities in 2011, 2016, and 2021. Municipalities' Y1289 is clearly higher in 2011; Lienchiang County is a high outlier on Y843; Taoyuan City is labeled in the non-municipality group in 2011." width="3300" height="2160" loading="lazy">
-  <figcaption class="meta">Figure 1 | Distribution of county social-welfare expenditure indicators: municipalities and non-municipalities (2011, 2016, 2021). Y843 is in nominal NTD, not CPI-deflated. Figure labels are in Chinese.</figcaption>
+  <img src="{{ '/images/projects/population-welfare-r-extension/fig01_county_distribution_outliers-en.png' | relative_url }}" alt="Box plots: distributions of Y1289, social-welfare expenditure as a share of total expenditure, and Y843, net social-welfare expenditure per capita, for municipalities and non-municipalities in 2011, 2016, and 2021. Municipalities' Y1289 is clearly higher in 2011; Lienchiang County is a high outlier on Y843; Taoyuan City is labeled in the non-municipality group in 2011." width="3300" height="2160" loading="lazy">
+  <figcaption class="meta">Figure 1 | Distribution of county social-welfare expenditure indicators: municipalities and non-municipalities (2011, 2016, 2021). Y843 is in nominal NTD, not CPI-deflated.</figcaption>
 </figure>
 
 ### 2. Cross-Sectional Regression and High-Leverage Diagnosis
@@ -64,8 +64,8 @@ This is an **independent, reproducible R extension**, **not** a reproduction of 
 **Finding:** Lienchiang County's leverage is hᵢᵢ = 0.870 (2011), 0.827 (2016), and 0.855 (2021). The apparently solid fit nearly disappears once Taipei City and Lienchiang County are removed, showing that a few extreme jurisdictions can drive the cross-sectional result.
 
 <figure>
-  <img src="{{ '/images/projects/population-welfare-r-extension/fig02_eleven_year_trends.png' | relative_url }}" alt="Line charts: 2011–2021 trajectories of Y1289, Y843, and the population share aged 65 and over for the 22 counties and cities and the national total, with municipality, non-municipality, and county means. The share aged 65 and over rises in every county and city." width="3600" height="1680" loading="lazy">
-  <figcaption class="meta">Figure 2 | Eleven-year trajectories for the 22 counties and cities and the national total (2011–2021). The national total is an official aggregate, not the county mean. Figure labels are in Chinese.</figcaption>
+  <img src="{{ '/images/projects/population-welfare-r-extension/fig02_eleven_year_trends-en.png' | relative_url }}" alt="Line charts: 2011–2021 trajectories of Y1289, Y843, and the population share aged 65 and over for the 22 counties and cities and the national total, with municipality, non-municipality, and county means. The share aged 65 and over rises in every county and city." width="3600" height="1680" loading="lazy">
+  <figcaption class="meta">Figure 2 | Eleven-year trajectories for the 22 counties and cities and the national total (2011–2021). The national total is an official aggregate, not the county mean.</figcaption>
 </figure>
 
 ### 3. Panel Data: Two-Way Fixed Effects (22 Counties × 11 Years)
@@ -82,8 +82,8 @@ G <- length(unique(panel$place)); dfree <- G - 1   # p-values and 95% CIs use t(
 **Finding:** The only significant association has a county-clustered SE of 0.544 and a 95% CI of [−2.70, −0.43]; no other coefficient reached .05 with clustered standard errors.
 
 <figure>
-  <img src="{{ '/images/projects/population-welfare-r-extension/fig05_model_sensitivity_forest.png' | relative_url }}" alt="Forest plot: coefficients and 95% confidence intervals for population-structure variables on Y1289 and Y843, comparing 2021 cross-sectional OLS (HC3), exclusion of influential points, exclusion of three offshore counties, and 2011–2021 two-way fixed effects (county-clustered SE, t(21)). Only the two-way fixed-effects coefficient on the share aged 65 and over for Y1289 is a filled point (p &lt; .05)." width="3600" height="2100" loading="lazy">
-  <figcaption class="meta">Figure 5 | Model and sensitivity comparison of population-structure coefficients (95% confidence intervals). Only the two-way fixed-effects coefficient on the share aged 65 and over for Y1289 reaches p &lt; .05. Figure labels are in Chinese.</figcaption>
+  <img src="{{ '/images/projects/population-welfare-r-extension/fig05_model_sensitivity_forest-en.png' | relative_url }}" alt="Forest plot: coefficients and 95% confidence intervals for population-structure variables on Y1289 and Y843, comparing 2021 cross-sectional OLS (HC3), exclusion of influential points, exclusion of three offshore counties, and 2011–2021 two-way fixed effects (county-clustered SE, t(21)). Only the two-way fixed-effects coefficient on the share aged 65 and over for Y1289 is a filled point (p &lt; .05)." width="3600" height="2100" loading="lazy">
+  <figcaption class="meta">Figure 5 | Model and sensitivity comparison of population-structure coefficients (95% confidence intervals). Only the two-way fixed-effects coefficient on the share aged 65 and over for Y1289 reaches p &lt; .05.</figcaption>
 </figure>
 
 ### 4. Spurious-Regression Check on the 11-Year National Series
@@ -102,8 +102,8 @@ m_e <- lm(dy ~ dx + t, data = dfd)
 **Finding:** Level residuals have ACF(1) ≈ 0.58–0.60. Results that still looked significant after adding a linear trend or first-differencing alone all disappeared once the differenced model also controlled for a linear time trend, indicating that the apparent association reflects shared nonlinear time patterns.
 
 <figure>
-  <img src="{{ '/images/projects/population-welfare-r-extension/fig04_national_ts_spurious_check.png' | relative_url }}" alt="National 11-year series check: in levels, the share aged 65 and over rises steadily while both welfare indicators fall and then rise in a U shape; after first differencing, the series still rise over time; lag-1 residual autocorrelation from simple OLS on the share aged 65 and over is near 0.6, with DW = 0.48 (p &lt; .001) for Y1289 and DW = 0.43 (p &lt; .001) for Y843." width="3300" height="2460" loading="lazy">
-  <figcaption class="meta">Figure 4 | National 11-year series: shared trends and residual autocorrelation. Figure labels are in Chinese.</figcaption>
+  <img src="{{ '/images/projects/population-welfare-r-extension/fig04_national_ts_spurious_check-en.png' | relative_url }}" alt="National 11-year series check: in levels, the share aged 65 and over rises steadily while both welfare indicators fall and then rise in a U shape; after first differencing, the series still rise over time; lag-1 residual autocorrelation from simple OLS on the share aged 65 and over is near 0.6, with DW = 0.48 (p &lt; .001) for Y1289 and DW = 0.43 (p &lt; .001) for Y843." width="3300" height="2460" loading="lazy">
+  <figcaption class="meta">Figure 4 | National 11-year series: shared trends and residual autocorrelation.</figcaption>
 </figure>
 
 ## Scope & Limitations
