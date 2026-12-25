@@ -1,17 +1,17 @@
 ---
 layout: single
-title: "Population Structure and Social Welfare Expenditure: Reproducible R Extension"
-heading: "Population Structure and Social Welfare Expenditure: Reproducible R Extension"
-subtitle: Independent R analysis rebuilt from official DGBAS data, 2011–2021
+title: "Population Structure and Social Welfare Expenditure: R Extension"
+heading: "Population Structure and Social Welfare Expenditure: R Extension"
+subtitle: An R extension rebuilt from 2011–2021 DGBAS public data
 description: "Using public DGBAS data for Taiwan's 22 counties and cities from 2011 to 2021, this project independently reconstructs and extends an undergraduate class study in R, with emphasis on measurement, model diagnostics, and limits of inference."
-category: Independent reproducible R extension
+category: R extension
 status: Completed
 tools:
 - R
 summary: Using public DGBAS data for 22 counties and cities, 2011–2021, this independent R extension of a class study checks measurement, high-leverage counties, and shared time trends in the national series.
 badges:
 - R
-- Reproducible Analysis
+- R Extension
 - Completed
 repo_url: https://github.com/Semter/taiwan-welfare-r-analysis
 featured: true
@@ -38,7 +38,7 @@ The original course report did not define its "welfare expenditure share." This 
 - **Y1289**: social-welfare expenditure as a share of total expenditure (%).
 - **Y843**: net social-welfare expenditure per capita (NTD per person), **nominal, not CPI-deflated**.
 
-This is an **independent, reproducible R extension**, **not** a reproduction of the original three-person JASP course report. See the original course study, [Population Structure and Social Welfare Expenditure]({{ '/en/projects/population-welfare-expenditure/' | relative_url }}), and the full code and report on [GitHub](https://github.com/Semter/taiwan-welfare-r-analysis).
+This is an **R extension**, **not** a reproduction of the original three-person JASP course report. See the original course study, [Population Structure and Social Welfare Expenditure]({{ '/en/projects/population-welfare-expenditure/' | relative_url }}), and the full code and report on [GitHub](https://github.com/Semter/taiwan-welfare-r-analysis).
 
 ## Core Analyses & Figures
 

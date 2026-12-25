@@ -78,4 +78,4 @@ The original report labeled the dependent variable as a social-welfare-expenditu
 - County/city-level raw values, group assignments, and the national year-by-year series were not retained, so normality, outliers, and autocorrelation cannot be checked; the indicator formula and unit have not been fully verified.
 - The reanalysis used summary statistics rounded to three decimal places, so the values are approximate.
 
-For a later independent, reproducible R extension based on official DGBAS public data for 2011–2021, see [Population Structure and Social Welfare Expenditure: Reproducible R Extension]({{ '/en/projects/population-welfare-r-extension/' | relative_url }}).
+For a later R extension based on official DGBAS public data for 2011–2021, see [Population Structure and Social Welfare Expenditure: R Extension]({{ '/en/projects/population-welfare-r-extension/' | relative_url }}).

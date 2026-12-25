@@ -1,17 +1,17 @@
 ---
 layout: single
-title: 人口結構與社會福利支出研究｜可重現 R 延伸版
-heading: 人口結構與社會福利支出研究｜可重現 R 延伸版
-subtitle: 以主計總處 2011–2021 年公開資料重建的獨立 R 分析
+title: 人口結構與社會福利支出研究｜R 延伸分析
+heading: 人口結構與社會福利支出研究｜R 延伸分析
+subtitle: 以主計總處 2011–2021 年公開資料重建的 R 延伸分析
 description: 以行政院主計總處 2011–2021 年 22 縣市公開資料，用 R 獨立重建並延伸一項課堂研究，重點在資料口徑、模型診斷與推論邊界。
-category: 獨立可重現 R 延伸分析
+category: R 延伸分析
 status: 已完成
 tools:
 - R
 summary: 以主計總處 2011–2021 年 22 縣市公開資料，用 R 獨立重建並延伸課堂研究，檢查資料口徑、高槓桿縣市與全國序列的共同時間趨勢。
 badges:
 - R
-- 可重現分析
+- R 延伸分析
 - 已完成
 repo_url: https://github.com/Semter/taiwan-welfare-r-analysis
 featured: true
@@ -38,7 +38,7 @@ excerpt: 以主計總處 2011–2021 年 22 縣市公開資料，用 R 獨立重
 - **Y1289**：社福支出占歲出的比重（%）。
 - **Y843**：平均每人政府社福支出淨額（元/人），**名目金額，未經 CPI 平減**。
 
-這是**獨立可重現 R 延伸分析**，**不是**原三人小組 JASP 課堂報告的重現。原課堂研究見[人口結構與社會福利支出研究]({{ '/projects/population-welfare-expenditure/' | relative_url }})；完整程式碼與報告見 [GitHub](https://github.com/Semter/taiwan-welfare-r-analysis)。
+這是**R 延伸分析**，**不是**原三人小組 JASP 課堂報告的重現。原課堂研究見[人口結構與社會福利支出研究]({{ '/projects/population-welfare-expenditure/' | relative_url }})；完整程式碼與報告見 [GitHub](https://github.com/Semter/taiwan-welfare-r-analysis)。
 
 ## 核心分析與圖表
 

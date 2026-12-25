@@ -34,7 +34,7 @@ excerpt: "Education, relevant coursework, projects, experience and activities, s
 ## Projects
 
 <div class="cv-entry">
-  <h3><a href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Population Structure and Social Welfare Expenditure: Reproducible R Extension</a> | Independent reproducible R extension</h3>
+  <h3><a href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Population Structure and Social Welfare Expenditure: R Extension</a></h3>
   <p>Independently reconstructed and extended a class study in R using public DGBAS data for 22 counties and cities, 2011–2021, checking measurement, model diagnostics, and the limits of inference. <a href="https://github.com/Semter/taiwan-welfare-r-analysis">Code and report on GitHub</a></p>
 </div>
 <div class="cv-entry">

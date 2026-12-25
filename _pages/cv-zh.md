@@ -34,7 +34,7 @@ author_profile: true
 ## 專案經歷
 
 <div class="cv-entry">
-  <h3><a href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">人口結構與社會福利支出研究｜可重現 R 延伸版</a>｜獨立可重現 R 延伸分析</h3>
+  <h3><a href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">人口結構與社會福利支出研究｜R 延伸分析</a></h3>
   <p>以主計總處 2011–2021 年 22 縣市公開資料，用 R 獨立重建並延伸課堂研究，檢查資料口徑、模型診斷與推論邊界。<a href="https://github.com/Semter/taiwan-welfare-r-analysis">GitHub 程式碼與報告</a></p>
 </div>
 <div class="cv-entry">
