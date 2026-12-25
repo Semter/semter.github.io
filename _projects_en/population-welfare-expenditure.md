@@ -43,8 +43,8 @@ The original report labeled the dependent variable as a social-welfare-expenditu
 - **Finding**: The original p-values were .222, .088, and .055; none reached .05. With Welch's t-test and Holm correction, they were .054, .016, and .016. The mean difference did not increase year by year, and the results are exploratory.
 
 <figure>
-  <img src="{{ '/images/projects/population-welfare-expenditure/fig1-ttest-mean-difference.svg' | relative_url }}" alt="Bar chart: for 2011, 2016, and 2021, the mean differences in the social-welfare-expenditure indicator between non-special municipalities and special municipalities were 1.621, 0.806, and 1.113, respectively, and the original Student's t-test p-values were .222, .088, and .055; the unit of the original indicator remains to be verified." width="1280" height="1200" loading="lazy">
-  <figcaption class="meta">Figure 1 | Mean differences and p-values from the original course Student's t-tests (redrawn from summary values; figure labels are in Chinese).</figcaption>
+  <img src="{{ '/images/projects/population-welfare-expenditure/fig1-ttest-mean-difference-en.svg' | relative_url }}" alt="Bar chart: for 2011, 2016, and 2021, the mean differences in the social-welfare-expenditure indicator between non-special municipalities and special municipalities were 1.621, 0.806, and 1.113, respectively, and the original Student's t-test p-values were .222, .088, and .055; the unit of the original indicator remains to be verified." width="1280" height="1200" loading="lazy">
+  <figcaption class="meta">Figure 1 | Mean differences and p-values from the original course Student's t-tests (redrawn from summary values).</figcaption>
 </figure>
 
 ### 2. ANOVA by Population-Share Group
@@ -54,7 +54,7 @@ The original report labeled the dependent variable as a social-welfare-expenditu
 
 <figure>
   <img src="{{ '/images/projects/population-welfare-expenditure/fig2-anova-significance-matrix.svg' | relative_url }}" alt="Matrix chart of one-way ANOVA omnibus tests for six population-share groupings: in 2011 none was significant; in 2016 the disability grouping had p = .015 and the older-adult grouping p = .005; in 2021 the disability grouping had p below .001 and the older-adult grouping p = .022." width="1280" height="1240" loading="lazy">
-  <figcaption class="meta">Figure 2 | Original course ANOVA omnibus-test results (redrawn from summary values; figure labels are in Chinese).</figcaption>
+  <figcaption class="meta">Figure 2 | Original course ANOVA omnibus-test results (redrawn from summary values).</figcaption>
 </figure>
 
 ### 3. National Simple Linear Regressions
@@ -64,7 +64,7 @@ The original report labeled the dependent variable as a social-welfare-expenditu
 
 <figure>
   <img src="{{ '/images/projects/population-welfare-expenditure/fig3-regression-r2-direction.svg' | relative_url }}" alt="Bar chart: in three separately estimated simple linear regressions using national data from 2011 to 2021, the slopes for the population shares aged 0–14 and 15–64 were negative, with R² values of .727 and .947, respectively; the slope for the share aged 65 and over was positive, with R² = .904; all three p-values were below .001." width="1280" height="1120" loading="lazy">
-  <figcaption class="meta">Figure 3 | Original course regression results (redrawn from summary values; figure labels are in Chinese).</figcaption>
+  <figcaption class="meta">Figure 3 | Original course regression results (redrawn from summary values).</figcaption>
 </figure>
 
 ### 4. Data Review

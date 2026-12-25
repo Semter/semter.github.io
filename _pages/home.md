@@ -11,43 +11,51 @@ translation_url: /en/
 author_profile: true
 ---
 
-<p class="lead">國立政治大學廣告學系（策略與創意溝通組）四年級，預計 2027 年 6 月畢業。研究興趣為數據分析、統計方法與應用，目前準備 2027 年統計研究所入學考試。</p>
+<div class="home-slim" markdown="1">
 
-## 核心領域
+<p class="lead lead--quiet">國立政治大學廣告學系（策略與創意溝通組）四年級，預計 2027 年 6 月畢業。研究興趣為數據分析、統計方法與應用，目前準備 2027 年統計研究所入學考試。</p>
 
-<ul class="interest-list">
-  <li><strong>統計分析與診斷</strong>：統計檢定、迴歸分析與模型診斷。</li>
-  <li><strong>資料整理與視覺化</strong>：資料清洗、整理與圖表呈現。</li>
-  <li><strong>消費者與輿情研究</strong>：深訪資料、EICP 與 OpView 輿情資料整理。</li>
-  <li><strong>整合行銷與公關企劃</strong>：廣告、公關與整合行銷傳播策略規劃。</li>
+## 研究興趣
+
+<ul class="interest-plain">
+  <li>統計檢定與迴歸診斷</li>
+  <li>資料整理與視覺化</li>
+  <li>消費者與輿情研究</li>
+  <li>整合行銷與公關企劃</li>
 </ul>
 
-## 精選專案
+## 精選研究
 
-{% assign listed_projects = site.projects | where: "featured", true | sort: "order" %}
-{% if listed_projects.size > 0 %}
-<ul class="project-list">
-  {% for project in listed_projects %}
-  <li class="project-card project-card--plain{% if project.featured %} project-card--featured{% endif %}">
-    <div class="project-card__body">
-      <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
-      {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}
-      {% if project.badges %}
-      <p class="project-card__meta">{% for badge in project.badges %}<span class="project-pill">{{ badge }}</span>{% endfor %}</p>
-      {% else %}
-      <p class="project-card__meta">
-        {% if project.category %}<span>{{ project.category }}</span>{% endif %}
-        {% if project.role %}<span>負責範圍：{{ project.role }}</span>{% endif %}
-        {% if project.status %}<span>狀態：{{ project.status }}</span>{% endif %}
+<ul class="home-research">
+  <li class="home-research__item">
+    <a class="home-research__thumb" href="{{ '/projects/population-welfare-r-extension/' | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ '/images/projects/population-welfare-r-extension/fig04_national_ts_spurious_check.png' | relative_url }}" alt="全國總計 11 年序列檢核：水準值中 65 歲以上人口比率單調上升，兩個社福指標呈先降後升的 U 形；一階差分後序列仍隨時間上升。" width="3300" height="2460" loading="lazy">
+    </a>
+    <div class="home-research__body">
+      <h3 class="home-research__title"><a href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">人口結構與社會福利支出研究｜R 延伸分析</a></h3>
+      <p class="home-research__summary">以主計總處 2011–2021 年公開資料，用 R 重建並延伸課堂研究。</p>
+      <p class="home-research__meta">
+        <span class="home-research__note">R · 可重現分析</span>
+        <a href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">專案頁</a>
+        <a href="https://github.com/Semter/taiwan-welfare-r-analysis">GitHub</a>
       </p>
-      {% endif %}
-      {% if project.repo_url %}<p class="project-card__links"><a href="{{ project.repo_url }}">GitHub 完整可重現程式碼與報告</a></p>{% endif %}
     </div>
   </li>
-  {% endfor %}
+  <li class="home-research__item">
+    <a class="home-research__thumb" href="{{ '/projects/population-welfare-expenditure/' | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ '/images/projects/population-welfare-expenditure/fig1-ttest-mean-difference.svg' | relative_url }}" alt="長條圖：民國 100、105、110 年非直轄市減直轄市的社會福利支出指標平均差依序為 1.621、0.806、1.113，原 Student t 檢定 p 值依序為 .222、.088、.055。" width="1280" height="1200" loading="lazy">
+    </a>
+    <div class="home-research__body">
+      <h3 class="home-research__title"><a href="{{ '/projects/population-welfare-expenditure/' | relative_url }}">人口結構與社會福利支出研究</a></h3>
+      <p class="home-research__summary">以民國 100、105、110 年縣市資料與 100–110 年全國資料，檢視人口結構與社會福利支出指標的差異及線性關聯。</p>
+      <p class="home-research__meta">
+        <span class="home-research__note">JASP · 統計課堂研究</span>
+        <a href="{{ '/projects/population-welfare-expenditure/' | relative_url }}">專案頁</a>
+      </p>
+    </div>
+  </li>
 </ul>
-{% endif %}
 
-<p><a href="{{ '/projects/' | relative_url }}">查看全部專案（含其他課程與競賽企劃）→</a></p>
+<p class="home-slim__more"><a href="{{ '/projects/' | relative_url }}">查看全部專案 →</a></p>
 
-<p><a href="{{ '/about/' | relative_url }}">關於（跨領域脈絡與研究方向）</a> · <a href="{{ '/cv/' | relative_url }}">履歷（完整學經歷、修課與技能）</a> · <a href="{{ '/contact/' | relative_url }}">聯絡</a></p>
+</div>

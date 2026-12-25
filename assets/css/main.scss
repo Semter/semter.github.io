@@ -1185,3 +1185,485 @@ html[data-theme="dark"] a.cv-skill--linked:focus-visible {
     background: transparent !important;
   }
 }
+
+
+/* ==========================================================================
+   Minimal Light site-wide pass (2026-12-25)
+   Quiet academic layout: hairline dividers, no pill chips, left-thumb research
+   rows, 1px translucent link underlines. Accent stays default #2f7f93.
+   ========================================================================== */
+
+:root {
+  --ml-rule: rgba(28, 36, 41, 0.10);
+  --ml-rule-strong: rgba(28, 36, 41, 0.16);
+  --ml-muted: #4a545b;
+  --ml-link: #1e6b7f;
+}
+
+html[data-theme="dark"] {
+  --ml-rule: rgba(255, 255, 255, 0.14);
+  --ml-rule-strong: rgba(255, 255, 255, 0.22);
+  --ml-muted: #c5cbd0;
+  --ml-link: #7fd3e6;
+}
+
+::selection {
+  background: rgba(47, 127, 147, 0.18);
+  color: inherit;
+}
+
+html[data-theme="dark"] ::selection {
+  background: rgba(92, 200, 224, 0.28);
+  color: inherit;
+}
+
+.page__content,
+.archive,
+.cv-entry,
+.cv-date,
+.project-meta,
+.home-research__meta,
+.project-index__meta {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reading measure ~64ch for prose; tables, figures, and CV grids stay full width */
+.page__content > p,
+.page__content > ul:not(.project-list):not(.interest-list):not(.interest-plain):not(.home-research):not(.project-index),
+.page__content > ol,
+.archive > p,
+.archive > ul:not(.project-list):not(.interest-list):not(.interest-plain):not(.home-research):not(.project-index),
+.archive > ol,
+.cv-section > ul,
+.cv-section > ol,
+.cv-section > p,
+.page__content .lead,
+.home-slim .lead--quiet {
+  max-width: 64ch;
+}
+
+.page__content h2,
+.archive h2,
+.cv-section > h2 {
+  border-bottom-color: var(--ml-rule);
+}
+
+.profile-facts,
+.cv-facts,
+.profile-facts__row,
+.cv-facts__row,
+.cv-entry,
+.project-meta {
+  border-color: var(--ml-rule);
+}
+
+.project-meta {
+  border-top: 1px solid var(--ml-rule);
+  border-bottom: 1px solid var(--ml-rule);
+}
+
+.project-meta dt {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ml-muted);
+  font-weight: 600;
+}
+
+html[data-theme="dark"] .project-meta dt {
+  background: transparent;
+  box-shadow: none;
+  color: var(--ml-muted);
+}
+
+/* In-text links: 1px translucent underline, solid on hover.
+   Leave nav, sidebar, buttons, downloads, and project titles alone. */
+.page__content a:not(.btn):not(.cv-download a):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):not(.project-card__title a):not([href^="#"]),
+.archive a:not(.btn):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):not(.project-card__title a):not([href^="#"]) {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(30, 107, 127, 0.42);
+  text-underline-offset: 0.22em;
+}
+
+.page__content a:not(.btn):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):hover,
+.page__content a:not(.btn):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):focus-visible,
+.archive a:not(.btn):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):hover,
+.archive a:not(.btn):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):focus-visible {
+  text-decoration-color: currentColor;
+}
+
+html[data-theme="dark"] .page__content a:not(.btn):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):not([href^="#"]),
+html[data-theme="dark"] .archive a:not(.btn):not(.home-research__thumb):not(.home-research__title a):not(.project-index__title a):not([href^="#"]) {
+  text-decoration-color: rgba(127, 211, 230, 0.48);
+}
+
+.cv-download a,
+.cv-download a:hover,
+.cv-download a:focus {
+  text-decoration: none;
+}
+
+/* --- Home: Minimal Light slimming --- */
+.home-slim .lead--quiet {
+  max-width: 62ch;
+  text-wrap: balance;
+  margin: 0.35em 0 2.4em;
+  font-size: 1.05em;
+  line-height: 1.8;
+  color: #3a4248;
+}
+
+html[data-theme="dark"] .home-slim .lead--quiet {
+  color: #dcdfe2;
+}
+
+.home-slim > h2 {
+  margin-top: 2.6em;
+  margin-bottom: 0.85em;
+  font-size: 1.15em;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+
+.home-slim .interest-plain {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.45em 2.4rem;
+  max-width: 36rem;
+  margin: 0.2em 0 0.4em;
+  padding: 0;
+  list-style: none;
+}
+
+.home-slim .interest-plain > li {
+  margin: 0;
+  padding: 0.15em 0 0.15em 0.9em;
+  border: 0;
+  background: none;
+  position: relative;
+  font-size: 0.98em;
+  line-height: 1.7;
+  color: #2c3338;
+}
+
+.home-slim .interest-plain > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.78em;
+  width: 0.32em;
+  height: 0.32em;
+  border-radius: 50%;
+  background: #2f7f93;
+}
+
+html[data-theme="dark"] .home-slim .interest-plain > li {
+  color: #e6e8ea;
+}
+
+html[data-theme="dark"] .home-slim .interest-plain > li::before {
+  background: #5cc8e0;
+}
+
+@media (min-width: 48em) {
+  .home-slim .interest-plain {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Research rows: homepage and projects list */
+.home-research {
+  margin: 0.4em 0 0.2em;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--ml-rule);
+}
+
+.home-research__item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.85rem 1.35rem;
+  margin: 0;
+  padding: 1.35rem 0 1.4rem;
+  border: 0;
+  border-bottom: 1px solid var(--ml-rule);
+  background: none;
+  list-style: none;
+}
+
+@media (min-width: 48em) {
+  .home-research__item {
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.home-research__thumb {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.09);
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(16, 24, 32, 0.04), 0 4px 12px rgba(16, 24, 32, 0.035);
+  text-decoration: none;
+}
+
+.home-research__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  background: #ffffff;
+  margin: 0;
+}
+
+html[data-theme="dark"] .home-research__thumb {
+  background: #ffffff;
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25), 0 6px 16px rgba(0, 0, 0, 0.28);
+}
+
+.home-research__body {
+  min-width: 0;
+}
+
+.home-research__title {
+  margin: 0 0 0.35em;
+  font-size: 1.08em;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+.home-research__title a {
+  color: #1c2429;
+  text-decoration: none;
+}
+
+.home-research__title a:hover,
+.home-research__title a:focus-visible {
+  color: #1e6b7f;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+html[data-theme="dark"] .home-research__title a {
+  color: #f2f4f5;
+}
+
+html[data-theme="dark"] .home-research__title a:hover,
+html[data-theme="dark"] .home-research__title a:focus-visible {
+  color: #7fd3e6;
+}
+
+.home-research__summary {
+  margin: 0 0 0.55em;
+  max-width: 42em;
+  font-size: 0.96em;
+  line-height: 1.7;
+  color: #3d454c;
+}
+
+html[data-theme="dark"] .home-research__summary {
+  color: #d5d9dc;
+}
+
+.home-research__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15em 0.9em;
+  margin: 0;
+  font-size: 0.88em;
+  line-height: 1.6;
+  color: var(--ml-muted);
+}
+
+.home-research__note {
+  color: var(--ml-muted);
+  letter-spacing: 0.01em;
+}
+
+.home-research__meta a {
+  color: var(--ml-link);
+}
+
+.home-slim__more {
+  margin: 1.35em 0 0.4em;
+  font-size: 0.95em;
+}
+
+.home-slim__more a {
+  color: var(--ml-link);
+}
+
+@media (max-width: 47.99em) {
+  .home-research__thumb {
+    max-width: 280px;
+  }
+}
+
+/* Communication / market projects: hairline catalog, no cards, no pills */
+.project-index {
+  margin: 0.35em 0 1.4em;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--ml-rule);
+}
+
+.project-index__item {
+  margin: 0;
+  padding: 1.05rem 0 1.1rem;
+  border: 0;
+  border-bottom: 1px solid var(--ml-rule);
+  background: none;
+  list-style: none;
+}
+
+.project-index__title {
+  margin: 0 0 0.2em;
+  font-size: 1.05em;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+.project-index__title a {
+  color: #1c2429;
+  text-decoration: none;
+}
+
+.project-index__title a:hover,
+.project-index__title a:focus-visible {
+  color: #1e6b7f;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+html[data-theme="dark"] .project-index__title a {
+  color: #f2f4f5;
+}
+
+html[data-theme="dark"] .project-index__title a:hover,
+html[data-theme="dark"] .project-index__title a:focus-visible {
+  color: #7fd3e6;
+}
+
+.project-index__meta {
+  margin: 0 0 0.28em;
+  font-size: 0.84em;
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+  color: var(--ml-muted);
+}
+
+.project-index__summary {
+  margin: 0;
+  max-width: 64ch;
+  font-size: 0.95em;
+  line-height: 1.65;
+  color: #3d454c;
+}
+
+html[data-theme="dark"] .project-index__summary {
+  color: #d5d9dc;
+}
+
+/* CV skills: inline text separated by middots, linked skills underlined */
+.cv-skill-list {
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.75;
+}
+
+.cv-skill-list > li {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-skill-list > li + li::before {
+  content: "·";
+  margin: 0 0.48em;
+  color: #6b747b;
+  font-weight: 400;
+}
+
+html[data-theme="dark"] .cv-skill-list > li + li::before {
+  color: #b7bec3;
+}
+
+.cv-skill,
+a.cv-skill--linked {
+  display: inline;
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 1em;
+  line-height: inherit;
+}
+
+.cv-skill {
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+
+a.cv-skill--linked {
+  color: #1e6b7f;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(30, 107, 127, 0.45);
+  text-underline-offset: 0.22em;
+}
+
+a.cv-skill--linked:hover,
+a.cv-skill--linked:focus-visible {
+  background: transparent;
+  color: #1e6b7f;
+  text-decoration-color: currentColor;
+}
+
+a.cv-skill--linked:focus-visible {
+  outline: 2px solid #2f7f93;
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .cv-skill {
+  border: 0;
+  color: #e6e8ea;
+}
+
+html[data-theme="dark"] a.cv-skill--linked {
+  border: 0;
+  color: #7fd3e6;
+  text-decoration-color: rgba(127, 211, 230, 0.5);
+}
+
+html[data-theme="dark"] a.cv-skill--linked:hover,
+html[data-theme="dark"] a.cv-skill--linked:focus-visible {
+  background: transparent;
+  color: #9adceb;
+  text-decoration-color: currentColor;
+}
+
+@media print {
+  .cv-skill,
+  a.cv-skill--linked {
+    border: 0 !important;
+    color: #111111 !important;
+    background: transparent !important;
+  }
+}

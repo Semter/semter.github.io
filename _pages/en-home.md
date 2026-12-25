@@ -11,43 +11,51 @@ author_profile: true
 excerpt: "Website of Si-Chen Lu: a senior in the Department of Advertising with research interests in data analysis, statistical methods, and their applications, and a gateway to featured projects."
 ---
 
-<p class="lead">Senior in the Department of Advertising (Strategy and Creative Communication track) at National Chengchi University (NCCU); expected to graduate in June 2027. Research interests include data analysis, statistical methods, and their applications; currently preparing for the 2027 entrance examinations for statistics graduate programs.</p>
+<div class="home-slim" markdown="1">
 
-## Focus Areas
+<p class="lead lead--quiet">Senior in the Department of Advertising (Strategy and Creative Communication track) at National Chengchi University (NCCU); expected to graduate in June 2027. Research interests include data analysis, statistical methods, and their applications; currently preparing for the 2027 entrance examinations for statistics graduate programs.</p>
 
-<ul class="interest-list">
-  <li><strong>Statistical Analysis &amp; Diagnostics</strong>: Statistical tests, regression analysis, and model diagnostics.</li>
-  <li><strong>Data Organization &amp; Visualization</strong>: Data cleaning, organization, and chart presentation.</li>
-  <li><strong>Consumer &amp; Social Listening Research</strong>: Organizing in-depth interview, EICP, and OpView social listening data.</li>
-  <li><strong>Integrated Marketing &amp; PR Planning</strong>: Advertising, public relations, and integrated marketing communication strategy.</li>
+## Research Interests
+
+<ul class="interest-plain">
+  <li>Statistical Tests &amp; Regression Diagnostics</li>
+  <li>Data Organization &amp; Visualization</li>
+  <li>Consumer &amp; Social Listening Research</li>
+  <li>Integrated Marketing &amp; PR Planning</li>
 </ul>
 
-## Featured Projects
+## Selected Research
 
-{% assign listed_projects = site.projects_en | where: "featured", true | sort: "order" %}
-{% if listed_projects.size > 0 %}
-<ul class="project-list">
-  {% for project in listed_projects %}
-  <li class="project-card project-card--plain{% if project.featured %} project-card--featured{% endif %}">
-    <div class="project-card__body">
-      <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
-      {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}
-      {% if project.badges %}
-      <p class="project-card__meta">{% for badge in project.badges %}<span class="project-pill">{{ badge }}</span>{% endfor %}</p>
-      {% else %}
-      <p class="project-card__meta">
-        {% if project.category %}<span>{{ project.category }}</span>{% endif %}
-        {% if project.role %}<span>Role: {{ project.role }}</span>{% endif %}
-        {% if project.status %}<span>Status: {{ project.status }}</span>{% endif %}
+<ul class="home-research">
+  <li class="home-research__item">
+    <a class="home-research__thumb" href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ '/images/projects/population-welfare-r-extension/fig04_national_ts_spurious_check-en.png' | relative_url }}" alt="National 11-year series check: in levels, the share aged 65 and over rises steadily while both welfare indicators fall and then rise in a U shape; after first differencing, the series still rise over time." width="3300" height="2460" loading="lazy">
+    </a>
+    <div class="home-research__body">
+      <h3 class="home-research__title"><a href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Population Structure and Social Welfare Expenditure: R Extension</a></h3>
+      <p class="home-research__summary">Using public DGBAS data for 2011–2021, this R analysis rebuilds and extends the course study.</p>
+      <p class="home-research__meta">
+        <span class="home-research__note">R · Reproducible analysis</span>
+        <a href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Project page</a>
+        <a href="https://github.com/Semter/taiwan-welfare-r-analysis">GitHub</a>
       </p>
-      {% endif %}
-      {% if project.repo_url %}<p class="project-card__links"><a href="{{ project.repo_url }}">Full reproducible code and report on GitHub</a></p>{% endif %}
     </div>
   </li>
-  {% endfor %}
+  <li class="home-research__item">
+    <a class="home-research__thumb" href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ '/images/projects/population-welfare-expenditure/fig1-ttest-mean-difference-en.svg' | relative_url }}" alt="Bar chart: for 2011, 2016, and 2021, the mean differences in the social-welfare-expenditure indicator between non-special municipalities and special municipalities were 1.621, 0.806, and 1.113, respectively, and the original Student's t-test p-values were .222, .088, and .055." width="922" height="892" loading="lazy">
+    </a>
+    <div class="home-research__body">
+      <h3 class="home-research__title"><a href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">Population Structure and Social Welfare Expenditure</a></h3>
+      <p class="home-research__summary">Using county and city data for 2011, 2016, and 2021 and national data for 2011–2021, this study examines differences and linear associations between population structure and a social-welfare-expenditure indicator.</p>
+      <p class="home-research__meta">
+        <span class="home-research__note">JASP · Statistics course research</span>
+        <a href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">Project page</a>
+      </p>
+    </div>
+  </li>
 </ul>
-{% endif %}
 
-<p><a href="{{ '/en/projects/' | relative_url }}">View all projects (including other course and competition proposals) →</a></p>
+<p class="home-slim__more"><a href="{{ '/en/projects/' | relative_url }}">View all projects →</a></p>
 
-<p><a href="{{ '/en/about/' | relative_url }}">About (cross-disciplinary path and research direction)</a> · <a href="{{ '/en/cv/' | relative_url }}">CV (full education, coursework, experience, and skills)</a> · <a href="{{ '/en/contact/' | relative_url }}">Contact</a></p>
+</div>
