@@ -17,7 +17,7 @@ author_profile: true
 
 ## 傳播與行銷分析專案
 
-課程與競賽專案列表。「人口結構與社會福利支出研究」已公開專案頁，列出關鍵成果、負責範圍、方法與限制；其餘專案目前以摘要列出，並標示個人負責範圍，以及企劃是否實際執行或採用。
+課程與競賽專案列表。「人口結構與社會福利支出研究｜可重現 R 延伸版」與「人口結構與社會福利支出研究」已公開專案頁，列出關鍵成果、方法與限制；其餘專案目前以摘要列出，並標示個人負責範圍，以及企劃是否實際執行或採用。
 
 {% assign listed_projects = site.projects | sort: "order" %}
 {% if listed_projects.size > 0 %}
@@ -27,11 +27,16 @@ author_profile: true
     <div class="project-card__body">
       <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
       {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}
+      {% if project.badges %}
+      <p class="project-card__meta">{% for badge in project.badges %}<span class="project-pill">{{ badge }}</span>{% endfor %}</p>
+      {% else %}
       <p class="project-card__meta">
         {% if project.category %}<span>{{ project.category }}</span>{% endif %}
         {% if project.role %}<span>負責範圍：{{ project.role }}</span>{% endif %}
         {% if project.status %}<span>狀態：{{ project.status }}</span>{% endif %}
       </p>
+      {% endif %}
+      {% if project.repo_url %}<p class="project-card__links"><a href="{{ project.repo_url }}">GitHub 完整可重現程式碼與報告</a></p>{% endif %}
     </div>
   </li>
   {% endfor %}

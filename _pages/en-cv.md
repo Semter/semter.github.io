@@ -39,6 +39,10 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
 ## Communication and Marketing Analysis Projects
 
 <div class="cv-entry">
+  <h3><a href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Population Structure and Social Welfare Expenditure: Reproducible R Extension</a> | Independent reproducible R extension</h3>
+  <p>Independently reconstructed and extended a class study in R using public DGBAS data for 22 counties and cities, 2011–2021, documenting data cleaning, Welch tests, regression diagnostics, two-way fixed effects, and shared-trend checks on the national series. Not a reproduction of the original three-person JASP course report. <a href="https://github.com/Semter/taiwan-welfare-r-analysis">Code and report on GitHub</a></p>
+</div>
+<div class="cv-entry">
   <h3>Population Structure and Social Welfare Expenditure Research | Communication statistics course project (group work)</h3>
   <p>Responsible for compiling the report and participated in data collection, organization, analysis, and writing. Used JASP for t-tests, one-way ANOVA, and simple linear regression, with follow-up checks on effect sizes, group labels, and the limits of inference.</p>
 </div>

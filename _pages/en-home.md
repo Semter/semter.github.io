@@ -52,11 +52,16 @@ After the 2027 statistics graduate entrance examinations, upcoming applied stati
     <div class="project-card__body">
       <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
       {% if project.summary %}<p class="project-card__summary">{{ project.summary }}</p>{% endif %}
+      {% if project.badges %}
+      <p class="project-card__meta">{% for badge in project.badges %}<span class="project-pill">{{ badge }}</span>{% endfor %}</p>
+      {% else %}
       <p class="project-card__meta">
         {% if project.category %}<span>{{ project.category }}</span>{% endif %}
         {% if project.role %}<span>Role: {{ project.role }}</span>{% endif %}
         {% if project.status %}<span>Status: {{ project.status }}</span>{% endif %}
       </p>
+      {% endif %}
+      {% if project.repo_url %}<p class="project-card__links"><a href="{{ project.repo_url }}">Full reproducible code and report on GitHub</a></p>{% endif %}
     </div>
   </li>
   {% endfor %}

@@ -53,6 +53,8 @@ The original report labeled the dependent variable as a social-welfare-expenditu
   <figcaption class="meta">Figure 3 | Original course regression results (redrawn from summary values; figure labels are in Chinese).</figcaption>
 </figure>
 
+For a later independent, reproducible R extension based on official DGBAS public data for 2011–2021, see [Population Structure and Social Welfare Expenditure: Reproducible R Extension]({{ '/en/projects/population-welfare-r-extension/' | relative_url }}).
+
 ## Status and Limitations
 
 - An academic course group project, not a commissioned policy study.

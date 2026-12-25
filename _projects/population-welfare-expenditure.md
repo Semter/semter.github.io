@@ -54,6 +54,8 @@ excerpt: 以民國 100、105、110 年縣市資料與 100–110 年全國資料�
   <figcaption class="meta">圖 3｜原課堂迴歸結果（彙總數值重繪）。</figcaption>
 </figure>
 
+後續以主計總處 2011–2021 年公開資料進行的獨立可重現 R 延伸分析，見[人口結構與社會福利支出研究｜可重現 R 延伸版]({{ '/projects/population-welfare-r-extension/' | relative_url }})。
+
 ## 專案狀態與限制
 
 - 學術課堂小組作品，非政策研究委託案。

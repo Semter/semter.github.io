@@ -38,6 +38,10 @@ author_profile: true
 ## 傳播與行銷分析專案
 
 <div class="cv-entry">
+  <h3><a href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">人口結構與社會福利支出研究｜可重現 R 延伸版</a>｜獨立可重現 R 延伸分析</h3>
+  <p>以主計總處 2011–2021 年 22 縣市公開資料，用 R 獨立重建並延伸課堂研究，整理資料清洗紀錄、Welch 檢定、迴歸診斷、雙向固定效果與全國序列的共同趨勢檢核；非原三人小組 JASP 課堂報告的重現。<a href="https://github.com/Semter/taiwan-welfare-r-analysis">GitHub 程式碼與報告</a></p>
+</div>
+<div class="cv-entry">
   <h3>人口結構與社會福利支出研究｜傳播統計課堂專題（小組作品）</h3>
   <p>負責報告統整，參與資料蒐集、整理、分析與撰寫；以 JASP 進行 t 檢定、單因子 ANOVA 與簡單線性迴歸；後續核對效果量、組別標籤與推論限制。</p>
 </div>
