@@ -1019,18 +1019,30 @@ html[data-theme="dark"] .cv-section > h3.cv-subgroup {
 }
 
 .cv-download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
   margin: 0.2em 0 1.2em;
 }
 
 .cv-download a {
   display: inline-block;
-  padding: 0.3em 0.9em;
+  padding: 0.35em 0.95em;
   border: 1px solid #2f7f93;
   border-radius: 4px;
   color: #1e6b7f;
+  background: transparent;
   font-size: 0.9em;
   font-weight: 600;
+  line-height: 1.4;
   text-decoration: none;
+}
+
+.cv-download a.cv-download-primary {
+  background: #1e6b7f;
+  border-color: #1e6b7f;
+  color: #ffffff;
 }
 
 .cv-download a:hover,
@@ -1040,15 +1052,36 @@ html[data-theme="dark"] .cv-section > h3.cv-subgroup {
   text-decoration: none;
 }
 
+.cv-download a.cv-download-primary:hover,
+.cv-download a.cv-download-primary:focus {
+  background: #185868;
+  border-color: #185868;
+  color: #ffffff;
+}
+
 html[data-theme="dark"] .cv-download a {
   border-color: #5cc8e0;
   color: #7fd3e6;
+  background: transparent;
+}
+
+html[data-theme="dark"] .cv-download a.cv-download-primary {
+  background: #5cc8e0;
+  border-color: #5cc8e0;
+  color: #0d1b22;
 }
 
 html[data-theme="dark"] .cv-download a:hover,
 html[data-theme="dark"] .cv-download a:focus {
   background: rgba(92, 200, 224, 0.1);
   color: #7fd3e6;
+}
+
+html[data-theme="dark"] .cv-download a.cv-download-primary:hover,
+html[data-theme="dark"] .cv-download a.cv-download-primary:focus {
+  background: #7fd3e6;
+  border-color: #7fd3e6;
+  color: #0d1b22;
 }
 
 @media print {

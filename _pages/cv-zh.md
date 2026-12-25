@@ -11,7 +11,10 @@ translation_url: /en/cv/
 author_profile: true
 ---
 
-<p class="cv-download"><a href="{{ '/assets/files/Si-Chen-Lu-CV-zh.pdf' | relative_url }}" target="_blank" rel="noopener" download>下載 PDF 履歷</a></p>
+<p class="cv-download">
+  <a class="cv-download-primary" href="{{ '/assets/files/Si-Chen-Lu-CV-zh.pdf' | relative_url }}" target="_blank" rel="noopener" download>下載中文 PDF</a>
+  <a href="{{ '/assets/files/Si-Chen-Lu-CV-en.pdf' | relative_url }}" target="_blank" rel="noopener" download>下載英文 PDF</a>
+</p>
 
 <section class="cv-section" markdown="1">
 ## 學歷

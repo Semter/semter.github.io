@@ -11,7 +11,10 @@ author_profile: true
 excerpt: "Education, relevant coursework, projects, experience and activities, skills, and language test records of Si-Chen Lu."
 ---
 
-<p class="cv-download"><a href="{{ '/assets/files/Si-Chen-Lu-CV-en.pdf' | relative_url }}" target="_blank" rel="noopener" download>Download PDF CV</a></p>
+<p class="cv-download">
+  <a class="cv-download-primary" href="{{ '/assets/files/Si-Chen-Lu-CV-en.pdf' | relative_url }}" target="_blank" rel="noopener" download>Download English PDF</a>
+  <a href="{{ '/assets/files/Si-Chen-Lu-CV-zh.pdf' | relative_url }}" target="_blank" rel="noopener" download>Download Chinese PDF</a>
+</p>
 
 <section class="cv-section" markdown="1">
 ## Education
