@@ -40,15 +40,11 @@ excerpt: "Interview insights defined an awareness gap in which consumers recogni
 
 ### Consumer Journey & Funnel Design
 
-- **Awareness**: Creator content links "! = CAFE!N = champion coffee."
-- **Participation entries**: The everyday-scenario quiz produces a rhythm type, with a matching playlist and recommended coffee, and a shareable result card. In the brand song co-creation, participants choose the rhythm, tempo, and coffee sounds, which are combined into a brand song. The two entries run in parallel, and either one leads to the next step.
-- **Convergence**: A pop-up event premieres the co-created song, with a personality coffee tasting booth and on-site voting.
-- **Return**: Cup sleeves and table cards, LINE push messages, and UGC sharing bring participants back to stores and LINE membership.
-
-<figure>
-  <img src="{{ '/images/projects/cafein-peso-analysis/consumer-journey.png' | relative_url }}" alt="Consumer journey: the first step uses creator content linking '! = CAFE!N = champion coffee' to build awareness; Entry A, the everyday-scenario quiz, and Entry B, brand song co-creation, are parallel entries, and either leads to the pop-up premiere; participation then returns to stores and LINE membership through cup sleeves and table cards, LINE push messages, and UGC sharing." width="2000" height="2556" loading="lazy">
-  <figcaption class="meta">Consumer journey and funnel design (figure labels are in Chinese).</figcaption>
-</figure>
+1. **Awareness**: Creator content links "! = CAFE!N = champion coffee."
+2. **Participation entries**: The everyday-scenario quiz produces a rhythm type, with a matching playlist and recommended coffee, and a shareable result card. In the brand song co-creation, participants choose the rhythm, tempo, and coffee sounds, which are combined into a brand song. The two entries run in parallel, and either one leads to the next step.
+3. **Convergence**: A pop-up event premieres the co-created song, with a personality coffee tasting booth and on-site voting.
+4. **Return**: Cup sleeves and table cards, LINE push messages, and UGC sharing bring participants back to stores and LINE membership.
+{: .project-steps}
 
 ## Scope & Note
 

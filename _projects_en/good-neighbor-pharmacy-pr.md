@@ -36,20 +36,20 @@ excerpt: "Based on the brief from the Good Neighbor Pharmacy Alliance, audience 
 
 ### Core Message
 
+<div class="project-callout" markdown="1">
+<p class="project-callout__label">Core message</p>
+
 "The first step in long-term care starts at the pharmacy," under the claim "Rebuilding trust in the long-term care system through pharmacy expertise," so that people think of their community pharmacy first when they need long-term-care information.
+</div>
 
 ### Communication Waves & Funnel Design
 
-- **Wave 0: Preparatory work**: Secure exposure channels so that later communication has a place to receive responses.
-- **Wave 1: Awareness**: "So pharmacies are connected to long-term care, too," building the link between pharmacies and long-term care.
-- **Wave 2: Trust**: "So this is what long-term care looks like," building the professional image of pharmacies as able to explain long-term care.
-- **Wave 3: Asking**: "I will go ask at the pharmacy," encouraging people to visit a pharmacy and ask about long-term-care services.
-- **Channel mix**: Based on media habits, Facebook handles reach, YouTube handles explanation, and LINE handles sharing and consultation follow-up.
-
-<figure>
-  <img src="{{ '/images/projects/good-neighbor-pharmacy-pr/core-message-waves.png' | relative_url }}" alt="Core message and communication waves: the core message is 'The first step in long-term care starts at the pharmacy,' under the claim 'Rebuilding trust in the long-term care system through pharmacy expertise'; Wave 0 preparatory work secures exposure channels, leading to Wave 1 'So pharmacies are connected to long-term care, too' for awareness, Wave 2 'So this is what long-term care looks like' for trust, and Wave 3 'I will go ask at the pharmacy' to encourage asking." width="2000" height="2664" loading="lazy">
-  <figcaption class="meta">Core message and communication wave design (figure labels are in Chinese).</figcaption>
-</figure>
+1. **Wave 0: Preparatory work**: Secure exposure channels so that later communication has a place to receive responses.
+2. **Wave 1: Awareness**: "So pharmacies are connected to long-term care, too," building the link between pharmacies and long-term care.
+3. **Wave 2: Trust**: "So this is what long-term care looks like," building the professional image of pharmacies as able to explain long-term care.
+4. **Wave 3: Asking**: "I will go ask at the pharmacy," encouraging people to visit a pharmacy and ask about long-term-care services.
+5. **Channel mix**: Based on media habits, Facebook handles reach, YouTube handles explanation, and LINE handles sharing and consultation follow-up.
+{: .project-steps}
 
 ## Scope & Note
 

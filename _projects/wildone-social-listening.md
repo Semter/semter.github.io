@@ -36,11 +36,7 @@ excerpt: 以 OpView 比較野灣野生動物保育協會在新聞與社群平台
 - **主文與回文**：以回應比區分發布內容與後續回應。
 - **網紅合作**：不直接把合作期間的互動變化歸因於合作本身。
 - **新聞重複刊載**：同一內容多次刊載會影響聲量判讀，不代表更多獨立討論。
-
-<figure>
-  <img src="{{ '/images/projects/wildone-social-listening/method-flow.png' | relative_url }}" alt="媒體渠道分析流程：以 OpView 作為分析工具，切分新聞與社群平台渠道，比較聲量分布、文章占比、變化趨勢、主文／回文與回應比，檢視網紅合作期間的互動變化，校正新聞重複刊載對聲量判讀的影響，最後找出溝通機會。" width="2000" height="2912" loading="lazy">
-  <figcaption class="meta">媒體渠道分析流程（示意圖，非原始數據圖表）。</figcaption>
-</figure>
+{: .project-steps}
 
 ## 專案界線與說明
 

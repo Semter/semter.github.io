@@ -39,19 +39,19 @@ The focus group research also found that South Korean Gen Z trusts peer content 
 
 ### Strategy
 
+<div class="project-callout" markdown="1">
+<p class="project-callout__label">Strategy</p>
+
 "8 Hours in Miaoli" serves as the theme for content created by KOLs and KOCs. Rather than asking Miaoli to become a destination on its own, the strategy positions it as an add-on within Taiwan journeys, such as a stop on the way from Taipei to Tainan.
+</div>
 
 ### Communication & Funnel Design
 
-- **KOL: building awareness**: Korean travel creators based in Taiwan produce themed travel videos and short videos that share deeper information about Miaoli.
-- **KOC: building trust through peer stories**: A film project invites Korean exchange students already living in Taiwan, providing film cameras and travel support so they can complete an 8-hour mission and create authentic content.
-- **Website**: KOL and KOC content leads to a website with a community archive, a travel personality test, a Miaoli Passport (attractions, routes, and transportation guidance), and a shareable roll, guiding users from discovering Miaoli to creating their own Miaoli experience and sharing it on Instagram and Naver Blog.
-- **Add-on conversion**: Connections with Klook and KKday make Miaoli an add-on option within Taiwan trips.
-
-<figure>
-  <img src="{{ '/images/projects/miaoli-international-marketing/8-hours-communication-flow.png' | relative_url }}" alt="'8 Hours in Miaoli' communication design: KOLs, Korean travel creators based in Taiwan, build awareness, while KOCs, Korean exchange students already living in Taiwan, build trust through peer stories; content links lead to a website with a community archive, a travel personality test, a Miaoli Passport, and a shareable roll; sharing to Instagram and Naver Blog sparks new discovery, and connections with Klook and KKday make Miaoli an add-on option within Taiwan trips." width="2000" height="2376" loading="lazy">
-  <figcaption class="meta">"8 Hours in Miaoli" communication and funnel design (figure labels are in Chinese).</figcaption>
-</figure>
+1. **KOL: building awareness**: Korean travel creators based in Taiwan produce themed travel videos and short videos that share deeper information about Miaoli.
+2. **KOC: building trust through peer stories**: A film project invites Korean exchange students already living in Taiwan, providing film cameras and travel support so they can complete an 8-hour mission and create authentic content.
+3. **Website**: KOL and KOC content leads to a website with a community archive, a travel personality test, a Miaoli Passport (attractions, routes, and transportation guidance), and a shareable roll, guiding users from discovering Miaoli to creating their own Miaoli experience and sharing it on Instagram and Naver Blog.
+4. **Add-on conversion**: Connections with Klook and KKday make Miaoli an add-on option within Taiwan trips.
+{: .project-steps}
 
 ## Scope & Note
 

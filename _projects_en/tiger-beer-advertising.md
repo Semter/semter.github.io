@@ -35,17 +35,17 @@ Young people aged 18–22 who love basketball play mainly to socialize and for a
 
 ### Core Message
 
+<div class="project-callout" markdown="1">
+<p class="project-callout__label">Core message</p>
+
 "Form a crew, and the street is everywhere," delivered in a tone of fiery energy, passion, and togetherness. It redefines "the street" as an attitude rather than a specific place, narrowing the psychological distance between the brand and the target audience.
+</div>
 
 ### Two-Wave Funnel
 
-- **Wave 1: Online reach and interaction**: The Uncage Your Tiger short videos, the "Fearless Teammates" AR filter, and the *City Signal* clue-based treasure hunt build identification with street basketball culture and generate buzz.
-- **Wave 2: Offline experience and registration**: The traffic and willingness to participate built in Wave 1 lead to offline experiences such as the "Tiger Tank Raid" and the "Tiger Territory Battle," and then to registration for "Be Like Tiger 3X3."
-
-<figure>
-  <img src="{{ '/images/projects/tiger-beer-advertising/core-message-funnel.png' | relative_url }}" alt="Core message and two-wave funnel: the core message is 'Form a crew, and the street is everywhere'; Wave 1 uses the Uncage Your Tiger short videos, the Fearless Teammates AR filter, and the City Signal clue-based treasure hunt for online reach and interaction, leading to Wave 2 offline experiences, the Tiger Tank Raid and the Tiger Territory Battle, and finally to registration for Be Like Tiger 3X3." width="2000" height="2640" loading="lazy">
-  <figcaption class="meta">Core message and two-wave funnel design (figure labels are in Chinese).</figcaption>
-</figure>
+1. **Wave 1: Online reach and interaction**: The Uncage Your Tiger short videos, the "Fearless Teammates" AR filter, and the *City Signal* clue-based treasure hunt build identification with street basketball culture and generate buzz.
+2. **Wave 2: Offline experience and registration**: The traffic and willingness to participate built in Wave 1 lead to offline experiences such as the "Tiger Tank Raid" and the "Tiger Territory Battle," and then to registration for "Be Like Tiger 3X3."
+{: .project-steps}
 
 ## Scope & Note
 

@@ -35,7 +35,11 @@ excerpt: 以大學生深度訪談為基礎，定義目標族群對騎乘費力�
 
 ### 核心訊息
 
+<div class="project-callout" markdown="1">
+<p class="project-callout__label">核心訊息</p>
+
 主訊息為「騎起來費力，代表這台車根本不適合妳。選對車，自己就能輕鬆騎——那份輕鬆，值得。」屋頂主張為「選適合的車，讓每天的輕鬆都值得」。
+</div>
 
 Message House 三支柱：
 
@@ -45,13 +49,9 @@ Message House 三支柱：
 
 ### 兩波傳播設計
 
-- **第一波｜議題塑造（認知翻轉）**：以無品牌模擬新聞與 Threads／Dcard 串文，把「力氣小」的歸因轉為「車不合適有安全隱憂」。
-- **第二波｜行動轉換（試乘與購買）**：以同身高 KOC 實測、補助試算懶人包與校園揪友試騎日，推動實際試乘，把 Luna 列入考慮名單。
-
-<figure>
-  <img src="{{ '/images/projects/gogoro-luna-pr/message-two-waves.png' | relative_url }}" alt="主訊息與兩波傳播：主訊息為「騎起來費力，代表這台車根本不適合妳。選對車，自己就能輕鬆騎——那份輕鬆，值得。」，屋頂主張為「選適合的車，讓每天的輕鬆都值得」；Message House 三支柱為安全操控、生活升級、補助支持；第一波議題塑造以無品牌模擬新聞與 Threads／Dcard 串文翻轉認知，導向第二波行動轉換，以同身高 KOC 實測、補助試算懶人包與校園揪友試騎日推動試乘與購買。" width="2000" height="2408" loading="lazy">
-  <figcaption class="meta">主訊息、Message House 三支柱與兩波傳播設計。</figcaption>
-</figure>
+1. **第一波｜議題塑造（認知翻轉）**：以無品牌模擬新聞與 Threads／Dcard 串文，把「力氣小」的歸因轉為「車不合適有安全隱憂」。
+2. **第二波｜行動轉換（試乘與購買）**：以同身高 KOC 實測、補助試算懶人包與校園揪友試騎日，推動實際試乘，把 Luna 列入考慮名單。
+{: .project-steps}
 
 ## 專案界線與說明
 

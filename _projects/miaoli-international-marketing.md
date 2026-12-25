@@ -41,19 +41,19 @@ excerpt: 針對韓國 Z 世代、以苗栗為行銷標的，在國際、以英�
 
 ### 策略主軸
 
+<div class="project-callout" markdown="1">
+<p class="project-callout__label">策略主軸</p>
+
 以「8 Hours in Miaoli」作為 KOL 與 KOC 生成內容的主軸，不要求苗栗成為獨立目的地，而是把它定位為台灣旅程中的加點目的地，例如從台北前往台南途中的一站。
+</div>
 
 ### 傳播與導流設計
 
-- **KOL｜創造知名度**：邀請旅居台灣的韓國旅遊創作者，製作主題式旅遊影片與短影音，介紹苗栗的深度資訊。
-- **KOC｜以同儕故事建立信任**：推出底片計畫，邀請已在台灣的韓國交換學生參加，提供底片相機與旅遊支持，完成 8 小時任務並產出真實內容。
-- **網站承接**：KOL 與 KOC 內容導流至網站，網站提供社群典藏、旅遊人格測驗、苗栗護照（景點、路線與交通指引）與可分享底片捲，讓使用者從發現苗栗走向創造自己的苗栗體驗，並分享至 Instagram 與 Naver Blog。
-- **加點轉換**：串接 Klook、KKday，讓苗栗成為台灣旅程中的加點選擇。
-
-<figure>
-  <img src="{{ '/images/projects/miaoli-international-marketing/8-hours-communication-flow.png' | relative_url }}" alt="「8 Hours in Miaoli」傳播設計：KOL 以旅居台灣的韓國旅遊創作者創造知名度，KOC 邀請已在台灣的韓國交換學生以同儕故事建立信任；內容附上網站連結導流至網站，網站提供社群典藏、旅遊人格測驗、苗栗護照與可分享底片捲；分享至 Instagram 與 Naver Blog 帶動新的探索，並串接 Klook、KKday，讓苗栗成為台灣旅程中的加點選擇。" width="2000" height="2376" loading="lazy">
-  <figcaption class="meta">「8 Hours in Miaoli」傳播與導流設計。</figcaption>
-</figure>
+1. **KOL｜創造知名度**：邀請旅居台灣的韓國旅遊創作者，製作主題式旅遊影片與短影音，介紹苗栗的深度資訊。
+2. **KOC｜以同儕故事建立信任**：推出底片計畫，邀請已在台灣的韓國交換學生參加，提供底片相機與旅遊支持，完成 8 小時任務並產出真實內容。
+3. **網站承接**：KOL 與 KOC 內容導流至網站，網站提供社群典藏、旅遊人格測驗、苗栗護照（景點、路線與交通指引）與可分享底片捲，讓使用者從發現苗栗走向創造自己的苗栗體驗，並分享至 Instagram 與 Naver Blog。
+4. **加點轉換**：串接 Klook、KKday，讓苗栗成為台灣旅程中的加點選擇。
+{: .project-steps}
 
 ## 專案界線與說明
 

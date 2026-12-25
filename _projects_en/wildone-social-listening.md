@@ -35,11 +35,7 @@ The media channel analysis focused on avoiding misreadings of volume, guided by 
 - **Original posts and replies**: The reply ratio distinguishes published content from later responses.
 - **Influencer collaborations**: Changes in engagement during a collaboration are not attributed directly to the collaboration itself.
 - **Duplicated news syndication**: The same content published multiple times affects how volume is interpreted and does not mean more independent discussion.
-
-<figure>
-  <img src="{{ '/images/projects/wildone-social-listening/method-flow.png' | relative_url }}" alt="Media channel analysis flow: OpView is the analysis tool; news and social platform channels are separated; volume distribution, article share, trends, original posts versus replies, and the reply ratio are compared; changes in engagement during influencer collaborations are examined; the effect of duplicated news syndication on volume interpretation is corrected for; and communication opportunities are identified." width="2000" height="2912" loading="lazy">
-  <figcaption class="meta">Media channel analysis flow (illustrative diagram, not a chart of source data; figure labels are in Chinese).</figcaption>
-</figure>
+{: .project-steps}
 
 ## Scope & Note
 

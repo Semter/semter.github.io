@@ -34,7 +34,11 @@ excerpt: Based on in-depth interviews with university students, the proposal def
 
 ### Core Message
 
+<div class="project-callout" markdown="1">
+<p class="project-callout__label">Core message</p>
+
 The main message is "If it feels like hard work to ride, that scooter simply is not right for you. Choose the right scooter, and you can ride with ease on your own — that ease is worth it." The roof claim is "Choose a scooter that fits, and let everyday ease be worth it."
+</div>
 
 Three Message House pillars:
 
@@ -44,13 +48,9 @@ Three Message House pillars:
 
 ### Two-Wave Communications
 
-- **Wave 1: Issue framing (perception shift)**: Unbranded mock news and Threads/Dcard threads shift the attribution from "not strong enough" to "a scooter that does not fit raises safety concerns."
-- **Wave 2: Action (test rides and purchase)**: Same-height KOC tests, a subsidy calculation guide, and a campus test-ride day with friends encourage actual test rides and put Luna on the shortlist.
-
-<figure>
-  <img src="{{ '/images/projects/gogoro-luna-pr/message-two-waves.png' | relative_url }}" alt="Main message and two-wave communications: the main message is 'If it feels like hard work to ride, that scooter simply is not right for you. Choose the right scooter, and you can ride with ease on your own — that ease is worth it,' and the roof claim is 'Choose a scooter that fits, and let everyday ease be worth it'; the three Message House pillars are safe handling, an upgrade to everyday life, and subsidy support; Wave 1 issue framing uses unbranded mock news and Threads/Dcard threads to shift perceptions, leading to Wave 2, which uses same-height KOC tests, a subsidy calculation guide, and a campus test-ride day with friends to drive test rides and purchase." width="2000" height="2408" loading="lazy">
-  <figcaption class="meta">Main message, Message House pillars, and two-wave communications design (figure labels are in Chinese).</figcaption>
-</figure>
+1. **Wave 1: Issue framing (perception shift)**: Unbranded mock news and Threads/Dcard threads shift the attribution from "not strong enough" to "a scooter that does not fit raises safety concerns."
+2. **Wave 2: Action (test rides and purchase)**: Same-height KOC tests, a subsidy calculation guide, and a campus test-ride day with friends encourage actual test rides and put Luna on the shortlist.
+{: .project-steps}
 
 ## Scope & Note
 
