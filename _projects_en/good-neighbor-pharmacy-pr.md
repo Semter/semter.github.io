@@ -3,10 +3,10 @@ layout: single
 title: Good Neighbor Pharmacy Alliance PR Proposal
 heading: Good Neighbor Pharmacy Alliance PR Proposal
 subtitle: The first step in long-term care starts at the pharmacy
-description: "A campus public relations competition group proposal based on the brief from the Good Neighbor Pharmacy Alliance. Audience research drew on in-depth interviews with family caregivers and pharmacists, OpView social-listening data, and EICP media-habit data, leading to a communication strategy that positions pharmacies as entry points for long-term-care information, with the core message 'The first step in long-term care starts at the pharmacy' and communication waves for awareness, trust, and actually asking. Proposal only; not implemented."
+description: "A campus public relations competition group proposal based on the brief from the Good Neighbor Pharmacy Alliance. Audience research drew on in-depth interviews with family caregivers and pharmacists, OpView social-listening data, and EICP media-habit data, leading to a communication strategy that positions pharmacies as entry points for long-term-care information, with the core message 'The first step in long-term care starts at the pharmacy' and communication waves for awareness, trust, and actually asking."
 semester: Junior year
-category: Campus public relations competition group proposal (proposal only; not implemented)
-status: Proposal only; not implemented
+category: Campus public relations competition group proposal
+status: Proposal
 role: EICP data organization; contributed to audience research and public relations strategy development
 tools: [In-depth interviews, OpView, EICP]
 summary: "Based on the brief from the Good Neighbor Pharmacy Alliance, audience research using in-depth interviews, OpView, and EICP data led to the core message 'The first step in long-term care starts at the pharmacy' and communication waves for awareness, trust, and actually asking."

@@ -3,10 +3,10 @@ layout: single
 title: "CAFE!N My Rhythm: Brand Awareness and Digital Marketing Proposal"
 heading: "CAFE!N My Rhythm: Brand Awareness and Digital Marketing Proposal"
 subtitle: From recognizing the logo to naming what makes the brand distinctive
-description: "A course group proposal for CAFE!N. Interview insights defined an awareness gap in which consumers recognized the logo but could not describe the product's features; the proposal set the target audience and designed a consumer journey linking an everyday-scenario quiz, co-creation of a brand song, and a pop-up event. Proposal only; not implemented."
+description: "A course group proposal for CAFE!N. Interview insights defined an awareness gap in which consumers recognized the logo but could not describe the product's features; the proposal set the target audience and designed a consumer journey linking an everyday-scenario quiz, co-creation of a brand song, and a pop-up event."
 semester: Senior year, fall semester (December 2026)
-category: Course group proposal (proposal only; not implemented)
-status: Proposal only; not implemented
+category: Course group proposal
+status: Proposal
 tools: [Interview insights, Consumer journey design]
 summary: "Interview insights defined an awareness gap in which consumers recognized the CAFE!N logo but could not describe the product's features; the proposal set the target audience and designed a consumer journey linking an everyday-scenario quiz, co-creation of a brand song, and a pop-up event."
 featured: false

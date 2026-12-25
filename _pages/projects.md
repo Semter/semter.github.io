@@ -43,7 +43,7 @@ author_profile: true
 <ul class="project-compact-grid">
   <li class="project-compact-card">
     <h3 class="project-compact-card__title"><a href="{{ '/projects/cafein-peso-analysis/' | relative_url }}">CAFE!N 品牌認知與數位行銷企劃</a></h3>
-    <p class="project-card__meta"><span class="project-pill">提案企劃（未實際執行）</span></p>
+    <p class="project-card__meta"><span class="project-pill">提案企劃</span></p>
     <p class="project-compact-card__summary">從訪談洞察界定品牌認知斷層，設計串連測驗、歌曲共創與快閃活動的消費者旅程。</p>
   </li>
   <li class="project-compact-card">
@@ -53,7 +53,7 @@ author_profile: true
   </li>
   <li class="project-compact-card">
     <h3 class="project-compact-card__title"><a href="{{ '/projects/pet-equipment-rental-research/' | relative_url }}">消費者行為研究：寵物高單價器材租賃服務</a></h3>
-    <p class="project-card__meta"><span class="project-pill">課程研究提案（未實際執行）</span></p>
+    <p class="project-card__meta"><span class="project-pill">課程研究提案</span></p>
     <p class="project-compact-card__summary">以寵兒經濟市場為研究範圍，用網路資料與深度訪談探討高單價寵物器材的閒置風險，提出租賃與租轉買服務構想。</p>
   </li>
 </ul>
@@ -63,27 +63,27 @@ author_profile: true
 <ul class="project-compact-grid">
   <li class="project-compact-card">
     <h3 class="project-compact-card__title"><a href="{{ '/projects/tiger-beer-advertising/' | relative_url }}">虎牌啤酒廣告企劃</a></h3>
-    <p class="project-card__meta"><span class="project-pill">提案企劃（未實際執行）</span></p>
+    <p class="project-card__meta"><span class="project-pill">提案企劃</span></p>
     <p class="project-compact-card__summary">從品牌需求、市場調研與 TA 定調出發，提出核心訊息與兩波導流設計。</p>
   </li>
   <li class="project-compact-card">
     <h3 class="project-compact-card__title"><a href="{{ '/projects/miaoli-international-marketing/' | relative_url }}">苗栗國際整合行銷傳播企劃</a></h3>
-    <p class="project-card__meta"><span class="project-pill">提案企劃（未實際執行）</span></p>
+    <p class="project-card__meta"><span class="project-pill">提案企劃</span></p>
     <p class="project-compact-card__summary">針對韓國 Z 世代，以「8 Hours in Miaoli」規劃結合 KOL 與 KOC 內容的國際行銷策略。</p>
   </li>
   <li class="project-compact-card">
     <h3 class="project-compact-card__title"><a href="{{ '/projects/good-neighbor-pharmacy-pr/' | relative_url }}">好鄰居藥業聯盟公關企劃</a></h3>
-    <p class="project-card__meta"><span class="project-pill">提案企劃（未實際執行）</span></p>
+    <p class="project-card__meta"><span class="project-pill">提案企劃</span></p>
     <p class="project-compact-card__summary">以深訪、OpView 與 EICP 進行受眾研究，以「長照的第一步，從藥局開始」設計溝通波段。</p>
   </li>
   <li class="project-compact-card">
     <h3 class="project-compact-card__title"><a href="{{ '/projects/gogoro-luna-pr/' | relative_url }}">Gogoro Luna 公關企劃</a></h3>
-    <p class="project-card__meta"><span class="project-pill">提案企劃（未實際執行）</span></p>
+    <p class="project-card__meta"><span class="project-pill">提案企劃</span></p>
     <p class="project-compact-card__summary">以深度訪談定義騎乘認知落差，提出主訊息與 Message House，並規劃兩波傳播策略。</p>
   </li>
 </ul>
 
-<p class="meta project-list-note">點選標題可查看各專案的脈絡與關鍵內容；未實際執行的企劃均標示為提案或研究提案。</p>
+<p class="meta project-list-note">點選標題可查看各專案的脈絡與關鍵內容。</p>
 
 ## 近期研究與開發方向
 

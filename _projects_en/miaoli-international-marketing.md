@@ -3,9 +3,9 @@ layout: single
 title: International Integrated Marketing Communication Plan for Miaoli
 heading: International Integrated Marketing Communication Plan for Miaoli
 subtitle: "Marketing Miaoli to South Korean Gen Z through \"8 Hours in Miaoli\""
-description: "An international marketing communication strategy course group plan designed for South Korean Gen Z, with Miaoli as the marketing destination. English-language interviews and focus group research, ideation, strategy design, and final proposal refinement were completed in an international, English-language setting, leading to a strategy built around \"8 Hours in Miaoli\" with KOL and KOC content. Proposal only; not implemented."
-category: International marketing communication strategy course group plan (proposal only; not implemented)
-status: Proposal only; not implemented
+description: "An international marketing communication strategy course group plan designed for South Korean Gen Z, with Miaoli as the marketing destination. English-language interviews and focus group research, ideation, strategy design, and final proposal refinement were completed in an international, English-language setting, leading to a strategy built around \"8 Hours in Miaoli\" with KOL and KOC content."
+category: International marketing communication strategy course group plan
+status: Proposal
 tools: [English-language in-depth interviews, Focus groups]
 summary: "Designed for South Korean Gen Z, with Miaoli as the marketing destination, the plan completed interviews, ideation, strategy design, and final proposal refinement in an international, English-language setting, built around \"8 Hours in Miaoli\" with KOL and KOC content."
 featured: false

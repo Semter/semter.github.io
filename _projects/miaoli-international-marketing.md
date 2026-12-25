@@ -3,9 +3,9 @@ layout: single
 title: 苗栗國際整合行銷傳播企劃
 heading: 苗栗國際整合行銷傳播企劃
 subtitle: 針對韓國 Z 世代，以「8 Hours in Miaoli」行銷苗栗
-description: 國際行銷傳播策略課程小組企劃：針對韓國 Z 世代、以苗栗為行銷標的，在國際、以英語進行的情境中完成英語訪談與焦點團體研究、發想、策略設計與最終提案完善，規劃以「8 Hours in Miaoli」為主軸、結合 KOL 與 KOC 內容的策略。提案企劃（未實際執行）。
-category: 國際行銷傳播策略課程小組企劃（未實際執行）
-status: 提案企劃（未實際執行）
+description: 國際行銷傳播策略課程小組企劃：針對韓國 Z 世代、以苗栗為行銷標的，在國際、以英語進行的情境中完成英語訪談與焦點團體研究、發想、策略設計與最終提案完善，規劃以「8 Hours in Miaoli」為主軸、結合 KOL 與 KOC 內容的策略。
+category: 國際行銷傳播策略課程小組提案
+status: 提案企劃
 tools:
 - 英語深度訪談
 - 焦點團體

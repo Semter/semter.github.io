@@ -3,10 +3,10 @@ layout: single
 title: Gogoro Luna Public Relations Proposal
 heading: Gogoro Luna Public Relations Proposal
 subtitle: "If it feels like hard work to ride, that scooter simply is not right for you"
-description: "A marketing public relations course group proposal based on in-depth interviews with university students. It defines the target audience's perception gap around riding feeling like hard work, proposes the main message and the three pillars of the Message House, and plans a two-wave communications strategy addressing the attribution problem around scooter fit. Proposal only; not implemented."
+description: "A marketing public relations course group proposal based on in-depth interviews with university students. It defines the target audience's perception gap around riding feeling like hard work, proposes the main message and the three pillars of the Message House, and plans a two-wave communications strategy addressing the attribution problem around scooter fit."
 semester: Senior year, fall semester (December 2026)
-category: Marketing public relations course group proposal (proposal only; not implemented)
-status: Proposal only; not implemented
+category: Marketing public relations course group proposal
+status: Proposal
 tools: [In-depth interviews with university students]
 summary: Based on in-depth interviews with university students, the proposal defines the target audience's perception gap around riding feeling like hard work, proposes the main message and the three pillars of the Message House, and plans a two-wave communications strategy.
 featured: false

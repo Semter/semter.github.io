@@ -33,8 +33,6 @@ author_profile: true
 <section class="cv-section" markdown="1">
 ## 專案經歷
 
-<p class="cv-note">註：標示為「提案」者皆為課程或校園競賽企劃，未實際執行。</p>
-
 <h3 class="cv-subgroup">數據與統計分析</h3>
 
 <div class="cv-entry">

@@ -3,9 +3,9 @@ layout: single
 title: "Consumer Behavior Study: High-Priced Pet Equipment Rental Service"
 heading: "Consumer Behavior Study: High-Priced Pet Equipment Rental Service"
 subtitle: "Target Market: Pet Economy · Consumer Behavior Course Group Research Proposal"
-description: "A group research proposal for a university course, starting from the problem that high-priced pet equipment may sit unused after purchase, using online sources and in-depth interviews to organize pet owners' needs and concerns, and proposing a clean, hygienic, and guaranteed rental and rent-to-own service. Course research proposal; not implemented."
-category: Consumer behavior course research proposal (not implemented)
-status: Course research proposal; not implemented
+description: "A group research proposal for a university course, starting from the problem that high-priced pet equipment may sit unused after purchase, using online sources and in-depth interviews to organize pet owners' needs and concerns, and proposing a clean, hygienic, and guaranteed rental and rent-to-own service."
+category: Consumer behavior course research proposal
+status: Course Research Proposal
 summary: "Starting from the problem that high-priced pet equipment may sit unused after purchase, the study uses online sources and in-depth interviews to organize pet owners' needs and concerns, and proposes a rental and rent-to-own service."
 featured: false
 order: 8

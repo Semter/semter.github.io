@@ -3,10 +3,10 @@ layout: single
 title: Gogoro Luna 公關企劃
 heading: Gogoro Luna 公關企劃
 subtitle: 騎起來費力，代表這台車根本不適合妳
-description: 行銷公關課程小組提案：以大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略，處理車款適配與騎乘費力的歸因問題。提案企劃（未實際執行）。
+description: 行銷公關課程小組提案：以大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略，處理車款適配與騎乘費力的歸因問題。
 semester: 大四上（2026 年 12 月）
-category: 行銷公關課程小組提案企劃（未實際執行）
-status: 提案企劃（未實際執行）
+category: 行銷公關課程小組提案企劃
+status: 提案企劃
 tools:
 - 大學生深度訪談
 summary: 以大學生深度訪談為基礎，定義目標族群對騎乘費力的認知落差，提出主訊息與 Message House 三支柱，並規劃兩波傳播策略。

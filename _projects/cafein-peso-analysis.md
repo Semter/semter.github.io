@@ -3,10 +3,10 @@ layout: single
 title: CAFE!N My Rhythm 品牌認知與數位行銷企劃
 heading: CAFE!N My Rhythm 品牌認知與數位行銷企劃
 subtitle: 從認得標誌，到說得出品牌特色
-description: CAFE!N 課程小組提案：從訪談洞察界定消費者認得標誌卻說不出產品特色的認知斷層，設定目標族群，設計串連生活情境測驗、品牌歌曲共創與快閃活動的消費者旅程。提案企劃（未實際執行）。
+description: CAFE!N 課程小組提案：從訪談洞察界定消費者認得標誌卻說不出產品特色的認知斷層，設定目標族群，設計串連生活情境測驗、品牌歌曲共創與快閃活動的消費者旅程。
 semester: 大四上（2026 年 12 月）
-category: 課程小組提案企劃（未實際執行）
-status: 提案企劃（未實際執行）
+category: 課程小組提案企劃
+status: 提案企劃
 tools:
 - 訪談洞察
 - 消費者旅程設計

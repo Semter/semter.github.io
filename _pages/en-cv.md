@@ -33,8 +33,6 @@ excerpt: "Education, relevant coursework, projects, experience and activities, s
 <section class="cv-section" markdown="1">
 ## Projects
 
-<p class="cv-note">Note: Entries labeled "Proposal" are coursework or competition proposals and were not implemented.</p>
-
 <h3 class="cv-subgroup">Data &amp; Statistical Analysis</h3>
 
 <div class="cv-entry">

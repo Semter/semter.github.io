@@ -3,10 +3,10 @@ layout: single
 title: 虎牌啤酒廣告企劃
 heading: 虎牌啤酒廣告企劃
 subtitle: 集結成團，無處不街頭
-description: 廣告策略與企劃課程小組提案：針對虎牌啤酒 Be Like Tiger 3X3 街頭籃球賽事，從品牌需求、市場調研與 TA 定調出發，提出核心訊息「集結成團，無處不街頭」與兩波導流設計。提案企劃（未實際執行）。
+description: 廣告策略與企劃課程小組提案：針對虎牌啤酒 Be Like Tiger 3X3 街頭籃球賽事，從品牌需求、市場調研與 TA 定調出發，提出核心訊息「集結成團，無處不街頭」與兩波導流設計。
 semester: 大三
-category: 廣告策略與企劃課程小組提案企劃（未實際執行）
-status: 提案企劃（未實際執行）
+category: 廣告策略與企劃課程小組提案企劃
+status: 提案企劃
 role: 消費者調查整理
 tools:
 - 深訪

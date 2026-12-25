@@ -3,10 +3,10 @@ layout: single
 title: Tiger Beer Advertising Proposal
 heading: Tiger Beer Advertising Proposal
 subtitle: "Form a crew, and the street is everywhere"
-description: "A group proposal for the Advertising Strategy and Planning course on Tiger Beer's Be Like Tiger 3X3 street basketball event, moving from the brand brief, market research, and target audience definition to the core message 'Form a crew, and the street is everywhere' and a two-wave funnel design. Proposal only; not implemented."
+description: "A group proposal for the Advertising Strategy and Planning course on Tiger Beer's Be Like Tiger 3X3 street basketball event, moving from the brand brief, market research, and target audience definition to the core message 'Form a crew, and the street is everywhere' and a two-wave funnel design."
 semester: Junior year
-category: Advertising strategy and planning course group proposal (proposal only; not implemented)
-status: Proposal only; not implemented
+category: Advertising strategy and planning course group proposal
+status: Proposal
 role: Consumer research organization
 tools: [In-depth interviews, EICP]
 summary: "For Tiger Beer's Be Like Tiger 3X3 street basketball event, the proposal moves from the brand brief, market research, and target audience definition to the core message 'Form a crew, and the street is everywhere' and a two-wave funnel design."
