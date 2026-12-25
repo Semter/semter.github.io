@@ -52,9 +52,9 @@ author_profile: true
     <p class="project-compact-card__summary">以 OpView 比較新聞與社群平台的聲量分布與變化趨勢；個人僅負責媒體渠道分析一小部分。</p>
   </li>
   <li class="project-compact-card">
-    <h3 class="project-compact-card__title"><a href="{{ '/projects/pet-equipment-rental-research/' | relative_url }}">寵兒經濟：寵物高單價器材租賃服務</a></h3>
+    <h3 class="project-compact-card__title"><a href="{{ '/projects/pet-equipment-rental-research/' | relative_url }}">消費者行為研究：寵物高單價器材租賃服務</a></h3>
     <p class="project-card__meta"><span class="project-pill">課程研究提案（未實際執行）</span></p>
-    <p class="project-compact-card__summary">以網路資料與深度訪談探討高單價寵物器材的閒置風險，提出租賃與租轉買服務構想。</p>
+    <p class="project-compact-card__summary">以寵兒經濟市場為研究範圍，用網路資料與深度訪談探討高單價寵物器材的閒置風險，提出租賃與租轉買服務構想。</p>
   </li>
 </ul>
 

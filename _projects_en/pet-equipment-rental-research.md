@@ -1,10 +1,10 @@
 ---
 layout: single
-title: "Pet Economy: High-Priced Pet Equipment Rental Service"
-heading: "Pet Economy: High-Priced Pet Equipment Rental Service"
-subtitle: Consumer behavior and market research
+title: "Consumer Behavior Study: High-Priced Pet Equipment Rental Service"
+heading: "Consumer Behavior Study: High-Priced Pet Equipment Rental Service"
+subtitle: "Target Market: Pet Economy · Consumer Behavior Course Group Research Proposal"
 description: "A group research proposal for a university course, starting from the problem that high-priced pet equipment may sit unused after purchase, using online sources and in-depth interviews to organize pet owners' needs and concerns, and proposing a clean, hygienic, and guaranteed rental and rent-to-own service. Course research proposal; not implemented."
-category: Course group research proposal (not implemented)
+category: Consumer behavior course research proposal (not implemented)
 status: Course research proposal; not implemented
 summary: "Starting from the problem that high-priced pet equipment may sit unused after purchase, the study uses online sources and in-depth interviews to organize pet owners' needs and concerns, and proposes a rental and rent-to-own service."
 featured: false
@@ -19,7 +19,7 @@ excerpt: "Starting from the problem that high-priced pet equipment may sit unuse
 
 ## Research Overview
 
-1. **Research topic and pain point**: The topic is "Pet Economy: High-Priced Pet Equipment Rental Service." Pet equipment is expensive, yet a pet may not take to it after purchase, so the cost is high and the item ends up unused.
+1. **Research topic and pain point**: The study looks at the pet economy market, with the topic "High-Priced Pet Equipment Rental Service." Pet equipment is expensive, yet a pet may not take to it after purchase, so the cost is high and the item ends up unused.
 2. **Research design**: Online sources were used to collect similar pet equipment rental platforms and user experiences, and in-depth interviews with pet owners explored willingness to use a rental service for high-priced pet equipment, along with concerns and needs.
 3. **Consumer behavior insight**: The core insight is "I don't have much money, but I want the best for my pet." Owners worry that expensive items will not match their pet's preferences and will sit unused; they also care about cleanliness and hygiene and have reservations about second-hand items.
 4. **Service solution**: The proposal offers a clean, hygienic, and guaranteed rental and sales service for high-priced pet equipment, using rental to lower the cost of trying an item and rent-to-own so owners can buy after confirming their pet likes it.

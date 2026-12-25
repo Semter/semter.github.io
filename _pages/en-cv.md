@@ -64,8 +64,8 @@ excerpt: "Education, relevant coursework, projects, experience and activities, s
   <p>Responsible only for a small part of the media channel analysis; used OpView to compare volume distribution and trends across news and social media platforms.</p>
 </div>
 <div class="cv-entry">
-  <h3><a href="{{ '/en/projects/pet-equipment-rental-research/' | relative_url }}">Pet Equipment Rental Service Consumer Behavior Study</a> | Course group research proposal (not implemented)</h3>
-  <p>Used online sources and in-depth interviews to examine the risk of high-priced pet equipment sitting unused, organized consumer behavior insights, and proposed a rental and rent-to-own service.</p>
+  <h3><a href="{{ '/en/projects/pet-equipment-rental-research/' | relative_url }}">Consumer Behavior Study: High-Priced Pet Equipment Rental Service</a> | Consumer behavior course research proposal (not implemented)</h3>
+  <p>Studying the pet economy market, this proposal used online sources and in-depth interviews to examine the risk of high-priced pet equipment sitting unused, organized consumer behavior insights, and proposed a rental and rent-to-own service.</p>
 </div>
 </section>
 

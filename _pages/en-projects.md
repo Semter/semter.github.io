@@ -52,9 +52,9 @@ excerpt: "Course and competition projects by Si-Chen Lu, organized into data and
     <p class="project-compact-card__summary">Used OpView to compare volume distribution and trends across news and social platforms; responsible only for a small part of the media channel analysis.</p>
   </li>
   <li class="project-compact-card">
-    <h3 class="project-compact-card__title"><a href="{{ '/en/projects/pet-equipment-rental-research/' | relative_url }}">Pet Economy: High-Priced Pet Equipment Rental Service</a></h3>
+    <h3 class="project-compact-card__title"><a href="{{ '/en/projects/pet-equipment-rental-research/' | relative_url }}">Consumer Behavior Study: High-Priced Pet Equipment Rental Service</a></h3>
     <p class="project-card__meta"><span class="project-pill">Course research proposal; not implemented</span></p>
-    <p class="project-compact-card__summary">Used online sources and in-depth interviews to examine the risk of high-priced pet equipment sitting unused, and proposed a rental and rent-to-own service.</p>
+    <p class="project-compact-card__summary">Studying the pet economy market, this proposal used online sources and in-depth interviews to examine the risk of high-priced pet equipment sitting unused, and proposed a rental and rent-to-own service.</p>
   </li>
 </ul>
 
