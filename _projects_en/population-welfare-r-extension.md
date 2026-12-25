@@ -24,24 +24,31 @@ author_profile: true
 excerpt: "Using public DGBAS data for 22 counties and cities, 2011–2021, this independent R extension of a class study checks measurement, high-leverage counties, and shared time trends in the national series."
 ---
 
-## Motivation and Data Scope
+## Key Conclusions
 
-The original course report did not define its "welfare expenditure share." This project returns to public data from the DGBAS county and city indicator query system for 2011–2021 and independently reconstructs and extends that study in R. The emphasis is on stating the measurement clearly, then checking model diagnostics and the limits of inference. The data cover Taiwan's 22 counties and cities and the national total across 2011–2021, for 10 indicators. The two outcomes are:
+- **The municipality gap did not keep widening**: in 2011, municipalities' social-welfare expenditure share (Y1289) was 9.43 percentage points above non-municipalities (Holm p < .001), but the gap narrowed in 2016 and 2021 and was not significant after adjustment; per-capita spending (Y843) showed no significant difference in any of the three years.
+- **The cross-sectional regression is highly sensitive to extreme counties**: the 2021 Y843 cross-sectional model has an adjusted R² of 0.623, but Lienchiang County's leverage reaches 0.83–0.87; excluding Taipei City and Lienchiang County drops the adjusted R² to 0.085.
+- **Most associations disappear after county and year fixed effects**: with two-way fixed effects and county-clustered standard errors, only Y1289 is significantly and negatively associated with the share aged 65 and over (coefficient −1.57, p = .009); no Y843 variable is significant.
+- **Apparent significance in the 11-year national series comes from shared time trends**: level-regression residuals show strong positive autocorrelation (DW = 0.41–0.50); after first differencing and controlling for a linear time trend, all 6 specifications are non-significant (p = .585–.963).
 
-- **Y1289**: social-welfare expenditure as a share of total expenditure (%), the budget share devoted to social welfare.
+## Motivation & Data Scope
+
+The original course report did not define its "welfare expenditure share." This project returns to public DGBAS county and city indicator data for 2011–2021 (Taiwan's 22 counties and cities plus the national total) and independently reconstructs and extends that study in R, stating the measurement first and then checking diagnostics and the limits of inference. The two outcomes are:
+
+- **Y1289**: social-welfare expenditure as a share of total expenditure (%).
 - **Y843**: net social-welfare expenditure per capita (NTD per person), **nominal, not CPI-deflated**.
 
-This is an **independent, reproducible R extension** built from official DGBAS public data. It is **not** a reproduction of the original three-person JASP course report, and it does not claim that its values match the course results. See the original course study, [Population Structure and Social Welfare Expenditure]({{ '/en/projects/population-welfare-expenditure/' | relative_url }}), and the full code and report on [GitHub](https://github.com/Semter/taiwan-welfare-r-analysis).
+This is an **independent, reproducible R extension**, **not** a reproduction of the original three-person JASP course report. See the original course study, [Population Structure and Social Welfare Expenditure]({{ '/en/projects/population-welfare-expenditure/' | relative_url }}), and the full code and report on [GitHub](https://github.com/Semter/taiwan-welfare-r-analysis).
 
-## Four Core Analyses and Diagnostic Findings
+## Core Analyses & Figures
 
 ### 1. Municipalities vs. Non-Municipalities (2011, 2016, 2021)
 
-**Question:** Do municipalities and non-municipalities differ on the social-welfare expenditure indicators, and does any gap persist over the 11 years?
+**Question:** Do the two groups differ on the social-welfare indicators, and does any gap persist?
 
-**Method and diagnostics:** Welch t-tests for 2011, 2016, and 2021, with 95% confidence intervals and Holm adjustment across years. Municipality status follows the historical definition: 5 municipalities in 2011–2014, and 6 after Taoyuan's upgrade in 2015. A sensitivity check treats Taoyuan as a municipality in 2011.
+**Method:** Welch t-tests with 95% confidence intervals for each year, with Holm adjustment across years; municipality status follows the historical definition, so Taoyuan counts only after its 2015 upgrade.
 
-**Finding:** In 2011, municipalities' Y1289 averaged **9.43 percentage points** above non-municipalities (95% CI [6.13, 12.72], Holm p < .001). By 2016 and 2021 the gap had narrowed to +2.01 and +2.49 percentage points, and the Holm-adjusted p-value was .107 in both years, not below .05. For Y843, the 95% confidence intervals for the group difference included 0 in all three years (p = .185, .778, .418).
+**Finding:** The 2011 Y1289 group difference has a 95% CI of [6.13, 12.72]; by 2016 and 2021 the gap had shrunk to +2.01 and +2.49 percentage points (Holm p = .107 in both years). For Y843, the difference's confidence interval included 0 in all three years (p = .185, .778, .418).
 
 <figure>
   <img src="{{ '/images/projects/population-welfare-r-extension/fig01_county_distribution_outliers.png' | relative_url }}" alt="Box plots: distributions of Y1289, social-welfare expenditure as a share of total expenditure, and Y843, net social-welfare expenditure per capita, for municipalities and non-municipalities in 2011, 2016, and 2021. Municipalities' Y1289 is clearly higher in 2011; Lienchiang County is a high outlier on Y843; Taoyuan City is labeled in the non-municipality group in 2011." width="3300" height="2160" loading="lazy">
@@ -52,9 +59,9 @@ This is an **independent, reproducible R extension** built from official DGBAS p
 
 **Question:** Can county population structure explain differences in social-welfare expenditure across counties?
 
-**Method and diagnostics:** Cross-sectional multiple regression on the 22 counties and cities, using the age share 15–64 as the compositional reference and checking VIF, with HC3 robust standard errors. Leverage and Cook's distance were then examined, with sensitivity checks excluding influential points and excluding offshore counties.
+**Method:** Cross-sectional multiple regression (HC3 robust standard errors), checking VIF, leverage, and Cook's distance, with sensitivity checks excluding influential points and offshore counties.
 
-**Finding:** The 2021 Y843 main model looks reasonably strong at first glance, with an adjusted R² of 0.623. Diagnostics show that Lienchiang County has extreme leverage: hᵢᵢ = 0.870 (2011), 0.827 (2016), and 0.855 (2021), that is, 0.83–0.87. Excluding Taipei City and Lienchiang County reduces the adjusted R² of the 2021 Y843 model from **0.623 to 0.085**. With only 22 counties, a cross-sectional regression can be driven by a few extreme jurisdictions.
+**Finding:** Lienchiang County's leverage is hᵢᵢ = 0.870 (2011), 0.827 (2016), and 0.855 (2021). The apparently solid fit nearly disappears once Taipei City and Lienchiang County are removed, showing that a few extreme jurisdictions can drive the cross-sectional result.
 
 <figure>
   <img src="{{ '/images/projects/population-welfare-r-extension/fig02_eleven_year_trends.png' | relative_url }}" alt="Line charts: 2011–2021 trajectories of Y1289, Y843, and the population share aged 65 and over for the 22 counties and cities and the national total, with municipality, non-municipality, and county means. The share aged 65 and over rises in every county and city." width="3600" height="1680" loading="lazy">
@@ -63,16 +70,16 @@ This is an **independent, reproducible R extension** built from official DGBAS p
 
 ### 3. Panel Data: Two-Way Fixed Effects (22 Counties × 11 Years)
 
-**Question:** After controlling both for differences between counties that do not change over time and for shocks common to all counties in a given year, is population structure still associated with social-welfare expenditure?
+**Question:** After removing county differences that do not change over time and shocks common to all counties in a given year, is population structure still associated with social-welfare expenditure?
 
-**Method and diagnostics:** Two-way fixed-effects models on the panel of 22 counties × 11 years, with county-clustered robust standard errors (Arellano HC1). For inference clustered by county, p-values and 95% confidence intervals use t(G − 1), that is, t(21). Municipality status changed during the study period only through Taoyuan's upgrade in 2015, so it is not included in this model.
+**Method:** Two-way fixed-effects models with county-clustered robust standard errors (Arellano HC1), with inference based on t(G − 1).
 
 ```r
 vc_cl <- plm::vcovHC(fe, type = "HC1", cluster = "group")
 G <- length(unique(panel$place)); dfree <- G - 1   # p-values and 95% CIs use t(G - 1)
 ```
 
-**Finding:** Only Y1289 shows a significant negative association with the share aged 65 and over: coefficient −1.57 (−1.566), county-clustered SE 0.544, t(21), p = .009, 95% CI [−2.70, −0.43]. No coefficient in the Y843 main model reached .05 with county-clustered standard errors.
+**Finding:** The only significant association has a county-clustered SE of 0.544 and a 95% CI of [−2.70, −0.43]; no other coefficient reached .05 with clustered standard errors.
 
 <figure>
   <img src="{{ '/images/projects/population-welfare-r-extension/fig05_model_sensitivity_forest.png' | relative_url }}" alt="Forest plot: coefficients and 95% confidence intervals for population-structure variables on Y1289 and Y843, comparing 2021 cross-sectional OLS (HC3), exclusion of influential points, exclusion of three offshore counties, and 2011–2021 two-way fixed effects (county-clustered SE, t(21)). Only the two-way fixed-effects coefficient on the share aged 65 and over for Y1289 is a filled point (p &lt; .05)." width="3600" height="2100" loading="lazy">
@@ -81,9 +88,9 @@ G <- length(unique(panel$place)); dfree <- G - 1   # p-values and 95% CIs use t(
 
 ### 4. Spurious-Regression Check on the 11-Year National Series
 
-**Question:** If the 11-year national series is regressed directly, is an apparently significant association real, or is it produced by a shared time pattern?
+**Question:** When the national series is regressed directly, is an apparently significant association real, or produced by a shared time pattern?
 
-**Method and diagnostics:** Residuals from the level OLS were checked with the Durbin–Watson statistic, the Breusch–Godfrey test, and the ACF. Specifications adding a linear trend, using first differences, and using first differences plus a linear time trend were then compared.
+**Method:** Level-regression residuals were checked with the Durbin–Watson statistic, the Breusch–Godfrey test, and the ACF, then compared with specifications adding a linear trend, using first differences, and using first differences plus a linear time trend.
 
 ```r
 m_d <- lm(dy ~ dx, data = dfd)
@@ -92,15 +99,17 @@ m_d <- lm(dy ~ dx, data = dfd)
 m_e <- lm(dy ~ dx + t, data = dfd)
 ```
 
-**Finding:** Level-regression residuals show strong positive autocorrelation: DW = 0.41–0.50, and residual ACF(1) ≈ 0.58–0.60. Results that appeared significant after adding a linear trend or first-differencing all disappeared once a linear time trend was added to the differenced model: across 6 specifications, p = .585–.963, and none was below .05. The apparent association reflects shared nonlinear time patterns.
+**Finding:** Level residuals have ACF(1) ≈ 0.58–0.60. Results that still looked significant after adding a linear trend or first-differencing alone all disappeared once the differenced model also controlled for a linear time trend, indicating that the apparent association reflects shared nonlinear time patterns.
 
 <figure>
   <img src="{{ '/images/projects/population-welfare-r-extension/fig04_national_ts_spurious_check.png' | relative_url }}" alt="National 11-year series check: in levels, the share aged 65 and over rises steadily while both welfare indicators fall and then rise in a U shape; after first differencing, the series still rise over time; lag-1 residual autocorrelation from simple OLS on the share aged 65 and over is near 0.6, with DW = 0.48 (p &lt; .001) for Y1289 and DW = 0.43 (p &lt; .001) for Y843." width="3300" height="2460" loading="lazy">
   <figcaption class="meta">Figure 4 | National 11-year series: shared trends and residual autocorrelation. Figure labels are in Chinese.</figcaption>
 </figure>
 
-## Scope and Limitations
+## Scope & Limitations
 
-All findings are exploratory ecological (county-level) associations. They cannot be generalized to individuals or interpreted as causal or policy effects, and this project does not reproduce the original JASP course report. Y843 is in nominal NTD and is not CPI-deflated. The cross-sectional analysis covers Taiwan's 22 counties and cities and is sensitive to a few high-leverage counties. The panel uses county-level clusters, and cross-sectional dependence cannot be ruled out. The national series covers 2011–2021.
+- All findings are exploratory ecological (county-level) associations; they cannot be generalized to individuals or read as causal or policy effects.
+- Y843 is in nominal NTD and is not CPI-deflated.
+- Cross-sectional results are sensitive to a few high-leverage counties, and county-clustered inference cannot rule out cross-sectional dependence.
 
 <p><a href="https://github.com/Semter/taiwan-welfare-r-analysis">Full reproducible code and report on GitHub</a> · <a href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">Original course study: Population Structure and Social Welfare Expenditure</a></p>
