@@ -128,10 +128,4 @@ m_e <- lm(dy ~ dx + t, data = dfd)
   <figcaption class="meta">Figure 4 | National 11-year series: shared trends and residual autocorrelation.</figcaption>
 </figure>
 
-## What This Analysis Can and Cannot Say
-
-- All of these results are exploratory relationships at the county level. They cannot be applied directly to individuals, and they cannot be read as cause and effect or as policy effects.
-- Y843 is in nominal NTD and is not adjusted for inflation with the CPI.
-- Single-year results are easily affected by a few unusual counties, and county-clustered standard errors cannot rule out counties influencing each other within the same year.
-
 <p><a href="https://github.com/Semter/taiwan-welfare-r-analysis">Full code and report on GitHub</a> · <a href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">Original course study: Population Structure and Social Welfare Expenditure</a></p>

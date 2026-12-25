@@ -127,10 +127,4 @@ m_e <- lm(dy ~ dx + t, data = dfd)
   <figcaption class="meta">圖 4｜全國總計 11 年序列：共同趨勢與殘差自我相關。</figcaption>
 </figure>
 
-## 這份分析能說到哪裡
-
-- 這些結果都是縣市層級的探索性關聯，不能直接套到個人身上，也不能當成因果或政策效果。
-- Y843 是名目金額，沒有用 CPI 調整物價。
-- 只看一年的結果容易被少數特別的縣市影響；用縣市群聚標準誤，也沒辦法排除同一年各縣市之間互相影響的情況。
-
 <p><a href="https://github.com/Semter/taiwan-welfare-r-analysis">GitHub 完整程式碼與報告</a> · <a href="{{ '/projects/population-welfare-expenditure/' | relative_url }}">原課堂研究：人口結構與社會福利支出研究</a></p>
