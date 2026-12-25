@@ -42,8 +42,3 @@ excerpt: "Starting from the problem that high-priced pet equipment may sit unuse
 - The service concept is named "PetCycle" (伍桐租), positioned as an extension of a pet equipment specialty brand. Rental lets owners use high-priced items at lower cost, and disinfection plus compliance certification are planned to address hygiene concerns.
 - Rent-to-own lets owners buy the item they are renting, with a price discount based on the rental period. Compared with general e-commerce sites and premium pet equipment brands that sell items outright, the concept combines a lower barrier to use with more assured product quality.
 - The promotional message uses the rational appeal "Try before you buy, so love doesn't sit unused" (試過再買，愛不閒置), reflecting the idea that buying the wrong item hurts more than not buying, and plans Instagram and Facebook short videos with real user experiences to communicate at the problem recognition, information search, and purchase decision stages.
-
-## Scope & Note
-
-- Course research proposal; not implemented. The service details, pricing, and promotion plans are concepts, and no outcomes have been verified.
-- The in-depth interviews are qualitative exploration, and the findings should not be generalized to all pet owners.

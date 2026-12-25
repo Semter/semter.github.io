@@ -45,9 +45,3 @@ Young people aged 18–22 who love basketball play mainly to socialize and for a
 1. **Wave 1: Online reach and interaction**: The Uncage Your Tiger short videos, the "Fearless Teammates" AR filter, and the *City Signal* clue-based treasure hunt build identification with street basketball culture and generate buzz.
 2. **Wave 2: Offline experience and registration**: The traffic and willingness to participate built in Wave 1 lead to offline experiences such as the "Tiger Tank Raid" and the "Tiger Territory Battle," and then to registration for "Be Like Tiger 3X3."
 {: .project-steps}
-
-## Scope & Note
-
-- Proposal only; not implemented. The budget, schedule, and estimated benefits in the original presentation were planning estimates and are not included here.
-- The interviews were qualitative, so the results should not be generalized to all young consumers.
-- Drinking is prohibited under the age of 18.

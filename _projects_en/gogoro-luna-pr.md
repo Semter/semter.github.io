@@ -50,9 +50,3 @@ Three Message House pillars:
 1. **Wave 1: Issue framing (perception shift)**: Unbranded mock news and Threads/Dcard threads shift the attribution from "not strong enough" to "a scooter that does not fit raises safety concerns."
 2. **Wave 2: Action (test rides and purchase)**: Same-height KOC tests, a subsidy calculation guide, and a campus test-ride day with friends encourage actual test rides and put Luna on the shortlist.
 {: .project-steps}
-
-## Scope & Note
-
-- Proposal only; not implemented, and not an official brand plan. There is no data on reach, test rides, or sales.
-- The mock news was a classroom mock-up and was not actually published.
-- The interviews are qualitative, so the conclusions are limited to the target audience set by the proposal and are not generalized to all women or all university students.

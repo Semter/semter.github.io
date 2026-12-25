@@ -45,9 +45,3 @@ excerpt: "Interview insights defined an awareness gap in which consumers recogni
 3. **Convergence**: A pop-up event premieres the co-created song, with a personality coffee tasting booth and on-site voting.
 4. **Return**: Cup sleeves and table cards, LINE push messages, and UGC sharing bring participants back to stores and LINE membership.
 {: .project-steps}
-
-## Scope & Note
-
-- Proposal only; not implemented. Participation, redemptions, and changes in awareness were not verified.
-- A university course proposal that took CAFE!N as its subject; there was no collaboration with the brand and no authorization or endorsement from it.
-- The interview findings are qualitative exploration and should not be generalized to all consumers.

@@ -51,8 +51,3 @@ The focus group research also found that South Korean Gen Z trusts peer content 
 3. **Website**: KOL and KOC content leads to a website with a community archive, a travel personality test, a Miaoli Passport (attractions, routes, and transportation guidance), and a shareable roll, guiding users from discovering Miaoli to creating their own Miaoli experience and sharing it on Instagram and Naver Blog.
 4. **Add-on conversion**: Connections with Klook and KKday make Miaoli an add-on option within Taiwan trips.
 {: .project-steps}
-
-## Scope & Note
-
-- Proposal only; not implemented. The expected outcomes and KPIs in the original presentation were planning estimates and are not included here.
-- The interviews and focus groups were qualitative, so the results should not be generalized to all of South Korean Gen Z.

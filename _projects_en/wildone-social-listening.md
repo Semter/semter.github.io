@@ -36,8 +36,3 @@ The media channel analysis focused on avoiding misreadings of volume, guided by 
 - **Influencer collaborations**: Changes in engagement during a collaboration are not attributed directly to the collaboration itself.
 - **Duplicated news syndication**: The same content published multiple times affects how volume is interpreted and does not mean more independent discussion.
 {: .project-steps}
-
-## Scope & Note
-
-- A group project for a social big data analysis competition; individual results are limited to a small part of the media channel analysis.
-- The source data, analysis period, platform list, and metric definitions have not yet been added, so this page does not list volume figures, rankings, trend directions, or communication recommendations.

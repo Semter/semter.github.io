@@ -49,8 +49,3 @@ excerpt: "Based on the brief from the Good Neighbor Pharmacy Alliance, audience 
 4. **Wave 3: Asking**: "I will go ask at the pharmacy," encouraging people to visit a pharmacy and ask about long-term-care services.
 5. **Channel mix**: Based on media habits, Facebook handles reach, YouTube handles explanation, and LINE handles sharing and consultation follow-up.
 {: .project-steps}
-
-## Scope & Note
-
-- Proposal only; not implemented. The schedule, budget, and expected benefits in the proposal document were planning estimates and are not included here.
-- The in-depth interviews were qualitative, so the findings are not generalized to the population.
