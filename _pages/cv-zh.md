@@ -11,7 +11,7 @@ translation_url: /en/cv/
 author_profile: true
 ---
 
-<p class="cv-download"><a href="{{ '/assets/files/Si-Chen-Lu-CV-zh.pdf' | relative_url }}" target="_blank" rel="noopener" download style="display:inline-block;padding:0.3em 0.9em;border:1px solid #2f7f93;border-radius:4px;color:#2f7f93;font-size:0.9em;text-decoration:none;">下載 PDF 履歷</a></p>
+<p class="cv-download"><a href="{{ '/assets/files/Si-Chen-Lu-CV-zh.pdf' | relative_url }}" target="_blank" rel="noopener" download>下載 PDF 履歷</a></p>
 
 <section class="cv-section" markdown="1">
 ## 學歷
@@ -33,41 +33,51 @@ author_profile: true
 <section class="cv-section" markdown="1">
 ## 專案經歷
 
+<p class="cv-note">註：標示為「提案」者皆為課程或校園競賽企劃，未實際執行。</p>
+
+<h3 class="cv-subgroup">數據與統計分析</h3>
+
 <div class="cv-entry">
-  <h3><a href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">人口結構與社會福利支出研究｜R 延伸分析</a></h3>
-  <p>以主計總處 2011–2021 年 22 縣市公開資料，用 R 獨立重建並延伸課堂研究，檢查資料口徑、模型診斷與推論邊界。<a href="https://github.com/Semter/taiwan-welfare-r-analysis">GitHub 程式碼與報告</a></p>
+  <h4><a href="{{ '/projects/population-welfare-r-extension/' | relative_url }}">人口結構與社會福利支出研究｜R 延伸分析</a></h4>
+  <p>以主計總處 2011–2021 年 22 縣市公開資料，用 R 獨立重建並延伸課堂研究，比較兩種社福支出的算法，並檢查極端縣市與時間趨勢。<a href="https://github.com/Semter/taiwan-welfare-r-analysis">GitHub 程式碼與報告</a></p>
 </div>
 <div class="cv-entry">
-  <h3><a href="{{ '/projects/population-welfare-expenditure/' | relative_url }}">人口結構與社會福利支出研究</a>｜傳播統計課堂專題（小組作品）</h3>
+  <h4><a href="{{ '/projects/population-welfare-expenditure/' | relative_url }}">人口結構與社會福利支出研究</a>｜傳播統計課堂專題（小組作品）</h4>
   <p>以 JASP 進行 t 檢定、單因子 ANOVA 與簡單線性迴歸；負責報告統整，參與資料蒐集、整理、分析與撰寫。</p>
 </div>
+
+<h3 class="cv-subgroup">市場與受眾研究</h3>
+
 <div class="cv-entry">
-  <h3><a href="{{ '/projects/tiger-beer-advertising/' | relative_url }}">虎牌啤酒廣告企劃</a>｜廣告策略與企劃課程小組提案企劃（未實際執行）</h3>
-  <p>從品牌需求、市場調研與 TA 定調出發，提出核心訊息與兩波導流設計；負責消費者調查整理。</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/projects/good-neighbor-pharmacy-pr/' | relative_url }}">好鄰居藥業聯盟公關企劃</a>｜校園公關競賽小組提案企劃（未實際執行）</h3>
-  <p>以深訪、OpView 與 EICP 資料進行受眾研究，規劃藥局作為長照資訊入口的溝通策略；負責 EICP 資料整理。</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/projects/cafein-peso-analysis/' | relative_url }}">CAFE!N 品牌認知與數位行銷企劃</a>｜課程小組提案企劃（未實際執行）</h3>
-  <p>從訪談洞察界定品牌認知斷層，設定目標族群並設計消費者旅程與數位行銷企劃。</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/projects/gogoro-luna-pr/' | relative_url }}">Gogoro Luna 公關企劃</a>｜行銷公關課程小組提案企劃（未實際執行）</h3>
-  <p>以大學生深度訪談為基礎，定義騎乘認知落差，提出主訊息與 Message House，並規劃兩波傳播策略。</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/projects/miaoli-international-marketing/' | relative_url }}">苗栗國際整合行銷傳播企劃</a>｜國際行銷傳播策略課程小組企劃（未實際執行）</h3>
-  <p>針對韓國 Z 世代、以苗栗為行銷標的，在英語環境中完成訪談、發想、策略設計與最終提案完善。</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/projects/wildone-social-listening/' | relative_url }}">野灣野生動物保育協會輿情分析</a>｜社群大數據分析競賽（競賽小組）</h3>
+  <h4><a href="{{ '/projects/wildone-social-listening/' | relative_url }}">野灣野生動物保育協會輿情分析</a>｜社群大數據分析競賽（競賽小組）</h4>
   <p>僅負責媒體渠道分析一小部分；以 OpView 比較新聞與社群平台的聲量分布與變化趨勢。</p>
 </div>
 <div class="cv-entry">
-  <h3><a href="{{ '/projects/pet-equipment-rental-research/' | relative_url }}">消費者行為研究：寵物高單價器材租賃服務</a>｜消費者行為課程研究提案（未實際執行）</h3>
+  <h4><a href="{{ '/projects/pet-equipment-rental-research/' | relative_url }}">消費者行為研究：寵物高單價器材租賃服務</a>｜課程研究提案</h4>
   <p>以寵兒經濟市場為研究範圍，用網路資料與深度訪談探討高單價寵物器材的閒置風險，整理消費者行為洞察，並提出租賃與租轉買的服務構想。</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/projects/cafein-peso-analysis/' | relative_url }}">CAFE!N 品牌認知與數位行銷企劃</a>｜課程小組提案</h4>
+  <p>從訪談洞察界定品牌認知斷層，設定目標族群並設計消費者旅程與數位行銷企劃。</p>
+</div>
+
+<h3 class="cv-subgroup">品牌與公關企劃</h3>
+
+<div class="cv-entry">
+  <h4><a href="{{ '/projects/tiger-beer-advertising/' | relative_url }}">虎牌啤酒廣告企劃</a>｜廣告策略與企劃課程小組提案</h4>
+  <p>從品牌需求、市場調研與 TA 定調出發，提出核心訊息與兩波導流設計；負責消費者調查整理。</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/projects/miaoli-international-marketing/' | relative_url }}">苗栗國際整合行銷傳播企劃</a>｜國際行銷傳播策略課程小組提案</h4>
+  <p>針對韓國 Z 世代、以苗栗為行銷標的，在英語環境中完成訪談、發想、策略設計與最終提案完善。</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/projects/good-neighbor-pharmacy-pr/' | relative_url }}">好鄰居藥業聯盟公關企劃</a>｜校園公關競賽小組提案</h4>
+  <p>以深訪、OpView 與 EICP 資料進行受眾研究，規劃藥局作為長照資訊入口的溝通策略；負責 EICP 資料整理。</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/projects/gogoro-luna-pr/' | relative_url }}">Gogoro Luna 公關企劃</a>｜行銷公關課程小組提案</h4>
+  <p>以大學生深度訪談為基礎，定義騎乘認知落差，提出主訊息與 Message House，並規劃兩波傳播策略。</p>
 </div>
 </section>
 

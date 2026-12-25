@@ -11,7 +11,7 @@ author_profile: true
 excerpt: "Education, relevant coursework, projects, experience and activities, skills, and language test records of Si-Chen Lu."
 ---
 
-<p class="cv-download"><a href="{{ '/assets/files/Si-Chen-Lu-CV-en.pdf' | relative_url }}" target="_blank" rel="noopener" download style="display:inline-block;padding:0.3em 0.9em;border:1px solid #2f7f93;border-radius:4px;color:#2f7f93;font-size:0.9em;text-decoration:none;">Download PDF CV</a></p>
+<p class="cv-download"><a href="{{ '/assets/files/Si-Chen-Lu-CV-en.pdf' | relative_url }}" target="_blank" rel="noopener" download>Download PDF CV</a></p>
 
 <section class="cv-section" markdown="1">
 ## Education
@@ -33,41 +33,51 @@ excerpt: "Education, relevant coursework, projects, experience and activities, s
 <section class="cv-section" markdown="1">
 ## Projects
 
+<p class="cv-note">Note: Entries labeled "Proposal" are coursework or competition proposals and were not implemented.</p>
+
+<h3 class="cv-subgroup">Data &amp; Statistical Analysis</h3>
+
 <div class="cv-entry">
-  <h3><a href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Population Structure and Social Welfare Expenditure: R Extension</a></h3>
-  <p>Independently reconstructed and extended a class study in R using public DGBAS data for 22 counties and cities, 2011–2021, checking measurement, model diagnostics, and the limits of inference. <a href="https://github.com/Semter/taiwan-welfare-r-analysis">Code and report on GitHub</a></p>
+  <h4><a href="{{ '/en/projects/population-welfare-r-extension/' | relative_url }}">Population Structure and Social Welfare Expenditure: R Extension</a></h4>
+  <p>Using public DGBAS data for 22 counties and cities, 2011–2021, this independent R extension of a class study compares two ways of measuring spending and checks extreme counties and time trends. <a href="https://github.com/Semter/taiwan-welfare-r-analysis">Code and report on GitHub</a></p>
 </div>
 <div class="cv-entry">
-  <h3><a href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">Population Structure and Social Welfare Expenditure</a> | Communication statistics course project (group work)</h3>
+  <h4><a href="{{ '/en/projects/population-welfare-expenditure/' | relative_url }}">Population Structure and Social Welfare Expenditure</a> | Communication statistics course project (group work)</h4>
   <p>Used JASP for t-tests, one-way ANOVA, and simple linear regression; compiled the report and contributed to data collection, organization, analysis, and writing.</p>
 </div>
+
+<h3 class="cv-subgroup">Market &amp; Audience Research</h3>
+
 <div class="cv-entry">
-  <h3><a href="{{ '/en/projects/tiger-beer-advertising/' | relative_url }}">Tiger Beer Advertising Proposal</a> | Advertising strategy and planning course group proposal (proposal only; not implemented)</h3>
-  <p>Moved from the brand brief, market research, and target audience definition to the core message and a two-wave funnel design; responsible for organizing consumer research.</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/en/projects/good-neighbor-pharmacy-pr/' | relative_url }}">Good Neighbor Pharmacy Alliance Public Relations Proposal</a> | Campus public relations competition group proposal (proposal only; not implemented)</h3>
-  <p>Used in-depth interviews, OpView, and EICP data for audience research and planned a communication strategy positioning pharmacies as entry points for long-term care information; responsible for organizing EICP data.</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/en/projects/cafein-peso-analysis/' | relative_url }}">CAFE!N Brand Awareness and Digital Marketing Proposal</a> | Course group proposal (proposal only; not implemented)</h3>
-  <p>Defined the brand awareness gap from interview insights, set the target audience, and designed the consumer journey and digital marketing proposal.</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/en/projects/gogoro-luna-pr/' | relative_url }}">Gogoro Luna Public Relations Proposal</a> | Marketing public relations course group proposal (proposal only; not implemented)</h3>
-  <p>Based on in-depth interviews with university students, defined the riding perception gap, proposed the key message and Message House, and planned a two-wave communications strategy.</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/en/projects/miaoli-international-marketing/' | relative_url }}">International Integrated Marketing Communication Plan for Miaoli</a> | International marketing communication strategy course group plan (proposal only; not implemented)</h3>
-  <p>Designed for South Korean Gen Z, with Miaoli as the marketing destination, completing English-language interviews, ideation, strategy design, and final proposal refinement.</p>
-</div>
-<div class="cv-entry">
-  <h3><a href="{{ '/en/projects/wildone-social-listening/' | relative_url }}">WildOne Social Listening Analysis (Wildlife Conservation Association)</a> | Social big data analysis competition (competition team)</h3>
+  <h4><a href="{{ '/en/projects/wildone-social-listening/' | relative_url }}">WildOne Social Listening Analysis (Wildlife Conservation Association)</a> | Social big data analysis competition (competition team)</h4>
   <p>Responsible only for a small part of the media channel analysis; used OpView to compare volume distribution and trends across news and social media platforms.</p>
 </div>
 <div class="cv-entry">
-  <h3><a href="{{ '/en/projects/pet-equipment-rental-research/' | relative_url }}">Consumer Behavior Study: High-Priced Pet Equipment Rental Service</a> | Consumer behavior course research proposal (not implemented)</h3>
+  <h4><a href="{{ '/en/projects/pet-equipment-rental-research/' | relative_url }}">Consumer Behavior Study: High-Priced Pet Equipment Rental Service</a> | Course research proposal</h4>
   <p>Studying the pet economy market, this proposal used online sources and in-depth interviews to examine the risk of high-priced pet equipment sitting unused, organized consumer behavior insights, and proposed a rental and rent-to-own service.</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/en/projects/cafein-peso-analysis/' | relative_url }}">CAFE!N Brand Awareness and Digital Marketing Proposal</a> | Course group proposal</h4>
+  <p>Defined the brand awareness gap from interview insights, set the target audience, and designed the consumer journey and digital marketing proposal.</p>
+</div>
+
+<h3 class="cv-subgroup">Brand &amp; PR Proposals</h3>
+
+<div class="cv-entry">
+  <h4><a href="{{ '/en/projects/tiger-beer-advertising/' | relative_url }}">Tiger Beer Advertising Proposal</a> | Advertising strategy and planning course group proposal</h4>
+  <p>Moved from the brand brief, market research, and target audience definition to the core message and a two-wave funnel design; responsible for organizing consumer research.</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/en/projects/miaoli-international-marketing/' | relative_url }}">International Integrated Marketing Communication Plan for Miaoli</a> | International marketing communication strategy course group proposal</h4>
+  <p>Designed for South Korean Gen Z, with Miaoli as the marketing destination, completing English-language interviews, ideation, strategy design, and final proposal refinement.</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/en/projects/good-neighbor-pharmacy-pr/' | relative_url }}">Good Neighbor Pharmacy Alliance Public Relations Proposal</a> | Campus public relations competition group proposal</h4>
+  <p>Used in-depth interviews, OpView, and EICP data for audience research and planned a communication strategy positioning pharmacies as entry points for long-term care information; responsible for organizing EICP data.</p>
+</div>
+<div class="cv-entry">
+  <h4><a href="{{ '/en/projects/gogoro-luna-pr/' | relative_url }}">Gogoro Luna Public Relations Proposal</a> | Marketing public relations course group proposal</h4>
+  <p>Based on in-depth interviews with university students, defined the riding perception gap, proposed the key message and Message House, and planned a two-wave communications strategy.</p>
 </div>
 </section>
 

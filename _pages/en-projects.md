@@ -83,7 +83,7 @@ excerpt: "Course and competition projects by Si-Chen Lu, organized into data and
   </li>
 </ul>
 
-<p class="meta project-list-note">Select a title to see each project's overview, key content, and scope. Proposals that were not carried out are marked as proposals or research proposals.</p>
+<p class="meta project-list-note">Select a title to see each project's overview and key content. Proposals that were not carried out are marked as proposals or research proposals.</p>
 
 ## Current Focus & Upcoming Technical Work
 

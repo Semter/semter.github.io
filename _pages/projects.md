@@ -83,7 +83,7 @@ author_profile: true
   </li>
 </ul>
 
-<p class="meta project-list-note">點選標題可查看各專案的脈絡、關鍵內容與專案界線；未實際執行的企劃均標示為提案或研究提案。</p>
+<p class="meta project-list-note">點選標題可查看各專案的脈絡與關鍵內容；未實際執行的企劃均標示為提案或研究提案。</p>
 
 ## 近期研究與開發方向
 
