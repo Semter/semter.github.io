@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1320" viewBox="0 0 1000 1320" role="img" aria-label="核心訊息與兩波導流">
+<rect width="1000" height="1320" fill="#15005e"/>
+<text x="60" y="92" font-family="Noto Sans CJK TC, sans-serif" font-size="40" font-weight="700" fill="#b9b4d6" text-anchor="start">核心訊息</text>
+<text x="60" y="168" font-family="Noto Sans CJK TC, sans-serif" font-size="64" font-weight="700" fill="#ff6a00" text-anchor="start">集結成團，無處不街頭</text>
+<text x="60" y="222" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="400" fill="#ffffff" text-anchor="start">把「街頭」重新定義為一種態度，而非特定場地</text>
+<text x="60" y="270" font-family="Noto Sans CJK TC, sans-serif" font-size="30" font-weight="700" fill="#b9b4d6" text-anchor="start">調性：燥熱、熱血、一起</text>
+<line x1="60" y1="305" x2="940" y2="305" stroke="#7a6fd0" stroke-width="2"/>
+
+<rect x="60" y="340" width="880" height="330" rx="28" fill="#0c0038"/>
+<rect x="95" y="372" width="170" height="62" rx="31" fill="#6a2bff"/>
+<text x="180" y="416" font-family="Noto Sans CJK TC, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">第一波</text>
+<text x="295" y="418" font-family="Noto Sans CJK TC, sans-serif" font-size="42" font-weight="700" fill="#ffffff" text-anchor="start">線上擴散與互動</text>
+<rect x="100" y="478" width="14" height="14" rx="3" fill="#ff6a00"/>
+<text x="140" y="496" font-family="Noto Sans CJK TC, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="start">Uncage Your Tiger 短影音</text>
+<rect x="100" y="540" width="14" height="14" rx="3" fill="#ff6a00"/>
+<text x="140" y="558" font-family="Noto Sans CJK TC, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="start">「無所畏神隊友」AR 濾鏡</text>
+<rect x="100" y="602" width="14" height="14" rx="3" fill="#ff6a00"/>
+<text x="140" y="620" font-family="Noto Sans CJK TC, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="start">《City Signal》線索尋寶</text>
+
+<polygon points="470,690 530,690 530,724 556,724 500,770 444,724 470,724" fill="#ff6a00"/>
+<text x="580" y="742" font-family="Noto Sans CJK TC, sans-serif" font-size="30" font-weight="700" fill="#ffb27a" text-anchor="start">導流</text>
+
+<rect x="60" y="790" width="880" height="270" rx="28" fill="#0c0038"/>
+<rect x="95" y="822" width="170" height="62" rx="31" fill="#ff6a00"/>
+<text x="180" y="866" font-family="Noto Sans CJK TC, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">第二波</text>
+<text x="295" y="868" font-family="Noto Sans CJK TC, sans-serif" font-size="42" font-weight="700" fill="#ffffff" text-anchor="start">線下體驗與活動報名</text>
+<rect x="100" y="928" width="14" height="14" rx="3" fill="#ff6a00"/>
+<text x="140" y="946" font-family="Noto Sans CJK TC, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="start">「突襲虎戰車」</text>
+<rect x="100" y="990" width="14" height="14" rx="3" fill="#ff6a00"/>
+<text x="140" y="1008" font-family="Noto Sans CJK TC, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="start">「虎色地盤戰」</text>
+
+<polygon points="470,1080 530,1080 530,1110 556,1110 500,1152 444,1110 470,1110" fill="#ff6a00"/>
+
+<rect x="60" y="1170" width="880" height="100" rx="28" fill="#ff6a00"/>
+<text x="500" y="1234" font-family="Noto Sans CJK TC, sans-serif" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">導流至 Be Like Tiger 3X3 活動報名</text>
+</svg>

@@ -45,7 +45,7 @@ excerpt: 針對虎牌啤酒 Be Like Tiger 3X3 街頭籃球賽事，從品牌需�
 - **第二波｜線下體驗與報名**：把第一波累積的流量與參與意願，導向「突襲虎戰車」、「虎色地盤戰」等線下體驗，再導向「Be Like Tiger 3X3」活動報名。
 
 <figure>
-  <img src="{{ '/images/projects/tiger-beer-advertising/core-message-funnel.svg' | relative_url }}" alt="核心訊息與兩波導流：核心訊息為「集結成團，無處不街頭」；第一波以 Uncage Your Tiger 短影音、無所畏神隊友 AR 濾鏡與 City Signal 線索尋寶進行線上擴散與互動，導向第二波突襲虎戰車與虎色地盤戰的線下體驗，最終導流至 Be Like Tiger 3X3 活動報名。" width="1000" height="1320" loading="lazy">
+  <img src="{{ '/images/projects/tiger-beer-advertising/core-message-funnel.png' | relative_url }}" alt="核心訊息與兩波導流：核心訊息為「集結成團，無處不街頭」；第一波以 Uncage Your Tiger 短影音、無所畏神隊友 AR 濾鏡與 City Signal 線索尋寶進行線上擴散與互動，導向第二波突襲虎戰車與虎色地盤戰的線下體驗，最終導流至 Be Like Tiger 3X3 活動報名。" width="2000" height="2640" loading="lazy">
   <figcaption class="meta">核心訊息與兩波導流設計。</figcaption>
 </figure>
 
